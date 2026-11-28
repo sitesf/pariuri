@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T00:18:51.465210+00:00",
-  "updated_at_afisaj": "28 noiembrie 2026, 02:18",
+  "updated_at": "2026-11-28T16:02:10.239701+00:00",
+  "updated_at_afisaj": "28 noiembrie 2026, 18:02",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,64 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 131,
+  "numar_stiri": 127,
   "stiri": [
+    {
+      "id": "e1e0be1c3af2",
+      "titlu": "Ipswich vs Aston Villa team news LIVE!",
+      "rezumat": "(rezumat indisponibil)",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-11-28T16:01:46.394477+00:00",
+      "data_afisaj": "28 noiembrie 2026, 18:01"
+    },
+    {
+      "id": "1b350c95e80a",
+      "titlu": "How a football team rebuilt after 19 players died in plane crash",
+      "rezumat": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T16:01:46.395677+00:00",
+      "data_afisaj": "28 noiembrie 2026, 18:01"
+    },
+    {
+      "id": "f086c9c6a9bd",
+      "titlu": "England call up Wubben-Moy for World Cup play-off",
+      "rezumat": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withegaling.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T16:01:46.396824+00:00",
+      "data_afisaj": "28 noiembrie 2026, 18:01"
+    },
+    {
+      "id": "f82da5b50e40",
+      "titlu": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "rezumat": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T16:01:46.397940+00:00",
+      "data_afisaj": "28 noiembrie 2026, 18:01"
+    },
+    {
+      "id": "7ed8e0881129",
+      "titlu": "Work in progress but Liverpool find belief again with Iraola",
+      "rezumat": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T16:01:46.399047+00:00",
+      "data_afisaj": "28 noiembrie 2026, 18:01"
+    },
     {
       "id": "dc7e3aa65b08",
       "titlu": "Celtic își apără șeful securității pe fondul conflictului cu grupul de fani Green Brigade",
@@ -1409,107 +1465,6 @@
       ],
       "data_publicare": "2026-11-21T21:30:20.617732+00:00",
       "data_afisaj": "21 noiembrie 2026, 23:30"
-    },
-    {
-      "id": "dcb31bc3fe8d",
-      "titlu": "Chelsea obține o victorie dramatică împotriva PSG în Liga Campionilor Feminin",
-      "rezumat": "Veerle Buurman a marcat golul decisiv în minutul 87, aducând o victorie la limită, scor 1-0, pentru echipa feminină a clubului Chelsea împotriva formației Paris Saint-Germain în Liga Campionilor Feminin. Acest succes crucial permite echipei londoneze să urce pe prima poziție în clasamentul grupei, consolidându-și șansele de calificare în fazele superioare ale competiției europene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-21T15:55:12.591281+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:55"
-    },
-    {
-      "id": "e27be0240293",
-      "titlu": "Remiză albă între Liverpool și Chelsea în WSL, relansând lupta pentru titlu",
-      "rezumat": "Liderul Women's Super League, Chelsea, a fost ținut în șah de Liverpool, într-o remiză fără goluri pe stadionul BrewDog. Prestația defensivă solidă a lui Liverpool, în special a portarului Khiara Keating, a frustrat atacurile echipei londoneze. Acest rezultat oferă echipei Manchester City oportunitatea de a prelua prima poziție în clasament, intensificând considerabil lupta pentru titlul din campionatul feminin.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T15:55:12.592312+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:55"
-    },
-    {
-      "id": "1ae8302f1bcf",
-      "titlu": "Norwich City înregistrează a cincea victorie consecutivă în Championship",
-      "rezumat": "Echipa Norwich City a reușit o revenire spectaculoasă, învingând Cardiff cu scorul de 2-1, și a obținut astfel a cincea victorie consecutivă în Championship. Această serie impresionantă marchează o redresare semnificativă pentru club, care anterior suferise cinci înfrângeri la rând. Rezultatul consolidează poziția lui Norwich în clasament și demonstrează o formă sportivă excelentă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-21T15:55:12.593194+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:55"
-    },
-    {
-      "id": "cb3d9743e7ea",
-      "titlu": "Southampton își extinde seria de invincibilitate pe teren propriu în Championship",
-      "rezumat": "Southampton a obținut o victorie convingătoare cu 2-0 împotriva echipei Derby, extinzându-și seria de meciuri fără înfrângere pe teren propriu în Championship la 18 partide. Atacantul Cyle Larin a marcat la revenirea sa pe teren, contribuind decisiv la succesul echipei. Divin Mubama a stabilit scorul final în prelungiri, asigurând cele trei puncte pentru Southampton.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-21T15:55:12.594112+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:55"
-    },
-    {
-      "id": "1bf62dcc8cc5",
-      "titlu": "Costurile de angajare și concediere ale antrenorilor de la Manchester United se apropie de 100 de milioane de lire sterline",
-      "rezumat": "Manchester United a împrumutat 10 milioane de lire sterline la trei zile după confirmarea lui Mauricio Pochettino ca noul antrenor principal. Această sumă va include 7,5 milioane de lire sterline reprezentând compensații plătite Federației de Fotbal din SUA. Costurile totale ale clubului pentru angajarea și concedierea managerilor se apropie acum de impresionanta sumă de 100 de milioane de lire sterline, evidențiind impactul financiar al schimbărilor frecvente de la conducerea tehnică.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-21T15:09:35.583321+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:09"
-    },
-    {
-      "id": "55d62c8240fa",
-      "titlu": "Manchester City încheie seria de înfrângeri cu o remiză acasă împotriva lui Fulham, dar este huiduită de fani",
-      "rezumat": "Manchester City a încheiat seria de trei înfrângeri consecutive, obținând o remiză de 1-1 împotriva lui Fulham pe Etihad Stadium. Deși a evitat o nouă înfrângere, forma echipei a fost sub așteptări, pe fondul apelului legat de presupusele încălcări financiare. Erling Haaland a ratat mai multe ocazii, iar golul său a fost anulat, în timp ce Rodrigo Muniz a marcat pentru Fulham. Fanii au huiduit la finalul meciului, exprimându-și frustrarea față de performanța pasivă a echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-21T15:09:35.585169+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:09"
-    },
-    {
-      "id": "f7f85a0aed2d",
-      "titlu": "Manchester United ar putea numi prima femeie antrenor în staff-ul echipei masculine",
-      "rezumat": "După numirea lui Mauricio Pochettino ca noul antrenor principal, Manchester United ia în considerare posibilitatea de a aduce prima femeie antrenor în staff-ul tehnic al echipei masculine. Această decizie ar reprezenta un pas important pentru club și pentru fotbalul masculin în general, deschizând noi perspective în ceea ce privește diversitatea și incluziunea la nivel înalt. Detaliile despre rolul și identitatea potențialului antrenor nu au fost încă dezvăluite.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-11-21T15:09:35.586808+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:09"
-    },
-    {
-      "id": "fcc2019464f7",
-      "titlu": "Laurențiu Reghecampf îl critică dur pe Victor Pițurcă: „Îl bat în cap rău de tot! Îi arăt cifrele”",
-      "rezumat": "Antrenorul Laurențiu Reghecampf a lansat un atac verbal vehement la adresa lui Victor Pițurcă, declarând că este pregătit să-i demonstreze cu cifre greșelile. Afirmațiile, făcute într-un context tensionat, sugerează o dispută aprinsă între cei doi tehnicieni cunoscuți în fotbalul românesc. Reghecampf a subliniat că deține dovezi concrete care ar susține criticile sale, intensificând rivalitatea dintre personalitățile marcante ale sportului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-21T15:09:35.588665+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:09"
-    },
-    {
-      "id": "85f87112eaaf",
-      "titlu": "Laurențiu Reghecampf, reacție vehementă la adresa jurnaliștilor privind transferul lui Petru Popescu la FCSB",
-      "rezumat": "Laurențiu Reghecampf a avut o reacție vehementă la întrebările presei legate de transferul lui Petru Popescu la FCSB, acuzând jurnaliștii că îl jignesc. Antrenorul a refuzat să comenteze în detaliu mutarea, exprimându-și iritarea față de modul în care a fost abordat subiectul. Declarațiile sale subliniază tensiunile existente în jurul transferurilor de jucători și relația adesea dificilă dintre antrenori și mass-media în fotbalul românesc.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-21T15:09:35.590438+00:00",
-      "data_afisaj": "21 noiembrie 2026, 17:09"
     }
   ]
 }
