@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T16:38:48.481837+00:00",
-  "updated_at_afisaj": "28 noiembrie 2026, 18:38",
+  "updated_at": "2026-11-28T22:26:25.465195+00:00",
+  "updated_at_afisaj": "29 noiembrie 2026, 00:26",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,65 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 131,
+  "numar_stiri": 127,
   "stiri": [
+    {
+      "id": "da25cf36a908",
+      "titlu": "Cristi Chivu, lăudat de presa italiană după meciul Inter U19 – Genoa",
+      "rezumat": "Antrenorul român Cristi Chivu a primit aprecieri pozitive din partea presei italiene în urma performanței echipei sale, Inter U19, în meciul împotriva formației Genoa. Publicațiile sportive din Italia au evidențiat tactica și rezultatele obținute de Chivu la conducerea echipei de tineret a lui Inter, sugerând o evoluție promițătoare în cariera sa de antrenor. Această recunoaștere subliniază impactul său în dezvoltarea tinerilor jucători și potențialul său de a progresa în fotbalul european.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-11-28T22:26:25.457996+00:00",
+      "data_afisaj": "29 noiembrie 2026, 00:26"
+    },
+    {
+      "id": "b87a58fc68b5",
+      "titlu": "Cartonașe roșii pentru Bellingham și Kimmich în meciurile din La Liga și Bundesliga",
+      "rezumat": "Jude Bellingham de la Real Madrid și Joshua Kimmich de la Bayern Munchen au fost eliminați în etapele recente din campionatele europene. Bellingham a primit un cartonaș roșu în înfrângerea lui Real Madrid cu Alaves, în timp ce Kimmich a fost trimis la vestiare pentru un gest nesportiv (tragere de păr) în remiza fără goluri a lui Bayern cu Hamburg. Eliminarea lui Kimmich a marcat o săptămână dificilă pentru Bayern, care a înregistrat a doua remiză consecutivă în Bundesliga, rămânând la un punct în spatele liderului Borussia Dortmund.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-28T22:26:25.460148+00:00",
+      "data_afisaj": "29 noiembrie 2026, 00:26"
+    },
+    {
+      "id": "47f310ca3b29",
+      "titlu": "Arsenal își consolidează poziția de lider, în timp ce rivalele se luptă să țină pasul în cursa pentru titlu",
+      "rezumat": "Arsenal continuă să domine Premier League, lărgind ecartul față de echipele urmăritoare, Liverpool și Brighton, în ciuda unor rezultate mai puțin convingătoare în ultimele meciuri. Analiza indică o frustrare crescândă în rândul rivalilor, inclusiv Manchester City, care se străduiesc să mențină ritmul impus de echipa lui Mikel Arteta. Chiar și cu mici sincope, \"tunarii\" par să aibă controlul, iar speranțele unei curse strânse pentru titlu se diminuează pe măsură ce Arsenal își demonstrează constanța.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-28T22:26:25.462010+00:00",
+      "data_afisaj": "29 noiembrie 2026, 00:26"
+    },
+    {
+      "id": "110673c2f63a",
+      "titlu": "Transformarea lui Leeds United sub Daniel Farke: De la huiduieli la visul european",
+      "rezumat": "Leeds United a cunoscut o ascensiune remarcabilă sub conducerea antrenorului Daniel Farke, ajungând pe locul șase în Premier League și reaprindând speranțele fanilor la o calificare în competițiile europene. Echipa, care în trecut a fost întâmpinată cu huiduieli, a beneficiat de tacticile eficiente ale lui Farke și de o strategie de recrutare inteligentă, fără investiții masive. Această transformare a propulsat Leeds printre echipele de top ale campionatului, demonstrând un progres evolutiv semnificativ.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T22:26:25.463597+00:00",
+      "data_afisaj": "29 noiembrie 2026, 00:26"
+    },
+    {
+      "id": "eb939708a56d",
+      "titlu": "Abdallah Sima de la Lens a marcat cinci goluri în 38 de minute în Ligue 1",
+      "rezumat": "Atacantul Abdallah Sima a realizat o performanță excepțională, marcând cinci goluri în doar 38 de minute pentru Lens, în victoria împotriva echipei Angers din Ligue 1. Această realizare îl transformă pe Sima în primul jucător care înscrie cinci goluri într-un singur meci în una dintre cele cinci mari ligi europene din 2018 încoace. Prestația sa remarcabilă a contribuit decisiv la succesul echipei sale și a atras atenția asupra talentului său ofensiv.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-28T22:26:25.465176+00:00",
+      "data_afisaj": "29 noiembrie 2026, 00:26"
+    },
     {
       "id": "0bb93d20187a",
       "titlu": "Ashley Cole, în discuții pentru postul de antrenor la Bristol Rovers",
@@ -1403,114 +1460,6 @@
       ],
       "data_publicare": "2026-11-22T15:07:27.155921+00:00",
       "data_afisaj": "22 noiembrie 2026, 17:07"
-    },
-    {
-      "id": "db0c54a384cb",
-      "titlu": "Aston Villa continuă seria de rezultate slabe pe teren propriu, remizând cu Sunderland",
-      "rezumat": "Aston Villa a înregistrat o nouă dezamăgire pe teren propriu, fiind ținută în șah de Sunderland într-o remiză fără goluri în Premier League. Echipa lui Unai Emery nu a reușit să spargă defensiva oaspeților, având doar o singură șut pe poartă din interiorul careului. Acest rezultat subliniază dificultățile Villa în meciurile de acasă din acest sezon, adăugând presiune înainte de următoarele confruntări. Sunderland, pe de altă parte, obține un punct prețios în deplasare, luptând cu dăruire pentru antrenorul Régis Le Bris.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:58:26.438338+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:58"
-    },
-    {
-      "id": "6a62342779e2",
-      "titlu": "Middlesbrough urcă pe primul loc în Championship după victoria cu Bristol City",
-      "rezumat": "Middlesbrough a urcat pe prima poziție în clasamentul Championship, obținând o victorie convingătoare cu 2-0 împotriva lui Bristol City. Golurile marcate de Adilson Malanda și David Strelec au asigurat cele trei puncte, punând presiune suplimentară pe antrenorul Michael Skubala. Această performanță solidă confirmă ambițiile lui Middlesbrough de promovare și demonstrează forma bună a echipei în campionat. Între timp, Stoke City a urcat pe locul doi după o victorie cu 1-0 împotriva lui Birmingham.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:58:26.440002+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:58"
-    },
-    {
-      "id": "c53c7aaa57fe",
-      "titlu": "Avocatul lui Elon Musk și Tom Brady se alătură grupului de investitori Chelsea",
-      "rezumat": "Alex Spiro, avocatul lui Elon Musk, se alătură lui Tom Brady în achiziționarea unei participații la Chelsea. Fostul jucător NFL, Tom Brady, este deja în discuții pentru a cumpăra o parte minoritară a clubului, iar acum Spiro, de la firma de avocatură Quinn Emmanuel, intenționează să investească în Clearlake Capital, proprietarii majoritari ai Chelsea. Această mișcare semnalează un interes crescut al unor figuri influente din afara lumii fotbalului pentru cluburile de top din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:58:26.441629+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:58"
-    },
-    {
-      "id": "4d5c3ad3e065",
-      "titlu": "Petrolul Ploiești învinge Dinamo cu 1-0 într-un meci disputat la Slobozia",
-      "rezumat": "Petrolul Ploiești a reușit să obțină o victorie importantă împotriva lui Dinamo, scor 1-0, într-un meci tensionat disputat pe teren neutru, la Slobozia. Această înfrângere adâncește criza pentru Dinamo, în timp ce \"lupii\" de la Petrolul își consolidează poziția în clasament. Meciul a fost marcat de o atmosferă intensă și de o luptă acerbă pe teren, cu un singur gol decisiv care a făcut diferența, conform cronicii de Cătălin Mureșanu.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-21T21:58:26.443230+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:58"
-    },
-    {
-      "id": "693a93fb50c0",
-      "titlu": "Chelsea, învinsă categoric de Leeds pe teren propriu; Xabi Alonso recunoaște fragilitatea echipei",
-      "rezumat": "Chelsea a suferit o înfrângere usturătoare cu 4-1 pe Stamford Bridge în fața lui Leeds United, marcând prima victorie a oaspeților pe acest stadion din 1999. Antrenorul Xabi Alonso a declarat că perioada de grație s-a încheiat și a admis că echipa este \"fragilă\", necesitând o îmbunătățire a atitudinii pentru a evita un nou sezon fără participare în competițiile europene. Înfrângerea adâncește criza la clubul londonez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:30:20.611872+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:30"
-    },
-    {
-      "id": "91ba892ed63e",
-      "titlu": "Arsenal remizează cu Newcastle și pierde pe David Raya din cauza unei accidentări",
-      "rezumat": "Arsenal a obținut o remiză spectaculoasă, scor 2-2, împotriva lui Newcastle United pe St James' Park, un rezultat care îi menține pe campioni la șase puncte avans în fruntea clasamentului Premier League. Însă, bucuria a fost umbrită de accidentarea portarului David Raya, care a părăsit terenul cu o problemă la umăr și va efectua un RMN, stârnind îngrijorări serioase cu privire la durata absenței sale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:30:20.613369+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:30"
-    },
-    {
-      "id": "ea114237b530",
-      "titlu": "Luca Williams-Barnett strălucește la debut, Tottenham învinge Ipswich",
-      "rezumat": "Tottenham Hotspur a obținut o victorie convingătoare împotriva lui Ipswich Town, iar tânărul Luca Williams-Barnett, în vârstă de 18 ani, a fost protagonistul meciului. La primul său meci ca titular în Premier League, Williams-Barnett a devenit cel mai tânăr marcator al lui Spurs în campionat de la Gareth Bale în 2007 și a oferit o pasă decisivă, contribuind decisiv la a patra victorie în ultimele cinci meciuri pentru echipa lui Roberto De Zerbi.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:30:20.614780+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:30"
-    },
-    {
-      "id": "390d55ad5ca4",
-      "titlu": "Bournemouth atinge un record de nouă victorii consecutive după succesul cu Nottingham Forest",
-      "rezumat": "Bournemouth și-a continuat parcursul impresionant sub conducerea noului antrenor Marco Rose, înregistrând a noua victorie consecutivă în toate competițiile, un record istoric pentru club. Echipa a învins Nottingham Forest cu 2-0 pe teren propriu, grație unui gol marcat de Evanilson, care a înscris pentru a șasea oară consecutiv în Premier League, propulsând \"Cireșele\" pe locul patru în clasamentul campionatului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:30:20.616297+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:30"
-    },
-    {
-      "id": "b8c8e6fc3e81",
-      "titlu": "Désiré Doué de la PSG suferă o accidentare gravă la genunchi în Ligue 1",
-      "rezumat": "Mijlocașul ofensiv al lui Paris Saint-Germain, Désiré Doué, a fost scos de pe teren în lacrimi după ce a suferit o accidentare ce pare a fi gravă la genunchi, în timpul victoriei echipei sale cu 3-2 împotriva lui Nice în Ligue 1. Incidentul a avut loc la scurt timp după ce Doué marcase un gol, adăugând o nouă preocupare medicală pentru PSG, după accidentarea lui Kvaratskhelia luna trecută.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-21T21:30:20.617732+00:00",
-      "data_afisaj": "21 noiembrie 2026, 23:30"
     }
   ]
 }
