@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T22:33:35.777339+00:00",
-  "updated_at_afisaj": "30 noiembrie 2026, 00:33",
+  "updated_at": "2026-11-29T22:57:38.787731+00:00",
+  "updated_at_afisaj": "30 noiembrie 2026, 00:57",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 128,
+  "numar_stiri": 133,
   "stiri": [
+    {
+      "id": "4458b8fd008d",
+      "titlu": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "rezumat": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:57:22.180054+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:57"
+    },
+    {
+      "id": "bffc5d28a043",
+      "titlu": "Impressive Bournemouth emerging as Champions League contenders",
+      "rezumat": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:57:22.181550+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:57"
+    },
+    {
+      "id": "81ab37aaa0b7",
+      "titlu": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "rezumat": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:57:22.182990+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:57"
+    },
+    {
+      "id": "8601bf7b2d72",
+      "titlu": "Newcastle earn needed win against high-flying Brighton",
+      "rezumat": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:57:22.184403+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:57"
+    },
+    {
+      "id": "30a321ccca58",
+      "titlu": "Hull hold off late Palace push for back-to-back wins",
+      "rezumat": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:57:22.185848+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:57"
+    },
     {
       "id": "99ed240ebaec",
       "titlu": "Man City a refuzat penalty-ul de întârziere de către VAR la egalitate furtunoasă cu Arsenal",
