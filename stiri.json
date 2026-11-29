@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T16:44:23.911312+00:00",
-  "updated_at_afisaj": "29 noiembrie 2026, 18:44",
+  "updated_at": "2026-11-29T22:33:35.777339+00:00",
+  "updated_at_afisaj": "30 noiembrie 2026, 00:33",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,64 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 133,
+  "numar_stiri": 128,
   "stiri": [
+    {
+      "id": "99ed240ebaec",
+      "titlu": "Man City a refuzat penalty-ul de întârziere de către VAR la egalitate furtunoasă cu Arsenal",
+      "rezumat": "Manchester City i s-a refuzat în mod controversat o penalizare pentru timpul oprit într-un egal 2-2 plin de incidente cu liderii Premier League, Arsenal, pe Emirates Stadium.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-29T22:33:16.092393+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:33"
+    },
+    {
+      "id": "85e1c13dc0d8",
+      "titlu": "Urmărește: Meciul zilei",
+      "rezumat": "Într-o duminică mare de acțiune în Premier League, Arsenal se confruntă cu Manchester City.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:33:16.093834+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:33"
+    },
+    {
+      "id": "df722c1a3761",
+      "titlu": "Handbal flagrant? Fault? Tragere de păr? - Furia lui Man City în remiză Arsenal",
+      "rezumat": "Manchester City va face o plângere oficială cu privire la o serie de decizii cheie în înfrângerea în fața lui Arsenal. Au avut dreptate?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:33:16.095404+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:33"
+    },
+    {
+      "id": "da8e238d439d",
+      "titlu": "Arsenal nu este cel mai bun - dar au rivali realiști la titlu?",
+      "rezumat": "BBC Sport analizează dacă mai există o cursă pentru titlu după egalitatea lui Arsenal cu Manchester City.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:33:16.096951+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:33"
+    },
+    {
+      "id": "99836e77c373",
+      "titlu": "Arsenal și Man City joacă o remiză plină de controverse",
+      "rezumat": "Jurrien Timber reușește să egaleze târziu pentru Arsenal, în timp ce aceștia împart prada cu Man City în meciul cu implicarea VAR în mai multe decizii cheie.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T22:33:16.098407+00:00",
+      "data_afisaj": "30 noiembrie 2026, 00:33"
+    },
     {
       "id": "a4d231b0fe19",
       "titlu": "Arsenal și Manchester City se confruntă într-un meci decisiv pentru titlu",
@@ -1420,117 +1476,6 @@
       ],
       "data_publicare": "2026-11-23T19:03:15.777093+00:00",
       "data_afisaj": "23 noiembrie 2026, 21:03"
-    },
-    {
-      "id": "7f1b59c1ba37",
-      "titlu": "Tottenham Feminin își consolidează speranțele europene după victoria cu Manchester City",
-      "rezumat": "Calificarea în Liga Campionilor la fotbal feminin părea o ambiție îndepărtată pentru Tottenham la începutul sezonului. Însă, după o victorie importantă împotriva echipei Manchester City, formația londoneză se află acum într-o poziție solidă în lupta pentru un loc în competițiile europene. Acest succes le plasează ferm în cursa pentru obiectivele stabilite, demonstrând că pot concura cu orice adversar și că au potențialul de a-și depăși așteptările inițiale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-22T22:16:07.933314+00:00",
-      "data_afisaj": "23 noiembrie 2026, 00:16"
-    },
-    {
-      "id": "9cda9e4ca3d0",
-      "titlu": "FIFA va confirma candidatura Marii Britanii pentru găzduirea Cupei Mondiale Feminine din 2035",
-      "rezumat": "FIFA urmează să anunțe oficial luni că Marea Britanie va găzdui o ediție a Cupei Mondiale la fotbal feminin în 2035. Aceasta ar marca prima dată când o Cupă Mondială de fotbal este organizată în Regatul Unit de la ediția masculină din 1966. Decizia reprezintă un moment istoric pentru fotbalul britanic și pentru dezvoltarea sportului feminin la nivel global, subliniind angajamentul țării față de promovarea fotbalului feminin.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-22T22:16:07.935096+00:00",
-      "data_afisaj": "23 noiembrie 2026, 00:16"
-    },
-    {
-      "id": "6ce775f44a06",
-      "titlu": "Stoke City visează la revenirea în Premier League, urcând pe locul doi în Championship",
-      "rezumat": "Stoke City, una dintre cele mai în formă echipe din Championship, a urcat pe locul al doilea în clasament, depășind Birmingham, după o prestație rezistentă, chiar și cu un jucător mai puțin. Deși au existat speranțe false în trecut, echipa își propune acum să atingă \"stelele\" și să revină în Premier League. Anul trecut, în aceeași perioadă, Stoke se afla tot pe locul doi, dar o serie slabă de rezultate a dus la o luptă pentru evitarea retrogradării. Experiența recentă îi face pe fani să spere la un deznodământ diferit și la o promovare mult așteptată.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T22:16:07.936823+00:00",
-      "data_afisaj": "23 noiembrie 2026, 00:16"
-    },
-    {
-      "id": "808b225df09d",
-      "titlu": "César Azpilicueta: „La Chelsea, o remiză era o catastrofă – dacă nu performai, erai eliminat”",
-      "rezumat": "Fostul fundaș César Azpilicueta a reflectat asupra longevității sale record la Chelsea și a vieții după retragere, oferind o perspectivă asupra exigențelor clubului. El a descris mentalitatea de la Chelsea, unde chiar și o remiză era considerată o catastrofă, iar lipsa performanței ducea la excludere. Azpilicueta, care a jucat aproape 20 de ani de la debutul său, a vorbit și despre momente amuzante, precum lovirea lui Eden Hazard la antrenament. Declarațiile sale subliniază presiunea constantă de a excela la un club de top și standardele înalte impuse jucătorilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T22:16:07.938683+00:00",
-      "data_afisaj": "23 noiembrie 2026, 00:16"
-    },
-    {
-      "id": "46a8e32d56d1",
-      "titlu": "Jayden Bogle despre susținerea fanilor Leeds United",
-      "rezumat": "Fundașul dreapta Jayden Bogle a vorbit despre experiența sa la Leeds United și despre impactul semnificativ al susținerii fanilor. De la alăturarea sa clubului în 2026, Bogle a declarat că a crescut constant în performanță, atribuit în mare parte energiei și încurajărilor primite de la suporterii de pe Elland Road. El a subliniat că sprijinul fervent al publicului este un factor cheie în motivația și evoluția sa pe teren, contribuind la succesul echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-11-22T22:16:07.940168+00:00",
-      "data_afisaj": "23 noiembrie 2026, 00:16"
-    },
-    {
-      "id": "2e99742abc8c",
-      "titlu": "Hull City învinge Brighton cu o dublă în prelungiri, după ce adversarii au rămas în 10 jucători",
-      "rezumat": "Oli McBurnie a marcat două goluri în prelungiri, asigurând victoria echipei Hull City împotriva formației Brighton, clasată pe locul al doilea în Premier League. Meciul a fost unul tensionat, iar Brighton a jucat în inferioritate numerică, ceea ce a influențat deznodământul partidei. Această victorie este crucială pentru Hull City, care a reușit să obțină puncte importante împotriva unei echipe de top, demonstrând o rezistență remarcabilă până la final. Performanța lui McBurnie a fost decisivă, aducând o bucurie imensă fanilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T21:37:31.077785+00:00",
-      "data_afisaj": "22 noiembrie 2026, 23:37"
-    },
-    {
-      "id": "425a1f274321",
-      "titlu": "Coșmar pentru Pochettino la debut: Liverpool zdrobește Manchester United cu 4-0",
-      "rezumat": "Mauricio Pochettino a avut un debut dezastruos la conducerea echipei Manchester United, formația sa fiind învinsă categoric cu 4-0 de rivalii de la Liverpool pe Anfield. Situația s-a complicat rapid pentru \"Diavolii Roșii\" după eliminarea timpurie a lui Leny Yoro, care a lăsat echipa în zece oameni încă din minutul opt. Această înfrângere severă menține Manchester United în zona retrogradării din Premier League, punând o presiune considerabilă pe noul antrenor încă de la începutul mandatului său.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-22T21:37:31.078820+00:00",
-      "data_afisaj": "22 noiembrie 2026, 23:37"
-    },
-    {
-      "id": "ba59f9e97fd7",
-      "titlu": "Frustrările continuă pentru Arsenal Feminin, care remizează acasă cu West Ham în WSL",
-      "rezumat": "Echipa feminină Arsenal continuă seria fără victorie pe teren propriu în Women's Super League, după ce a încheiat la egalitate, scor 0-0, partida împotriva formației West Ham. Acest rezultat crește presiunea asupra antrenorului Renee Slegers, în contextul în care echipa nu reușește să obțină rezultatele dorite pe propriul teren. Remiza albă subliniază dificultățile întâmpinate de Arsenal în fața porții și în consolidarea poziției în clasament, afectând moralul jucătoarelor și al staff-ului tehnic.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-22T21:37:31.079860+00:00",
-      "data_afisaj": "22 noiembrie 2026, 23:37"
-    },
-    {
-      "id": "a134ec4887ea",
-      "titlu": "Brighton obține prima victorie în deplasare în WSL, grație unui autogol bizar",
-      "rezumat": "Echipa feminină Brighton a înregistrat prima sa victorie în deplasare din acest sezon de Women's Super League, într-un mod neașteptat. Succesul a venit în urma unui autogol bizar marcat de Maz Pacheco de la Everton. Acest eveniment neobișnuit a adus trei puncte prețioase pentru Brighton, care se lupta să-și îmbunătățească parcursul în campionat. Victoria, chiar și obținută printr-o eroare a adversarilor, reprezintă un impuls moral important pentru echipă în continuarea competiției.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-22T21:37:31.080959+00:00",
-      "data_afisaj": "22 noiembrie 2026, 23:37"
-    },
-    {
-      "id": "e3f4353c98b7",
-      "titlu": "Barcelona revine spectaculos de la 0-2 și învinge Villarreal cu 3-2 în La Liga",
-      "rezumat": "FC Barcelona a reușit o revenire impresionantă pe teren propriu, învingând Villarreal cu scorul de 3-2, după ce fusese condusă cu 0-2. Tajon Buchanan și Tani Oluwaseyi au marcat rapid pentru Villarreal, iar situația s-a complicat pentru catalani când Lamine Yamal a ratat un penalty în prima repriză. Cu toate acestea, Barcelona a demonstrat caracter, reușind să întoarcă rezultatul și să-și mențină avansul de trei puncte în fruntea clasamentului La Liga, într-un meci plin de dramatism.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T21:37:31.081952+00:00",
-      "data_afisaj": "22 noiembrie 2026, 23:37"
     }
   ]
 }
