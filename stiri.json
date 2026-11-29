@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T22:39:31.586992+00:00",
-  "updated_at_afisaj": "29 noiembrie 2026, 00:39",
+  "updated_at": "2026-11-29T16:03:50.365246+00:00",
+  "updated_at_afisaj": "29 noiembrie 2026, 18:03",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,67 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 130,
+  "numar_stiri": 128,
   "stiri": [
+    {
+      "id": "37a726e5e453",
+      "titlu": "Swansea câștigă derby-ul Țării Galilor de Sud cu 3-0 împotriva lui Cardiff",
+      "rezumat": "Swansea City a obținut o victorie categorică, scor 3-0, împotriva rivalei Cardiff City în derby-ul Țării Galilor de Sud. Acest succes a propulsat echipa înapoi în zona locurilor de play-off din Championship. Pentru Cardiff, înfrângerea a scos în evidență lipsa de profunzime a lotului și o prestație defensivă considerată \"jalnică\" de către observatori, marcând o realitate dură pentru club.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-29T16:03:50.358701+00:00",
+      "data_afisaj": "29 noiembrie 2026, 18:03"
+    },
+    {
+      "id": "90a58e9af923",
+      "titlu": "Protest pașnic al fanilor la centrul de antrenament al lui Manchester United",
+      "rezumat": "Fanii lui Manchester United au organizat un protest la centrul de antrenament Carrington al clubului. Poliția a confirmat că manifestația s-a desfășurat în mod pașnic, fără incidente majore. Protestul vine în contextul unei perioade dificile pentru club, marcată de rezultate slabe și de un început sub așteptări pentru noul antrenor, Mauricio Pochettino, generând nemulțumiri în rândul suporterilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-29T16:03:50.360384+00:00",
+      "data_afisaj": "29 noiembrie 2026, 18:03"
+    },
+    {
+      "id": "352d3effbf26",
+      "titlu": "Bristol Rovers se desparte de antrenorul Steve Evans",
+      "rezumat": "Clubul Bristol Rovers a anunțat despărțirea de antrenorul principal Steve Evans, prin acord mutual. Decizia vine după o serie de rezultate nesatisfăcătoare, culminând cu a zecea înfrângere a sezonului, suferită împotriva echipei Tranmere Rovers. Această schimbare la nivelul băncii tehnice reflectă presiunea rezultatelor și ambiția clubului de a găsi o nouă direcție pentru a-și îmbunătăți performanțele în campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-29T16:03:50.361849+00:00",
+      "data_afisaj": "29 noiembrie 2026, 18:03"
+    },
+    {
+      "id": "d145fc08487f",
+      "titlu": "Liverpool, oprită din avânt de Everton într-un derby intens din Merseyside",
+      "rezumat": "Liverpool a fost oprită din seria victoriilor recente, obținând o remiză intensă, scor 1-1, împotriva rivalei Everton în derby-ul Merseyside. Dominik Szoboszlai a deschis scorul devreme pentru Liverpool, marcând al 300-lea gol al echipei în campionat împotriva lui Everton. Cu toate acestea, Everton a reușit să egaleze printr-un autogol nefericit al lui Jeremie Frimpong, asigurând un punct meritat în cea de-a 249-a ediție a celui mai jucat derby din fotbalul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-29T16:03:50.363601+00:00",
+      "data_afisaj": "29 noiembrie 2026, 18:03"
+    },
+    {
+      "id": "140076d70bbd",
+      "titlu": "Imagini noi de la meciul FCSB – Csikszereda 2-0, cu antrenorul Reghecampf",
+      "rezumat": "Site-ul ProSport.ro a publicat două înregistrări video inedite de la partida dintre FCSB și Csikszereda, încheiată cu scorul de 2-0. Aceste filmări aduc în prim-plan momente neobservate anterior cu antrenorul Laurențiu Reghecampf, oferind o perspectivă nouă asupra reacțiilor și implicării sale pe banca tehnică pe parcursul meciului. Detaliile complete sunt disponibile pe platforma sursei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-11-29T16:03:50.365227+00:00",
+      "data_afisaj": "29 noiembrie 2026, 18:03"
+    },
     {
       "id": "aec74a94bd96",
       "titlu": "Ipswich Town obține o remiză spectaculoasă împotriva lui Aston Villa",
@@ -1414,86 +1473,6 @@
       ],
       "data_publicare": "2026-11-22T21:37:31.081952+00:00",
       "data_afisaj": "22 noiembrie 2026, 23:37"
-    },
-    {
-      "id": "a9d65b3c6cd8",
-      "titlu": "Burnley și Blackburn remizează 2-2 într-un derby tensionat din Championship",
-      "rezumat": "Derby-ul din Championship dintre Burnley și Blackburn Rovers s-a încheiat la egalitate, scor 2-2. Echipa Blackburn a revenit de două ori în meci, obținând un punct important prin golul din penalty al lui Todd Cantwell. Acesta a fost primul meci pentru Blackburn de când antrenorul principal Tony Mowbray s-a retras din motive de sănătate, iar rezultatul prelungește așteptarea lui Burnley pentru o victorie pe teren propriu.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T15:56:21.400541+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:56"
-    },
-    {
-      "id": "407deaba1620",
-      "titlu": "Kansas City Current câștigă primul titlu NWSL din istoria clubului",
-      "rezumat": "Echipa Kansas City Current a cucerit în premieră titlul NWSL (National Women's Soccer League), învingând Washington Spirit cu scorul de 2-1 într-o finală spectaculoasă. Golul de deschidere a venit direct dintr-un corner, iar Debinha a marcat golul victoriei. Aceasta este prima performanță de acest gen pentru Kansas City Current, în timp ce Washington Spirit pierde a treia finală consecutivă în campionatul feminin de fotbal.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T15:56:21.403330+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:56"
-    },
-    {
-      "id": "87a822481394",
-      "titlu": "Bruno Fernandes amână discuțiile pentru noul contract cu Manchester United",
-      "rezumat": "Căpitanul lui Manchester United, Bruno Fernandes, a confirmat că i s-a oferit un nou contract de către club, dar a declarat că „nu este momentul potrivit” pentru a discuta despre viitorul său. Fernandes a subliniat că prioritatea actuală este redresarea echipei după un început de sezon dificil. Actualul său acord expiră la sfârșitul campaniei, deși United deține o opțiune de prelungire cu încă un an, până în iunie 2028, oferind clubului mai mult timp pentru negocieri.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T15:07:27.150582+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:07"
-    },
-    {
-      "id": "cd4f3ef9ef20",
-      "titlu": "Lionel Messi, în centrul unei controverse cu cartonaș roșu, Inter Miami eliminată din playoff-urile MLS",
-      "rezumat": "Lionel Messi a fost implicat într-o controversă legată de un posibil cartonaș roșu, după ce a aruncat mingea în fața unui adversar, în timp ce Inter Miami a suferit o înfrângere cu 3-0 și a fost eliminată prematur din playoff-urile MLS. Antrenorul lui Columbus Crew a insistat că starul argentinian ar fi trebuit să fie eliminat pentru gestul său, care a avut loc la scurt timp înainte de pauză, evidențiind frustrarea lui Messi pe teren.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T15:07:27.152054+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:07"
-    },
-    {
-      "id": "07509b577bd9",
-      "titlu": "Watford își caută al șaselea antrenor în 18 luni după demiterea lui Alessio Dionisi",
-      "rezumat": "Watford l-a demis pe antrenorul principal Alessio Dionisi după doar 18 meciuri la conducerea echipei. Aceasta marchează a șasea schimbare de manager în ultimele 18 luni pentru club, subliniind o perioadă de instabilitate continuă pe banca tehnică. Decizia vine în contextul presiunii constante de a obține rezultate și al dificultăților echipei de a găsi o formulă câștigătoare sub diferiți antrenori.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-22T15:07:27.153322+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:07"
-    },
-    {
-      "id": "0fe2ce248ef6",
-      "titlu": "Recordul de invincibilitate pe teren propriu al echipei feminine Manchester City, spulberat de Tottenham în WSL",
-      "rezumat": "Echipa feminină a lui Manchester City a înregistrat a doua înfrângere consecutivă în Women's Super League (WSL), fiind învinsă cu 3-1 de Tottenham. Această înfrângere a pus capăt recordului de 100% victorii pe teren propriu sub conducerea antrenorului Andree Jeglertz, marcând o perioadă dificilă pentru echipa feminină a lui City și având implicații asupra luptei pentru titlu în campionat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-22T15:07:27.154658+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:07"
-    },
-    {
-      "id": "6e84b6c59e71",
-      "titlu": "Hull City și Brighton se duelează în Premier League; Hürzeler laudă adversarii",
-      "rezumat": "Hull City și Brighton se întâlnesc într-un meci din Premier League, cu antrenorul lui Brighton, Fabian Hürzeler, exprimându-și respectul față de adversari. Hürzeler a menționat înfrângerea la limită a lui Hull cu liderul Arsenal ca un exemplu al modului în care ar putea decurge partida. El a lăudat munca impresionantă a 'Tigrilor' și startul lor excelent în Premier League, subliniind structura lor defensivă solidă și organizarea echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-22T15:07:27.155921+00:00",
-      "data_afisaj": "22 noiembrie 2026, 17:07"
     }
   ]
 }
