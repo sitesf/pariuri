@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T20:00:53.169522+00:00",
-  "updated_at_afisaj": "30 noiembrie 2026, 22:00",
+  "updated_at": "2026-11-30T20:50:38.756175+00:00",
+  "updated_at_afisaj": "30 noiembrie 2026, 22:50",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 128,
+  "numar_stiri": 133,
   "stiri": [
+    {
+      "id": "363a9505aa50",
+      "titlu": "Legenda braziliană Neymar depășește 500 de goluri în carieră",
+      "rezumat": "Atacantul brazilian Neymar a atins un reper impresionant, depășind pragul de 500 de goluri marcate în cariera sa. Acesta a reușit o dublă în victoria echipei Santos cu 3-2, declarând că \"500 de goluri pentru un aripă sau un mijlocaș nu este o performanță ușoară\". Această realizare subliniază longevitatea și impactul său continuu în fotbalul mondial, adăugând un nou capitol în palmaresul său deja bogat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-30T20:50:38.752100+00:00",
+      "data_afisaj": "30 noiembrie 2026, 22:50"
+    },
+    {
+      "id": "9842cd715619",
+      "titlu": "Ancheta de tentativă de omor după violențele de la meciul Marseille",
+      "rezumat": "Procurorii bulgari au deschis o anchetă pentru tentativă de omor în urma violențelor care au avut loc la un meci din Europa League, disputat în Franța, între Levski Sofia și Olympique Marseille. Incidentele grave au umbrit evenimentul sportiv, determinând intervenția autorităților judiciare pentru a identifica și pedepsi persoanele responsabile de actele de agresiune. Situația subliniază problemele persistente legate de siguranța la evenimentele sportive internaționale.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-11-30T20:50:38.753096+00:00",
+      "data_afisaj": "30 noiembrie 2026, 22:50"
+    },
+    {
+      "id": "3ce5e6f4e270",
+      "titlu": "Pochettino avertizează Manchester United să oprească \"bulgărele de zăpadă\" al formei slabe",
+      "rezumat": "Antrenorul lui Manchester United, Mauricio Pochettino, a cerut jucătorilor să pună capăt efectului de \"bulgăre de zăpadă\" al formei slabe a echipei și să construiască o bază solidă pentru viitor. Acesta se așteaptă să facă achiziții în ianuarie, dar a subliniat că nici măcar aducerea celui mai bun jucător din lume nu ar funcționa fără un mediu adecvat. Declarațiile vin după înfrângeri semnificative, evidențiind presiunea asupra clubului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-30T20:50:38.754118+00:00",
+      "data_afisaj": "30 noiembrie 2026, 22:50"
+    },
+    {
+      "id": "5de0815f6d6c",
+      "titlu": "Mario Vuskovic revine după suspendarea pentru dopaj și contribuie la egalul lui Hamburg cu Bayern",
+      "rezumat": "Fundașul croat Mario Vuskovic a revenit pe teren după o suspendare de patru ani pentru dopaj, testând pozitiv la EPO. El a descris meciul împotriva lui Bayern Munchen, încheiat la egalitate fără goluri, ca fiind cel mai important din viața sa. La fluierul final, Vuskovic a simțit un val copleșitor de oboseală, ușurare și fericire, marcând o revenire emoționantă și semnificativă în fotbalul profesionist.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-30T20:50:38.755161+00:00",
+      "data_afisaj": "30 noiembrie 2026, 22:50"
+    },
+    {
+      "id": "25230b6f0ff7",
+      "titlu": "Anglia Femenin se pregătește pentru barajul de calificare la Cupa Mondială împotriva Ucrainei",
+      "rezumat": "Echipa națională feminină a Angliei se confruntă cu provocări legate de accidentări și oportunitatea de a oferi minute de joc jucătoarelor mai puțin experimentate, înaintea meciului de baraj pentru Cupa Mondială împotriva Ucrainei. Antrenoarea Sarina Wiegman are multe aspecte de analizat, în ciuda statutului de favorite clare al \"Leoaicelor\". Meciul este crucial pentru calificarea la Cupa Mondială din 2027, iar pregătirea este intensă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-11-30T20:50:38.756162+00:00",
+      "data_afisaj": "30 noiembrie 2026, 22:50"
+    },
     {
       "id": "e491dd5c65d5",
       "titlu": "Man City a contactat Pro Ref pentru cinci incidente la tragerea la sorți Arsenal",
