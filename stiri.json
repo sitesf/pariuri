@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T20:50:38.756175+00:00",
-  "updated_at_afisaj": "30 noiembrie 2026, 22:50",
+  "updated_at": "2026-12-01T06:33:56.231187+00:00",
+  "updated_at_afisaj": "1 decembrie 2026, 08:33",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,52 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 133,
+  "numar_stiri": 127,
   "stiri": [
+    {
+      "id": "daea7d37afb9",
+      "titlu": "Cristiano Ronaldo Jr. se antrenează cu echipa de seniori a lui Al-Nassr",
+      "rezumat": "Cristiano Ronaldo Junior, fiul starului portughez, s-a antrenat pentru prima dată cu echipa de seniori a clubului Al-Nassr, unde tatăl său este căpitan. La vârsta de 16 ani, Ronaldo Jr. a participat la sesiunile de pregătire, în timp ce tatăl său, în vârstă de 41 de ani, se antrena la sală. Această mișcare sugerează o posibilă viitoare colaborare pe teren între cei doi, îndeplinind dorința lui Ronaldo Jr. de a juca alături de tatăl său.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-01T06:33:56.227370+00:00",
+      "data_afisaj": "1 decembrie 2026, 08:33"
+    },
+    {
+      "id": "a3c0cf9cd66b",
+      "titlu": "Fostul vânzător de pantofi care inspiră echipa surpriză din Serie A",
+      "rezumat": "Massimiliano Alvini, antrenorul echipei Frosinone, a fost odată un vânzător de pantofi care își planifica călătoriile de vânzări pentru a urmări cei mai buni antrenori din Italia. Acum, echipa sa, Frosinone, este revelația sezonului în Serie A, impresionând prin jocul ofensiv și numărul mare de goluri marcate. Povestea lui Alvini este un exemplu de dedicare și pasiune, demonstrând că experiența non-convențională poate duce la succes în fotbalul de elită.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-01T06:33:56.228644+00:00",
+      "data_afisaj": "1 decembrie 2026, 08:33"
+    },
+    {
+      "id": "c02c9c3de88f",
+      "titlu": "Lovitură pentru Reghecampf: Jucătorii cer schimbarea antrenorului",
+      "rezumat": "Antrenorul Laurențiu Reghecampf se confruntă cu o situație dificilă, după ce jucătorii echipei sale ar fi solicitat schimbarea sa. Conducerea clubului ar fi intrat deja în negocieri pentru a găsi un înlocuitor, indicând o posibilă ruptură între staff-ul tehnic și vestiar. Această criză internă pune sub semnul întrebării viitorul lui Reghecampf la cârma echipei și stabilitatea clubului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-01T06:33:56.229913+00:00",
+      "data_afisaj": "1 decembrie 2026, 08:33"
+    },
+    {
+      "id": "6a1eca40ce30",
+      "titlu": "Nice se bucură de o renaștere, dar fanii continuă să lipsească de la stadion",
+      "rezumat": "OGC Nice a înregistrat șase victorii în ultimele opt meciuri de campionat, egalând numărul de succese obținute în precedentele 36 de partide. În ciuda acestei renașteri spectaculoase după un sezon dezastruos, președintele clubului este frustrat de prezența redusă a fanilor la meciuri, aceștia apărând în număr mare doar la partidele importante. Situația ridică întrebări despre loialitatea suporterilor și despre modul în care clubul poate atrage publicul înapoi pe Allianz Riviera.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-01T06:33:56.231172+00:00",
+      "data_afisaj": "1 decembrie 2026, 08:33"
+    },
     {
       "id": "363a9505aa50",
       "titlu": "Legenda braziliană Neymar depășește 500 de goluri în carieră",
@@ -1416,119 +1460,6 @@
       ],
       "data_publicare": "2026-11-24T18:43:11.004189+00:00",
       "data_afisaj": "24 noiembrie 2026, 20:43"
-    },
-    {
-      "id": "5c9b85da9bec",
-      "titlu": "Kevin De Bruyne își reafirmă loialitatea față de Manchester City",
-      "rezumat": "Kevin De Bruyne a declarat că are \"dragoste\" pentru proprietarii lui Manchester City și că sentimentele sale față de club \"nu se vor schimba niciodată\", în ciuda faptului că echipa a fost găsită vinovată de încălcarea regulilor financiare ale Premier League. Mijlocașul belgian, o figură cheie pentru \"Cetățeni\", a subliniat angajamentul său continuu față de club, oferind un mesaj de stabilitate în contextul recentelor controverse financiare. Această declarație vine într-un moment important pentru City, care se confruntă cu presiuni externe.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T03:07:37.594892+00:00",
-      "data_afisaj": "24 noiembrie 2026, 05:07"
-    },
-    {
-      "id": "a033e16190ed",
-      "titlu": "Swindon îl demite pe managerul Ian Holloway după un start slab de sezon",
-      "rezumat": "Clubul Swindon Town a anunțat demiterea managerului Ian Holloway, după un început dezamăgitor în sezonul actual din League Two. Holloway, care a petrecut două sezoane la cârma echipei, nu a reușit să obțină rezultatele așteptate, ceea ce a dus la decizia conducerii de a opera o schimbare. Clubul va începe acum căutarea unui nou antrenor pentru a redresa parcursul echipei și a o scoate din zona inferioară a clasamentului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T03:07:37.596264+00:00",
-      "data_afisaj": "24 noiembrie 2026, 05:07"
-    },
-    {
-      "id": "95d15fd6c678",
-      "titlu": "Tottenham Hotspur confirmă un nou contract pe termen lung pentru Williams-Barnett",
-      "rezumat": "Tottenham Hotspur a anunțat că a ajuns la un acord cu jucătorul Williams-Barnett pentru un nou contract pe termen lung. Detaliile specifice ale înțelegerii nu au fost făcute publice, dar confirmarea indică planurile clubului de a-și asigura talentele pe viitor. Această mișcare subliniază strategia lui Spurs de a construi o echipă stabilă și competitivă, integrând jucători tineri sau promițători în planurile pe termen lung ale clubului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-24T03:07:37.597625+00:00",
-      "data_afisaj": "24 noiembrie 2026, 05:07"
-    },
-    {
-      "id": "54f55d32e89b",
-      "titlu": "Unai Emery nu își modifică planurile pentru Aston Villa în ciuda problemelor terenului de la Galatasaray",
-      "rezumat": "Antrenorul lui Aston Villa, Unai Emery, a declarat că nu își va schimba planurile tactice pentru meciul din Liga Campionilor împotriva lui Galatasaray, programat marți seară, în ciuda îngrijorărilor legate de starea terenului. Campioana Turciei a fost nevoită să mute recent un meci de acasă pentru a efectua reparații de urgență la suprafața de joc. Emery a subliniat că speră ca terenul să fie în condiții cât mai bune, dar echipa sa este pregătită să se adapteze oricăror condiții.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T03:07:37.599057+00:00",
-      "data_afisaj": "24 noiembrie 2026, 05:07"
-    },
-    {
-      "id": "ea27090de7a9",
-      "titlu": "Radu Drăgușin, integralist în înfrângerea drastică a echipei sale, Monza, împotriva Fiorentinei",
-      "rezumat": "Fundașul român Radu Drăgușin a fost integralist pentru echipa sa, Monza, în partida de campionat împotriva Fiorentinei, încheiată cu o înfrângere categorică, scor 3-0. Deși a jucat pe toată durata meciului, Drăgușin nu a putut împiedica \"dezastrul\" suferit de Monza, care a cedat fără drept de apel. Această performanță vine într-un moment dificil pentru echipa sa, care caută să își îmbunătățească rezultatele în Serie A.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-24T03:07:37.600479+00:00",
-      "data_afisaj": "24 noiembrie 2026, 05:07"
-    },
-    {
-      "id": "1afbc489530c",
-      "titlu": "Janelt marchează un gol superb, Brentford învinge Everton cu 10 oameni",
-      "rezumat": "Urmărește momentele cheie în victoria confortabilă cu 3-0 a lui Brentford împotriva lui Everton cu 10 oameni în Premier League, incluzând un gol superb marcat de Vitaly Janelt.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T02:47:24.467334+00:00",
-      "data_afisaj": "24 noiembrie 2026, 04:47"
-    },
-    {
-      "id": "440d6edaa252",
-      "titlu": "Accidentarea lui Raya 'nu este prea gravă', spune Arteta ușurat",
-      "rezumat": "Mikel Arteta a dezvăluit că accidentarea la umăr a lui David Raya nu este atât de gravă pe cât se temea inițial, dar nu este sigur când portarul lui Arsenal va reveni pe teren.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T02:47:24.468754+00:00",
-      "data_afisaj": "24 noiembrie 2026, 04:47"
-    },
-    {
-      "id": "10d7ade151af",
-      "titlu": "Primul cartonaș roșu al lui Tarkowski în Premier League ruinează seara lui Moyes - a fost meritat?",
-      "rezumat": "Căpitanul lui Everton, James Tarkowski, a fost eliminat pentru prima dată în cariera sa în Premier League în înfrângerea de luni cu 4-0 la Brentford - dar a fost o decizie dură?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T02:47:24.470256+00:00",
-      "data_afisaj": "24 noiembrie 2026, 04:47"
-    },
-    {
-      "id": "baa918aab289",
-      "titlu": "'Nimeni nu vine să ne salveze' - dar cum se poate salva Man Utd?",
-      "rezumat": "Cum poate Mauricio Pochettino să oprească declinul disperat al lui Manchester United către coada clasamentului Premier League",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T02:47:24.471784+00:00",
-      "data_afisaj": "24 noiembrie 2026, 04:47"
-    },
-    {
-      "id": "50087c4c456f",
-      "titlu": "Cine a intrat în echipa săptămânii din Premier League a lui Troy?",
-      "rezumat": "După fiecare rundă de meciuri din Premier League din acest sezon, Troy Deeney ne prezintă echipa sa a săptămânii. Ești de acord cu alegerile sale?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T02:47:24.473189+00:00",
-      "data_afisaj": "24 noiembrie 2026, 04:47"
     }
   ]
 }
