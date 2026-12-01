@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T06:33:56.231187+00:00",
-  "updated_at_afisaj": "1 decembrie 2026, 08:33",
+  "updated_at": "2026-12-01T07:27:20.370762+00:00",
+  "updated_at_afisaj": "1 decembrie 2026, 09:27",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 127,
+  "numar_stiri": 132,
   "stiri": [
+    {
+      "id": "5a532978bd60",
+      "titlu": "După încă o controversă VAR - este un sistem de contestare răspunsul?",
+      "rezumat": "După încă o controversă VAR, EFL Trophy ar putea oferi o soluție - contestările managerilor. Ar putea fi acesta răspunsul?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-01T07:27:14.868370+00:00",
+      "data_afisaj": "1 decembrie 2026, 09:27"
+    },
+    {
+      "id": "e361a21d8389",
+      "titlu": "Palace și Sunderland îl vizează pe Richarlison - Bârfele de marți",
+      "rezumat": "Atacantul lui Tottenham, Richarlison, este subiectul unui interes crescut din partea cluburilor din Premier League, Brighton vizează două vedete în ascensiune de la Barcelona, Brentford este interesată de atacantul polonez Wiktor Nowak, plus altele.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-01T07:27:14.869918+00:00",
+      "data_afisaj": "1 decembrie 2026, 09:27"
+    },
+    {
+      "id": "acb727c41c47",
+      "titlu": "Poate Țara Galilor să o șocheze pe Grainger în play-off-ul Cupei Mondiale?",
+      "rezumat": "O reîntâlnire cu fosta antrenoare Gemma Grainger este un subplot interesant în finala play-off-ului Cupei Mondiale feminine dintre Țara Galilor și Norvegia.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-01T07:27:14.871462+00:00",
+      "data_afisaj": "1 decembrie 2026, 09:27"
+    },
+    {
+      "id": "d0986027fb4e",
+      "titlu": "Cine sunt eu? Plus celelalte quiz-uri de astăzi",
+      "rezumat": "Testează-ți cunoștințele despre fotbal cu quiz-urile de astăzi Cine sunt eu?, Cinci în cinci și Ghicitoare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-01T07:27:14.872896+00:00",
+      "data_afisaj": "1 decembrie 2026, 09:27"
+    },
+    {
+      "id": "8d4bda6ee18d",
+      "titlu": "'Am colege de echipă ale căror familii sunt pe front'",
+      "rezumat": "Atacanta ucraineană accidentată Nicola Kozlova povestește pentru BBC Sport ce ar însemna pentru țara ei calificarea la Cupa Mondială feminină pentru prima dată.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-01T07:27:14.874451+00:00",
+      "data_afisaj": "1 decembrie 2026, 09:27"
+    },
     {
       "id": "daea7d37afb9",
       "titlu": "Cristiano Ronaldo Jr. se antrenează cu echipa de seniori a lui Al-Nassr",
