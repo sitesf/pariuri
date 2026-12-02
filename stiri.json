@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T07:27:20.370762+00:00",
-  "updated_at_afisaj": "1 decembrie 2026, 09:27",
+  "updated_at": "2026-12-02T04:05:11.251497+00:00",
+  "updated_at_afisaj": "2 decembrie 2026, 06:05",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,69 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 132,
+  "numar_stiri": 120,
   "stiri": [
+    {
+      "id": "40119311cbec",
+      "titlu": "Mikel Arteta susține că Arsenal încă are de recuperat decizii favorabile din partea sistemului VAR",
+      "rezumat": "Managerul echipei Arsenal, Mikel Arteta, a declarat public că formația pe care o pregătește încă așteaptă ca deciziile arbitrilor din camera VAR să fie mai echilibrate în favoarea lor. Comentariile vin în contextul numeroaselor controverse recente legate de faze litigioase și henț, tehnicianul spaniol subliniind că echipa sa a pierdut puncte importante din cauza unor erori de interpretare care continuă să stârnească dezbateri aprinse în Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T04:05:11.247619+00:00",
+      "data_afisaj": "2 decembrie 2026, 06:05"
+    },
+    {
+      "id": "ff1bf2e66477",
+      "titlu": "Directorul de fotbal al lui Manchester United, Jason Wilcox, a părăsit clubul",
+      "rezumat": "Manchester United a confirmat oficial despărțirea de directorul de fotbal Jason Wilcox, după o perioadă de doi ani și jumătate petrecută pe Old Trafford. Această plecare de la nivelul conducerii executive vine pe fondul unei reorganizări ample dorite de conducerea minoritară a clubului și adaugă noi semne de întrebare cu privire la stabilitatea instituțională și la viitorul pe termen lung al echipei din Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-02T04:05:11.248626+00:00",
+      "data_afisaj": "2 decembrie 2026, 06:05"
+    },
+    {
+      "id": "36dd9cc01a6e",
+      "titlu": "Brandon Thomas-Asante a adus o victorie importantă pentru Coventry City împotriva celor de la Ipswich Town",
+      "rezumat": "Atacantul Brandon Thomas-Asante a marcat primele sale goluri în Premier League, reușind o dublă decisivă pentru Coventry City în partida disputată împotriva formației Ipswich Town. Succesul cu scorul de 2-0 îi ajută pe gazzi să urce în clasament și să se îndepărteze la șase puncte de zona retrogradării, confirmând forma solidă arătată pe teren propriu în această stagiune.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T04:05:11.249641+00:00",
+      "data_afisaj": "2 decembrie 2026, 06:05"
+    },
+    {
+      "id": "72ca9fdddca0",
+      "titlu": "Sistemul inovator de tip VAR, solicitat de antrenori, va fi testat în EFL Trophy",
+      "rezumat": "Organizatorii fotbalului englez au anunțat că o versiune a sistemului video de sprijin care permite antrenorilor să conteste deciziile arbitrilor va fi pilotată în competiția EFL Trophy începând din luna ianuarie. Fiecare tehnician va avea la dispoziție cel puțin două solicitări de revizuire a fazelor în fiecare meci, măsura având rolul de a crește transparența și de a reduce discuțiile controverse legate de arbitraj.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T04:05:11.250582+00:00",
+      "data_afisaj": "2 decembrie 2026, 06:05"
+    },
+    {
+      "id": "dbb3ab71593c",
+      "titlu": "Echipa națională a Angliei feminin este aproape de calificarea la Cupa Mondială",
+      "rezumat": "Reprezentativa feminină a Angliei a obținut o victorie categorică, scor 4-0, în manșa tur a barajului de calificare pentru Cupa Mondială împotriva Ucrainei. Cu un avantaj considerabil obținut în deplasare, echipa condusă de Sarina Wiegman controlează complet propria destinatie fotbalistică înainte de meciul retur programat să se dispute pe stadionul Wembley.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T04:05:11.251485+00:00",
+      "data_afisaj": "2 decembrie 2026, 06:05"
+    },
     {
       "id": "5a532978bd60",
       "titlu": "După încă o controversă VAR - este un sistem de contestare răspunsul?",
@@ -1318,203 +1379,6 @@
       ],
       "data_publicare": "2026-11-25T17:51:39.980330+00:00",
       "data_afisaj": "25 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "b55ebb6f9476",
-      "titlu": "Cartonașul roșu al lui Leny Yoro a fost anulat; Pochettino critică arbitrajul din Premier League",
-      "rezumat": "Fundașul lui Manchester United, Leny Yoro, a fost declarat eligibil pentru meciul cu Brentford, după ce cartonașul roșu primit în partida cu Liverpool a fost anulat. Decizia Asociației de Fotbal a confirmat că eliminarea a fost o „greșeală”. Cu toate acestea, antrenorul Mauricio Pochettino și-a exprimat furia față de modul în care a fost gestionată situația de către VAR și șeful arbitrilor, Howard Webb, criticând arbitrajul din Premier League. Pochettino a subliniat că, deși există tehnologie avansată, este nevoie de un nivel corespunzător de expertiză pentru a o utiliza corect.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-25T01:13:24.895320+00:00",
-      "data_afisaj": "25 noiembrie 2026, 03:13"
-    },
-    {
-      "id": "bf32b1d27f40",
-      "titlu": "Jude Bellingham minimalizează comparațiile cu Zinedine Zidane după un gol spectaculos",
-      "rezumat": "Mijlocașul lui Real Madrid, Jude Bellingham, a reacționat cu modestie la laudele primite după un gol impresionant, inclusiv la declarația lui Jose Mourinho care l-a numit cel mai bun mijlocaș din lume. Bellingham a minimalizat comparațiile cu legenda franceză Zinedine Zidane, insistând că își dorește să-și creeze propria identitate în fotbal. Performanțele sale recente au stârnit entuziasm, dar tânărul star rămâne concentrat pe evoluția sa și pe contribuția adusă echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-25T01:13:24.897074+00:00",
-      "data_afisaj": "25 noiembrie 2026, 03:13"
-    },
-    {
-      "id": "d341e48c2c1c",
-      "titlu": "Mikel Arteta consideră că Arsenal are nevoie de mai mult noroc pentru a închide meciurile",
-      "rezumat": "Managerul lui Arsenal, Mikel Arteta, a declarat că echipa sa are nevoie de mai mult noroc pentru a-și asigura victoriile, după ce a fost egalată de Borussia Dortmund în Liga Campionilor. Arsenal a condus la pauză, dar nu a reușit să mențină avantajul, permițând adversarilor să revină. Arteta a subliniat importanța de a fi mai decisivi în fața porții și de a gestiona mai bine momentele cheie ale partidelor, pentru a evita pierderea punctelor în situații avantajoase.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-25T01:13:24.898734+00:00",
-      "data_afisaj": "25 noiembrie 2026, 03:13"
-    },
-    {
-      "id": "7d1b933f34e8",
-      "titlu": "Erling Haaland își exprimă frustrarea față de forma slabă a lui Manchester City",
-      "rezumat": "Atacantul norvegian Erling Haaland a recunoscut că forma recentă modestă a lui Manchester City afectează moralul jucătorilor. După remiza 2-2 cu Napoli în Liga Campionilor, Haaland a declarat că „atunci când nu câștigi, pui totul sub semnul întrebării”. Declarațiile sale subliniază presiunea și frustrarea din vestiarul campioanei en-titre, care pare să-și piardă din fluiditate și eficiență în joc. Echipa se confruntă cu o perioadă dificilă, iar Haaland speră la o revenire rapidă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-25T01:13:24.900353+00:00",
-      "data_afisaj": "25 noiembrie 2026, 03:13"
-    },
-    {
-      "id": "4debff099023",
-      "titlu": "Bayern Munchen poartă discuții constructive despre starea de sănătate a lui Jamal Musiala",
-      "rezumat": "Directorul sportiv al lui Bayern Munchen, Max Eberl, a confirmat că clubul se concentrează exclusiv pe recuperarea lui Jamal Musiala după accidentare. Eberl a subliniat că discuțiile privind starea de sănătate a jucătorului sunt constructive și că nu sunt interesați de speculațiile legate de contractul său. Prioritatea este readucerea lui Musiala pe teren în cea mai bună formă fizică, pentru a contribui la obiectivele echipei, ignorând zvonurile din jurul situației sale contractuale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-25T01:13:24.902000+00:00",
-      "data_afisaj": "25 noiembrie 2026, 03:13"
-    },
-    {
-      "id": "54ed393c830f",
-      "titlu": "Rezultate din Liga Campionilor: Real Madrid, Arsenal și Manchester City în acțiune",
-      "rezumat": "Real Madrid a obținut o victorie categorică, scor 5-1, împotriva echipei PSV Eindhoven în Liga Campionilor. Într-un alt meci important al serii, Arsenal a remizat 1-1 pe teren propriu cu Borussia Dortmund, în timp ce Manchester City a încheiat la egalitate, 2-2, partida disputată acasă împotriva lui Napoli. Aceste rezultate marchează o seară plină de evenimente în cea mai prestigioasă competiție europeană intercluburi, cu echipe românești precum Como și AEK, unde Răzvan Marin a fost integralist.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-25T00:27:24.887930+00:00",
-      "data_afisaj": "25 noiembrie 2026, 02:27"
-    },
-    {
-      "id": "7786c6e79635",
-      "titlu": "Aston Villa își continuă seria fără victorie după înfrângerea cu Galatasaray în Liga Campionilor",
-      "rezumat": "Aston Villa a suferit o înfrângere cu scorul de 1-0 în fața echipei Galatasaray, în faza grupelor Ligii Campionilor, extinzându-și astfel seria de meciuri fără victorie la șase partide. Golul decisiv a fost marcat de Deniz Gul în minutele târzii ale jocului, printr-o lovitură de cap. Rezultatul menține presiunea asupra echipei engleze, care nu a reușit să găsească o formulă câștigătoare în ultimele confruntări europene, continuând o perioadă dificilă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-25T00:27:24.889647+00:00",
-      "data_afisaj": "25 noiembrie 2026, 02:27"
-    },
-    {
-      "id": "504297053a08",
-      "titlu": "Rangers reduce diferența față de Celtic în Premiership după o victorie dramatică",
-      "rezumat": "Echipa Rangers a reușit să reducă diferența de puncte față de liderul Celtic în cursa pentru titlul din Premiership-ul scoțian, după o victorie dramatică într-un meci cu cinci goluri împotriva formației Aberdeen. Într-o confruntare plină de suspans, Rangers a revenit spectaculos, asigurându-și cele trei puncte și ajungând la doar un punct în spatele rivalilor de la Celtic. Rezultatul intensifică lupta pentru titlu în campionatul scoțian, promițând un final de sezon tensionat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-25T00:27:24.891493+00:00",
-      "data_afisaj": "25 noiembrie 2026, 02:27"
-    },
-    {
-      "id": "f769a73cb279",
-      "titlu": "Preston părăsește ultima poziție în Championship după o victorie categorică împotriva lui Cardiff",
-      "rezumat": "Preston North End a înregistrat o victorie impresionantă cu scorul de 4-0 în deplasare împotriva lui Cardiff City, punând capăt seriei de invincibilitate a galezilor pe teren propriu. Acest triumf a propulsat echipa lui Preston de pe ultima poziție a clasamentului din Championship, marcând o revigorare sub conducerea noului antrenor Graham Alexander. Rezultatul este crucial pentru aspirațiile de salvare ale clubului în liga a doua engleză și oferă un impuls moral semnificativ.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-25T00:27:24.893135+00:00",
-      "data_afisaj": "25 noiembrie 2026, 02:27"
-    },
-    {
-      "id": "900bab79f65d",
-      "titlu": "Howard Webb explică decizia VAR privind presupusa tragere de tricou a lui Timber",
-      "rezumat": "Șeful arbitrilor, Howard Webb, a recunoscut că a fost o „verificare rapidă” de către VAR în cazul presupusei trageri de tricou a fundașului lui Arsenal, Jurrien Timber, asupra atacantului lui Liverpool, Alexander Isak. Incidentul, care a rămas nesancționat în victoria lui Arsenal pe Anfield, a stârnit discuții. Explicația lui Webb oferă o perspectivă asupra procesului decizional al VAR, subliniind rapiditatea cu care anumite faze sunt analizate în timpul meciurilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-24T19:20:41.737924+00:00",
-      "data_afisaj": "24 noiembrie 2026, 21:20"
-    },
-    {
-      "id": "ec0d52498168",
-      "titlu": "Kevin De Bruyne a avut dificultăți la Napoli înainte de a reveni la Manchester City",
-      "rezumat": "Transferul lui Kevin De Bruyne la Napoli, vara trecută, era menit să marcheze o continuare a deceniului său strălucitor la Manchester City, pe măsură ce se apropie de anii de final ai carierei. Cu toate acestea, jucătorul a întâmpinat dificultăți semnificative în Italia. Acum, la revenirea sa la Manchester City, se analizează motivele pentru care nu a reușit să se impună la Napoli, o situație neașteptată pentru un fotbalist de calibru său.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T19:20:41.739665+00:00",
-      "data_afisaj": "24 noiembrie 2026, 21:20"
-    },
-    {
-      "id": "5d7829a1e3e3",
-      "titlu": "Călătoriile lui Gianni Infantino cu jetul privat, sub lupa presei",
-      "rezumat": "Președintele FIFA, Gianni Infantino, se află sub observație intensă din cauza călătoriilor sale frecvente cu jetul privat. Analiza a relevat că, în 115 zile, Infantino a efectuat 39 de zboruri cu avioane private, în contextul planului său de a vinde o parte din drepturile Cupei Mondiale. Această practică a generat critici și întrebări legate de costuri și de impactul asupra mediului, adăugând presiune asupra conducerii FIFA.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-24T19:20:41.741331+00:00",
-      "data_afisaj": "24 noiembrie 2026, 21:20"
-    },
-    {
-      "id": "e9f4547834be",
-      "titlu": "Millwall, sancționat cu închiderea parțială a stadionului după scandări discriminatorii",
-      "rezumat": "Clubul Millwall a fost sancționat de către federația engleză de fotbal și va trebui să dispute un meci pe teren propriu cu o parte a stadionului închisă. Decizia vine ca urmare a scandărilor discriminatorii proferate de fani în timpul unei partide anterioare. Această măsură disciplinară subliniază angajamentul autorităților fotbalistice de a combate rasismul și discriminarea în sport, trimițând un mesaj clar către suporteri și cluburi.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-24T18:43:10.997302+00:00",
-      "data_afisaj": "24 noiembrie 2026, 20:43"
-    },
-    {
-      "id": "6e01271e97b9",
-      "titlu": "Senegal, confirmată campioană a Cupei Africii pe Națiuni 2025 după decizia TAS",
-      "rezumat": "La zece luni după finala Cupei Africii pe Națiuni din 2025, Senegal a fost reinstalată în postura de campioană, în urma unei decizii a Tribunalului de Arbitraj Sportiv (TAS). Hotărârea anulează o decizie anterioară de a acorda titlul Marocului în urma unui apel. Astfel, victoria controversată a Senegalului cu 1-0 în finala din ianuarie este confirmată oficial, punând capăt unei dispute îndelungate privind rezultatul competiției.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T18:43:10.999054+00:00",
-      "data_afisaj": "24 noiembrie 2026, 20:43"
-    },
-    {
-      "id": "c0464ac4b4e9",
-      "titlu": "Crystal Palace, depunctată în WSL pentru utilizarea unui număr excesiv de ferestre de schimbări",
-      "rezumat": "Echipa feminină Crystal Palace a fost sancționată cu o depunctare de trei puncte în Women's Super League (WSL), după ce a efectuat schimbări în patru ferestre diferite în timpul victoriei cu 1-0 împotriva lui Everton, în septembrie. Clubul a recunoscut încălcarea regulamentului competiției, iar un tribunal independent a decis deducerea punctelor. Această decizie face ca Palace să coboare de pe locul 12 pe 13 în clasament.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T18:43:11.000849+00:00",
-      "data_afisaj": "24 noiembrie 2026, 20:43"
-    },
-    {
-      "id": "480a846cba7e",
-      "titlu": "Freddie Potts, de la banca lui West Ham la Liga Campionilor cu Club Brugge",
-      "rezumat": "Mijlocașul englez Freddie Potts se pregătește să înfrunte Liverpool în Liga Campionilor, după ce a părăsit West Ham, clubul la care a petrecut 16 ani. Decizia de a se transfera la Club Brugge s-a dovedit a fi una inspirată, permițându-i să depășească o perioadă dificilă la West Ham, unde nu mai intra în planurile antrenorului. Acum, Potts se bucură de un rol important în Belgia și de experiența fotbalului european de elită.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T18:43:11.002438+00:00",
-      "data_afisaj": "24 noiembrie 2026, 20:43"
-    },
-    {
-      "id": "d3ba2f80c392",
-      "titlu": "Copa América 2028 se va disputa în Statele Unite, cu participarea a șase echipe Concacaf",
-      "rezumat": "Ediția din 2028 a turneului Copa América va avea loc în Statele Unite ale Americii și va fi extinsă pentru a include șase echipe din regiunea Concacaf. Aceasta va marca a treia oară în ultimele cinci ediții când prestigioasa competiție internațională sud-americană se va desfășura pe teritoriul SUA. Decizia subliniază o colaborare continuă între confederațiile Conmebol și Concacaf, consolidând legăturile fotbalistice între cele două Americi.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-24T18:43:11.004189+00:00",
-      "data_afisaj": "24 noiembrie 2026, 20:43"
     }
   ]
 }
