@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:39:37.567436+00:00",
-  "updated_at_afisaj": "2 decembrie 2026, 15:39",
+  "updated_at": "2026-12-02T14:14:58.754786+00:00",
+  "updated_at_afisaj": "2 decembrie 2026, 16:14",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,42 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 129,
+  "numar_stiri": 132,
   "stiri": [
+    {
+      "id": "f3ad1614a5ba",
+      "titlu": "Northampton Town s-a despărțit de antrenorul Chris Hogg după un start slab de sezon",
+      "rezumat": "Clubul Northampton Town a anunțat oficial demiterea managerului Chris Hogg, decizie luată în urma unei serii de rezultate negative care au adus echipa în zona periculoasă a clasamentului din League Two. Conducerea clubului a inițiat deja căutările pentru a găsi un nou tehnician care să redreseze situația echipei și să evite retrogradarea. Această schimbare vine pe fondul unei presiuni tot mai mari din partea suporterilor, nemulțumiți de parcursul din prima parte a campionatului, conducerea dorind o reacție rapidă din partea lotului în următoarele etape.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-02T14:14:58.752063+00:00",
+      "data_afisaj": "2 decembrie 2026, 16:14"
+    },
+    {
+      "id": "d371c9d2d624",
+      "titlu": "Selecționata Statelor Unite a suferit o înfrângere neașteptată în fața Jamaicăi în semifinalele CONCACAF W",
+      "rezumat": "Echipa națională feminină a Statelor Unite a înregistrat un eșec surprinzător, scor 1-0, în fața reprezentativei Jamaicăi în semifinalele Campionatului CONCACAF W. Deși americanele obținuseră recent calificarea la Cupa Mondială din 2027 după o victorie categorică împotriva El Salvadorului, prestația din acest meci a fost sub așteptări. Jamaicanele au profitat de ocaziile create și au reușit o performanță istorică, în timp ce formația pregătită de Emma Hayes nu a reușit să revină pe tabelă în repriza secundă, în ciuda eforturilor depuse pe final.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T14:14:58.753537+00:00",
+      "data_afisaj": "2 decembrie 2026, 16:14"
+    },
+    {
+      "id": "7f25b4bd9883",
+      "titlu": "Oli McBurnie traversează o formă excelentă și impresionează în tricoul celor de la Hull City",
+      "rezumat": "Atacantul Oli McBurnie a devenit unul dintre cei mai eficienți jucători din Europa pe parcursul acestei stagiuni, având o rată de conversie remarcabilă pentru Hull City. În ciuda faptului că echipa sa înregistrează procente scăzute de posesie în meciurile din Premier League, vârful britanic a reușit să marcheze cinci goluri din doar șase șuturi expediate recent pe poartă. Această formă de excepție a contribuit decisiv la urcarea formației pe locul al nouălea în clasament, aducând puncte extrem de important în lupta pentru menținerea în prima ligă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T14:14:58.754756+00:00",
+      "data_afisaj": "2 decembrie 2026, 16:14"
+    },
     {
       "id": "3332181dfb67",
       "titlu": "Cop de 10 ani, scos din stadion în timpul unui meci din Anglia după acuzații de abuz rasist",
