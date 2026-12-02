@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T04:05:11.251497+00:00",
-  "updated_at_afisaj": "2 decembrie 2026, 06:05",
+  "updated_at": "2026-12-02T05:24:18.403160+00:00",
+  "updated_at_afisaj": "2 decembrie 2026, 07:24",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,53 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 120,
+  "numar_stiri": 124,
   "stiri": [
+    {
+      "id": "003501c31260",
+      "titlu": "Gigi Becali a anunțat trei transferuri la FCSB",
+      "rezumat": "Patronul clubului FCSB, Gigi Becali, a anunțat realizarea a trei transferuri importante pentru întărirea lotului. Conform declarațiilor finanțatorului, jucătorii au intrat deja în posesia pașapoartelor necesare, iar semnarea contractelor este iminentă. Mutările vin în contextul în care campioana României caută soluții pentru a-și îmbunătăți parcursul în competițiile interne și Europene, oficialii roș-albaștrilor concentrându-se pe aducerea unor fotbalisti cu experiență care să aducă un plus de valoare echipei în perspectiva meciurilor din acest sezon.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-02T05:24:18.398193+00:00",
+      "data_afisaj": "2 decembrie 2026, 07:24"
+    },
+    {
+      "id": "f7a4268be40a",
+      "titlu": "Neymar explică plecarea de la Paris Saint-Germain",
+      "rezumat": "Atacantul brazilian Neymar a declarat că nu și-a dorit niciodată să plece de la Paris Saint-Germain și că deteriorarea relației sale cu Kylian Mbappe a contribuit decisiv la despărțirea de clubul parizian în anul 2023. Jucătorul a vorbit deschis despre tensiunile din culise care au dus la finalul aventurii sale pe Parc des Princes, oferind noi detalii despre atmosfera dificilă din vestiarul campioanei Franței în acea perioadă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-02T05:24:18.399737+00:00",
+      "data_afisaj": "2 decembrie 2026, 07:24"
+    },
+    {
+      "id": "727b2b3b8f4b",
+      "titlu": "Se pregătește un sistem de compensare pentru cluburile formatoare din Europa",
+      "rezumat": "Asociația Europeană a Cluburilor a propus introducerea unui nou sistem de compensare prin care cluburile mai mici care contribuie la formarea unor jucători ajunși ulterior la nivelul Ligii Campionilor să primească o parte din veniturile generate de competițiile UEFA. Proiectul urmărește sprijinirea financiară a peste o mie de grupări din ligile inferioare care investesc constant în creșterea tinerilor talente, recunoscând astfel rolul lor esențial în ecosistemul fotbalului european.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T05:24:18.401369+00:00",
+      "data_afisaj": "2 decembrie 2026, 07:24"
+    },
+    {
+      "id": "a8d119a6f2bb",
+      "titlu": "Xabi Alonso comentează reacțiile fanilor lui Chelsea față de Wesley Fofana",
+      "rezumat": "Antrenorul echipei Chelsea, Xabi Alonso, a declarat că suporterii clubului au dreptul să aibă propriile reacții și să-și exprime nemulțumirea, referindu-se la momentele în care fundașul Wesley Fofana a fost huiduit de propriul public în urma recentelor rezultate negative. Tehnicianul spaniol a subliniat importanța unității în cadrul clubului pentru depășirea acestei perioade dificile din Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-02T05:24:18.403139+00:00",
+      "data_afisaj": "2 decembrie 2026, 07:24"
+    },
     {
       "id": "40119311cbec",
       "titlu": "Mikel Arteta susține că Arsenal încă are de recuperat decizii favorabile din partea sistemului VAR",
