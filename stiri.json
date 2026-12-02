@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T05:24:18.403160+00:00",
-  "updated_at_afisaj": "2 decembrie 2026, 07:24",
+  "updated_at": "2026-12-02T13:39:37.567436+00:00",
+  "updated_at_afisaj": "2 decembrie 2026, 15:39",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,65 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 124,
+  "numar_stiri": 129,
   "stiri": [
+    {
+      "id": "3332181dfb67",
+      "titlu": "Cop de 10 ani, scos din stadion în timpul unui meci din Anglia după acuzații de abuz rasist",
+      "rezumat": "Un minor în vârstă de 10 ani a fost îndepărtat din incinta stadionului în timpul partidei dintre Grimsby Town și Colchester United. Măsura a fost luată de urgență după ce mijlocașul echipei oaspete, Moses Sesay, ar fi fost ținta unor injurii rasiste venite din tribune. Forțele de ordine au deschis o anchetă oficială pentru a clarifica circumstanțele exacte în care s-a produs incidentul și pentru a lua măsurile legale care se impun în astfel de situații discriminatorii pe arenele sportive.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-02T13:39:37.561206+00:00",
+      "data_afisaj": "2 decembrie 2026, 15:39"
+    },
+    {
+      "id": "4bc4b7d3d367",
+      "titlu": "Chris Coleman a fost numit noul selecționer al naționalei Lituaniei",
+      "rezumat": "Fostul manager al reprezentativei Țării Galilor, Chris Coleman, a acceptat o nouă provocare în cariera sa de antrenor, fiind desemnat oficial la conducerea tehnică a primei reprezentative a Lituaniei. Experimentat tehnician preia echipa într-un moment de reconstrucție, având ca obiectiv îmbunătățirea parcursului în preliminarii și formarea unui lot competitiv capabil să facă față adversarilor din Europa. Numirea sa este privită drept o infuzie de experiență pentru fotbalul lituanian.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-02T13:39:37.562712+00:00",
+      "data_afisaj": "2 decembrie 2026, 15:39"
+    },
+    {
+      "id": "9ed8908e9b03",
+      "titlu": "Panoul Premier League susține decizia arbitrului privind cartonașul roșu acordat lui Leny Yoro",
+      "rezumat": "Comisia de Incidente Cheie din Premier League a validat decizia inițială a centralului Sam Barrott de a-l elimina pe Leny Yoro în partida pierdută de Manchester United în fața rivalei Liverpool. Deși Federația Engleză de Fotbal anulase ulterior suspendarea jucătorului în urma apelului depus de club, raportul comisiei independente arată că arbitrul a procedat corect pe teren în acea fază tensionată a meciului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-02T13:39:37.564394+00:00",
+      "data_afisaj": "2 decembrie 2026, 15:39"
+    },
+    {
+      "id": "de995e12c860",
+      "titlu": "Sol Campbell a fost inclus în Hall of Fame-ul Premier League",
+      "rezumat": "Fostul fundaș central Sol Campbell a primit o recunoaștere istorică pentru cariera sa remarcabilă, fiind introdus oficial în Hall of Fame-ul Premier League de către membrii existenți. Cunoscut în special pentru evoluțiile legendare din perioada în care a făcut parte din echipa invincibilă a celor de la Arsenal, Campbell a fost omagiat pentru constanța, determinarea și impactul major pe care l-a avut în campionatul Angliei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-02T13:39:37.565899+00:00",
+      "data_afisaj": "2 decembrie 2026, 15:39"
+    },
+    {
+      "id": "17771f86dc6c",
+      "titlu": "Arsenal poartă discuții avansate pentru transferul mijlocașului Nico Paz",
+      "rezumat": "Conducerea clubului Arsenal intensifică demersurile pe piața transferurilor și a demarat discuții oficiale pentru a-l achiziționa pe talentatul mijlocaș Nico Paz. Tunarii își propun să își întărească lotul disponibil pentru partea a doua a sezonului, sperând ca mutarea să le ofere un plus de creativitate și profunzime în cursa acerbă pentru trofeele interne și europene puse în joc.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-02T13:39:37.567415+00:00",
+      "data_afisaj": "2 decembrie 2026, 15:39"
+    },
     {
       "id": "003501c31260",
       "titlu": "Gigi Becali a anunțat trei transferuri la FCSB",
