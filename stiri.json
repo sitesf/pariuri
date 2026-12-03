@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T09:49:26.072220+00:00",
-  "updated_at_afisaj": "3 decembrie 2026, 11:49",
+  "updated_at": "2026-12-03T17:56:04.596867+00:00",
+  "updated_at_afisaj": "3 decembrie 2026, 19:56",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 119,
+  "numar_stiri": 116,
   "stiri": [
+    {
+      "id": "83d3f80dfa08",
+      "titlu": "Lamine Yamal, indisponibil o lună din cauza unei accidentări la coapsă",
+      "rezumat": "Atacantul Barcelonei, Lamine Yamal, va fi absent de pe teren cel puțin până la începutul noului an, în urma unei accidentări suferite la nivelul musculaturii coapsei. Această veste reprezintă o lovitură importantă pentru formația catalană în perioada aglomerată dinaintea iernii. Stafful medical a confirmat că jucătorul va urma un program strict de recuperare pentru a evita riscurile unei recidive. Absența sa va forța banca tehnică să găsească soluții alternative pentru compartimentul ofensiv în următoarele meciuri din competițiile interne și europene.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-03T17:56:04.595542+00:00",
+      "data_afisaj": "3 decembrie 2026, 19:56"
+    },
+    {
+      "id": "2a8ed3d25f63",
+      "titlu": "Kilmarnock l-a demis pe antrenorul Neil McCann",
+      "rezumat": "Clubul scoțian Kilmarnock a anunțat oficial despărțirea de tehnicianul Neil McCann, după mai puțin de un an petrecut pe banca tehnică. Decizia a venit ca urmare a parcursului slab din acest sezon, echipa aflându-se în prezent pe ultimul loc în clasamentul din Scottish Premiership. Conducerea clubului a considerat că este necesară o schimbare imediată la nivelul conducerii tehnice pentru a redresa situația și a evita retrogradarea. Un nou antrenor urmează să fie numit în perioada următoare pentru a pregăti următoarele partide decisive.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-03T17:56:04.596846+00:00",
+      "data_afisaj": "3 decembrie 2026, 19:56"
+    },
     {
       "id": "b33563e78406",
       "titlu": "Eroare VAR recunoscută în Premier League la un meci al lui Arsenal",
@@ -1313,64 +1337,6 @@
       ],
       "data_publicare": "2026-11-26T18:08:09.301917+00:00",
       "data_afisaj": "26 noiembrie 2026, 20:08"
-    },
-    {
-      "id": "3d8c30f3e916",
-      "titlu": "Europa și Conference League LIVE! Bournemouth și Brighton, cu multe schimbări, în acțiune",
-      "rezumat": "(rezumat indisponibil)",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-26T17:36:12.829394+00:00",
-      "data_afisaj": "26 noiembrie 2026, 19:36"
-    },
-    {
-      "id": "1c690366cb61",
-      "titlu": "🚨 Brighton – Universitatea Craiova Live Text Online, de la 19:45, în Conference League. Oltenii vor să producă surpriza în Anglia! Echipele de start",
-      "rezumat": "(rezumat indisponibil)",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-26T17:36:12.830684+00:00",
-      "data_afisaj": "26 noiembrie 2026, 19:36"
-    },
-    {
-      "id": "15e45bd7e9b8",
-      "titlu": "Scandal uriaș la CFR Cluj! Neluțu Varga a luat o decizie radicală: „De la 1 ianuarie e OUT!”",
-      "rezumat": "(rezumat indisponibil)",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-26T17:36:12.831791+00:00",
-      "data_afisaj": "26 noiembrie 2026, 19:36"
-    },
-    {
-      "id": "3d77cb6bfabe",
-      "titlu": "Lammens - portarul lui Man Utd sub o examinare fără precedent",
-      "rezumat": "Portarul lui Manchester United, Senne Lammens, a făcut două greșeli majore în egalul 2-2 cu Sporting - l-ar putea Mauricio Pochettino scoate din echipă?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-26T17:36:12.832740+00:00",
-      "data_afisaj": "26 noiembrie 2026, 19:36"
-    },
-    {
-      "id": "b9a3133d7509",
-      "titlu": "Nici măcar pe banca de 12 rezerve - ce urmează pentru Garnacho?",
-      "rezumat": "Scurta carieră a lui Alejandro Garnacho la Aston Villa pare deja încheiată, deci ce urmează pentru tânărul de 22 de ani?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-26T17:36:12.833712+00:00",
-      "data_afisaj": "26 noiembrie 2026, 19:36"
     }
   ]
 }
