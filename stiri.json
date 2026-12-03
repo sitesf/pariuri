@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:46:32.871356+00:00",
-  "updated_at_afisaj": "3 decembrie 2026, 10:46",
+  "updated_at": "2026-12-03T09:49:26.072220+00:00",
+  "updated_at_afisaj": "3 decembrie 2026, 11:49",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,41 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 116,
+  "numar_stiri": 119,
   "stiri": [
+    {
+      "id": "b33563e78406",
+      "titlu": "Eroare VAR recunoscută în Premier League la un meci al lui Arsenal",
+      "rezumat": "Comisia de arbitri din Anglia a trimis o Notificare oficială către Manchester City prin care a recunoscut că trebuia acordată o lovitură de pedeapsă în urma unui fault comis prin henț de Viktor Gyokeres, atacantul celor de la Arsenal. Această decizie vine în contextul unor controverse continue legate de utilizarea sistemului VAR în campionatul intern, stârnind reacții aprinse în rândul cluburilor și al suporterilor, care cer mai multă transparență și consecvență din partea arbitrilor din teren și a celor din camera video.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-03T09:49:26.069627+00:00",
+      "data_afisaj": "3 decembrie 2026, 11:49"
+    },
+    {
+      "id": "d786c8f2336e",
+      "titlu": "Jose Mourinho a comentat situația lui Jude Bellingham la Real Madrid",
+      "rezumat": "Tehnicianul Jose Mourinho a oferit o declarație inedită cu privire la absența mijlocașului englez Jude Bellingham, suspendat pentru o partidă disputată de Real Madrid pe terenul celor de la Real Sociedad. Antrenorul a descris simbolic situația jucătorului prin comparație cu o detenție pe perioada ispășirii sancțiunii. Real Madrid a reușit totuși să se impună cu un scor de 4-0 în deplasare, menținându-se în fruntea clasamentului din La Liga și confirmând forma excelentă din ultima perioadă a echipei madrilene.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-03T09:49:26.071094+00:00",
+      "data_afisaj": "3 decembrie 2026, 11:49"
+    },
+    {
+      "id": "b9be2d9eb070",
+      "titlu": "Jorginho riscă o suspendare uriașă după un test pozitiv la dopaj",
+      "rezumat": "Mijlocașul italian Jorginho, fost jucător la echipe importante din Premier League precum Arsenal și Chelsea, se confruntă cu riscul unei suspendări majore din activitatea competițională. Potrivit ultimelor rapoarte apărute în presa internațională, acesta ar fi fost depistat pozitiv la o substanță interzisă în cadrul unui control antidoping. Cazul este în curs de investigare de către organismele abilitate, iar o eventuală confirmare a rezultatului ar putea încheia prematur sau afecta grav cariera internațională a fotbalistului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-03T09:49:26.072200+00:00",
+      "data_afisaj": "3 decembrie 2026, 11:49"
+    },
     {
       "id": "3c004d7d4f29",
       "titlu": "Mauricio Pochettino a înregistrat cel mai slab start pe banca lui Manchester United din ultimul secol",
