@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T16:39:04.878619+00:00",
-  "updated_at_afisaj": "4 decembrie 2026, 18:39",
+  "updated_at": "2026-12-04T23:01:42.703516+00:00",
+  "updated_at_afisaj": "5 decembrie 2026, 01:01",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,52 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 110,
+  "numar_stiri": 104,
   "stiri": [
+    {
+      "id": "b8fc1459ab42",
+      "titlu": "Oficialul saudit Turki Alalshikh intenționează să reia negocierile pentru preluarea clubului Derby County",
+      "rezumat": "Turki Alalshikh, oficial guvernamental din Arabia Saudită, pregătiți reluarea demersurilor pentru a prelua clubul Derby County, grupare care evoluează în prezent în Championship. Interesul investitorului pentru preluarea clubului englez reapare după ce discuțiile anterioare nu s-au concretizat. O astfel de preluare ar putea aduce o infuzie financiară considerabilă pentru echipa din liga a doua engleză, oferind clubului noi perspective de dezvoltare pe termen lung și ambiții ridicate pentru revenirea în elita fotbalului din Regatul Unit.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-04T23:01:42.700258+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:01"
+    },
+    {
+      "id": "3d1f6e7a4bdd",
+      "titlu": "Federația de Fotbal din Senegal a depus o contestație oficială după Gala CAF",
+      "rezumat": "Reprezentanții federației de fotbal din Senegal au înaintat un protest oficial către Confederația Africană de Fotbal, exprimându-și nemulțumirea față de faptul că Marocul a dominat autoritar categoriile de premii la gala anuală recent încheiată. Oficialii senegalezi consideră nedrept ca reprezentanții marocani să obțină trofeele pentru cea mai bună echipă, cel mai bun jucător, antrenor și portar, în contextul în care Senegalul și-a adjudecat titlul la Cupa Africii pe teren, dar și în urma disputelor juridice soluționate la tribunalul de arbitraj sportiv.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-04T23:01:42.701403+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:01"
+    },
+    {
+      "id": "a4a7578e18fd",
+      "titlu": "Wilfried Nancy a fost numit noul antrenor principal al echipei Los Angeles FC",
+      "rezumat": "Tehnicianul Wilfried Nancy a fost desemnat la conducerea tehnică a formației Los Angeles FC din Major League Soccer, revenind astfel pe banca unei echipe la aproape un an de la scurta și dificila sa experiență ca antrenor al celor de la Celtic. Anunțul numirii sale a fost făcut public de clubul american la doar două zile după eliminarea din primul tur al play-off-ului MLS. Nancy speră să repete în California parcursul excelent pe care l-a avut anterior pe banca celor de la Columbus Crew.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-04T23:01:42.702405+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:01"
+    },
+    {
+      "id": "c4610170f3f5",
+      "titlu": "Arsenal își menține interesul pentru transferul tânărului atacant Eli Junior Kroupi",
+      "rezumat": "Gruparea londoneză Arsenal analizează o nouă oportunitate de piață pentru a-și întări compartimentul ofensiv, având în vedere dificultățile recente înregistrate la finalizare. Tunarii au inclus pe lista de achiziții un nume promițător din fotbalul european, primind semnale pozitive care le pot facilita realizarea unei mutări viitoare. Conducerea clubului caută soluții ofensive viabile pentru a menține echipa în lupta pentru obiectivele majore din Premier League și competițiile continentale în acest sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-04T23:01:42.703501+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:01"
+    },
     {
       "id": "97c9ab041a51",
       "titlu": "Mikel Arteta exclude posibilitatea împrumutului lui Max Dowman în ianuarie",
@@ -1156,119 +1200,6 @@
       ],
       "data_publicare": "2026-11-27T23:57:03.807697+00:00",
       "data_afisaj": "28 noiembrie 2026, 01:57"
-    },
-    {
-      "id": "87857d94a676",
-      "titlu": "Violențe la meciuri europene, președintele Macron condamnă incidentele",
-      "rezumat": "Mai multe meciuri de fotbal europene desfășurate joi seară au fost marcate de incidente violente, stârnind îngrijorare la nivel înalt. Președintele francez Emmanuel Macron a condamnat ferm tulburările, în special cele de la partida de acasă a lui Olympique Marseille împotriva echipei Levski Sofia. Declarația președintelui subliniază gravitatea situației și necesitatea unor măsuri pentru a preveni astfel de evenimente pe stadioanele europene. Incidentele afectează imaginea fotbalului și siguranța spectatorilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T17:51:25.524380+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "aa2f4fc7c494",
-      "titlu": "Fundașul lui Newcastle United, Sven Botman, suspendat de la condus",
-      "rezumat": "Sven Botman, fundașul echipei Newcastle United, a primit o interdicție de șase luni de a conduce autovehicule. Decizia a fost luată de Tribunalul Magistraților din Newcastle, după ce jucătorul a fost prins folosind telefonul mobil la volan. Această suspendare reprezintă o consecință legală pentru încălcarea regulilor de circulație și îl va afecta pe fotbalist în viața personală și profesională pe durata celor șase luni. Clubul nu a emis încă un comunicat oficial privind impactul asupra carierei sale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T17:51:25.525731+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "b2ed80319bb1",
-      "titlu": "Brad Friedel și un consorțiu american au achiziționat clubul Shrewsbury Town",
-      "rezumat": "Fostul portar al Premier League și internaționalul american Brad Friedel a confirmat achiziția clubului Shrewsbury Town, din League Two, de către un consorțiu american pe care îl conduce. Friedel va ocupa și funcția de director sportiv la noul său club. El a declarat că Shrewsbury Town a îndeplinit toate criteriile dintr-o listă lungă de cerințe pe care le aveau pentru un club. Această mutare marchează o nouă investiție americană în fotbalul englez de ligă inferioară.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-11-27T17:51:25.527018+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "ed7ac1e39bc5",
-      "titlu": "Borussia Dortmund, în lupta pentru titlul din Bundesliga după 15 ani",
-      "rezumat": "Borussia Dortmund, sub conducerea antrenorului Niko Kovac, se află în fruntea clasamentului din Bundesliga și are o șansă de aur de a câștiga campionatul german pentru prima dată în ultimii 15 ani. Cu Bayern Munchen într-o perioadă mai vulnerabilă, fanii și analiștii se întreabă dacă Dortmund poate evita \"coșmarurile\" din trecut, când a pierdut titluri în momente cheie. Echipa este hotărâtă să își transforme visul în realitate și să pună capăt dominației bavareze în fotbalul german.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-27T17:51:25.528358+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "834e5ff824d9",
-      "titlu": "Viitorul lui Virgil van Dijk la Liverpool, sub semnul întrebării",
-      "rezumat": "Dejan Lovren, fostul fundaș central al lui Liverpool, a vorbit deschis despre viitorul lui Virgil van Dijk la clubul de pe Anfield. Lovren a sugerat că mandatul lui Van Dijk la Liverpool \"trebuie să se încheie la un moment dat\", alimentând speculațiile privind o posibilă plecare a căpitanului olandez. Declarațiile vin într-un context în care contractul lui Van Dijk ar putea fi un subiect de discuție în viitorul apropiat, iar fanii așteaptă clarificări din partea clubului și a jucătorului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-11-27T17:51:25.529666+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:51"
-    },
-    {
-      "id": "6c5824f096df",
-      "titlu": "Antrenorul principal al lui Arsenal, Renee Slegers, pleacă de comun acord",
-      "rezumat": "Arsenal a anunțat despărțirea de antrenorul principal Renee Slegers, de comun acord, după un început dezamăgitor de sezon. Slegers a condus echipa timp de mai puțin de doi ani, perioadă marcată de performanțe fluctuante. Decizia vine în contextul în care clubul caută o schimbare pentru a redresa parcursul echipei și a îndeplini obiectivele stabilite în competițiile interne și europene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-27T17:17:56.547469+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:17"
-    },
-    {
-      "id": "585362da9e18",
-      "titlu": "Manchester United activează clauza de prelungire a contractului lui Bruno Fernandes până în 2028",
-      "rezumat": "Manchester United a activat opțiunea de prelungire a contractului căpitanului Bruno Fernandes, asigurându-i prezența la club până în anul 2028. Mijlocașul portughez, o figură cheie în echipa lui United, își va continua astfel angajamentul pe termen lung, consolidând stabilitatea lotului pentru sezoanele viitoare. Această decizie subliniază importanța sa în planurile clubului și în strategia pe termen mediu a echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-27T17:17:56.549232+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:17"
-    },
-    {
-      "id": "8df0338a7668",
-      "titlu": "Cluburi din Premier League cer vânzarea forțată a lui Manchester City",
-      "rezumat": "Reprezentanți de rang înalt ai mai multor cluburi din Premier League au declarat pentru BBC Sport că proprietarii lui Manchester City ar trebui să fie forțați să vândă clubul. Această cerere vine ca o potențială sancțiune pentru încălcarea regulilor financiare, adăugând o nouă dimensiune controversatei investigații în curs. Solicitarea reflectă tensiunile crescânde din liga engleză și presiunea asupra autorităților de reglementare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T17:17:56.550880+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:17"
-    },
-    {
-      "id": "f4fb0d14b03a",
-      "titlu": "Viitorul lui Jamal Musiala la Bayern Munchen, incert din cauza unei afecțiuni medicale pe termen lung",
-      "rezumat": "Viitorul lui Jamal Musiala la Bayern Munchen este pus sub semnul întrebării, deoarece jucătorul se va confrunta cu o afecțiune medicală pe tot parcursul vieții, conform BBC Sport. Există îngrijorări că internaționalul german ar putea să nu mai atingă niciodată nivelul său anterior de performanță. Această situație ridică semne de întrebare cu privire la parcursul său profesional și la modul în care Bayern va gestiona această provocare medicală majoră.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T17:17:56.552699+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:17"
-    },
-    {
-      "id": "51cc38e5c2f9",
-      "titlu": "Aripa lui Tottenham, Savio, va rata meciurile din perioada sărbătorilor din cauza unei accidentări",
-      "rezumat": "Aripa lui Tottenham, Savio, va fi indisponibil pentru meciurile din perioada sărbătorilor de iarnă, după ce a suferit o nouă accidentare. Managerul Roberto de Zerbi a confirmat că jucătorul ar putea lipsi de pe teren până la 80 de zile. Această veste reprezintă o lovitură pentru planurile echipei, care se va confrunta cu un program încărcat fără un jucător important în ofensivă, afectând opțiunile tactice ale antrenorului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T17:17:56.554472+00:00",
-      "data_afisaj": "27 noiembrie 2026, 19:17"
     }
   ]
 }
