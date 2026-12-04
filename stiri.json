@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T18:33:59.917474+00:00",
-  "updated_at_afisaj": "3 decembrie 2026, 20:33",
+  "updated_at": "2026-12-04T15:43:33.096237+00:00",
+  "updated_at_afisaj": "4 decembrie 2026, 17:43",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,52 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 114,
+  "numar_stiri": 108,
   "stiri": [
+    {
+      "id": "6cdfa722d272",
+      "titlu": "Mauricio Pochettino îi cere lui Bruno Fernandes mai mult calm în relația cu arbitrii",
+      "rezumat": "Tehnicianul lui Manchester United, Mauricio Pochettino, i-a transmis căpitanului echipei, Bruno Fernandes, că trebuie să își îmbunătățească comportamentul și manierele atunci când poartă discuții cu oficialii meciurilor. Antrenorul argentinian a accentuat importanța păstrării calmului pe teren, în contextul în care formația de pe Old Trafford traversează o perioadă dificilă și are nevoie de o disciplină riguroasă din partea liderilor săi pentru a depăși momentele tensionate din meciuri.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-04T15:43:33.091751+00:00",
+      "data_afisaj": "4 decembrie 2026, 17:43"
+    },
+    {
+      "id": "9f616e42958b",
+      "titlu": "Organul de arbitraj a recunoscut o eroare la golul marcat de Liverpool împotriva lui Sunderland",
+      "rezumat": "Reprezentanții clubului Sunderland au anunțat că organismul responsabil cu arbitrajul profesionist a recunoscut existența unei erori de joc în faza premergătoare primului gol marcat de Liverpool. Incidentul s-a petrecut în timpul partidei în care „cormoranii” s-au impus cu scorul de 2-1 pe stadionul Anfield, decizia arbitrilor stârnind controverse în tabăra oaspeților, care au cerut clarificări oficiale privind fazele litigioase din campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-04T15:43:33.093276+00:00",
+      "data_afisaj": "4 decembrie 2026, 17:43"
+    },
+    {
+      "id": "5e876e3141f3",
+      "titlu": "Două jucătoare din WSL și-au cerut scuze public pentru utilizarea unui limbaj rasist",
+      "rezumat": "Fotbalistele Caitlin Dijkstra și Marisa Olislagers, care evoluează în Women's Super League, alături de colega lor de națională Janou Levels, au emis scuze publice pentru utilizarea unui limbaj rasist în cadrul unor comentarii publicate pe rețelele de socializare în trecut. Cazul a intrat în atenția opiniei publice și a autorităților sportive, accentuând necesitatea unei conduite adecvate din partea sportivilor profesioniști pe platformele digitale.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-04T15:43:33.094813+00:00",
+      "data_afisaj": "4 decembrie 2026, 17:43"
+    },
+    {
+      "id": "397f702ec509",
+      "titlu": "Virgil van Dijk a organizat o vizită a lotului Liverpool la muzeul clubului",
+      "rezumat": "Căpitanul echipei Liverpool, Virgil van Dijk, a organizat un tur ghidat pentru întregul lot de jucători în cadrul muzeului oficial al clubului de pe Anfield. Această acțiune a avut rolul unei ședințe de coeziune a grupului, oferind noilor fotbaliști oportunitatea de a înțelege mai bine istoria clubului, tradiția celor șase Cupe Europene cucerite, precum și legătura profundă pe care clubul o are cu comunitatea locală.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-04T15:43:33.096219+00:00",
+      "data_afisaj": "4 decembrie 2026, 17:43"
+    },
     {
       "id": "a9d6d86256ea",
       "titlu": "Organul de conducere al arbitrilor recunoaște o eroare VAR în meciul dintre Arsenal și Manchester City",
@@ -1201,120 +1245,6 @@
       ],
       "data_publicare": "2026-11-27T17:17:56.554472+00:00",
       "data_afisaj": "27 noiembrie 2026, 19:17"
-    },
-    {
-      "id": "a4ca98e477c6",
-      "titlu": "Camilo Duran, eroul lui Celtic, menține speranțele europene",
-      "rezumat": "Atacantul Camilo Duran a devenit un jucător esențial pentru Celtic în acest sezon, marcând 15 goluri și contribuind decisiv la menținerea speranțelor echipei în Europa League. Cea mai recentă performanță a sa a fost golul victoriei împotriva echipei Torreense, venit de pe bancă, asigurând un succes vital pentru formația scoțiană în competiția europeană. Contribuția sa este considerată inestimabilă în lupta pentru calificarea în fazele superioare, demonstrând impactul său crucial.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-27T00:54:24.650181+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:54"
-    },
-    {
-      "id": "92b97b42c195",
-      "titlu": "Arbitrul acuzat de ebrietate neagă vehement acuzațiile în Liga Campionilor AFC",
-      "rezumat": "Un arbitru care a fost înlocuit la pauza unui meci din Liga Campionilor AFC Two a negat vehement acuzațiile conform cărora ar fi fost în stare de ebrietate în timpul partidei. Incidentul a stârnit controverse, însă oficialul a declarat că afirmațiile sunt \"complet nefondate\", insistând asupra profesionalismului său. Federația Asiatică de Fotbal nu a emis încă o declarație oficială privind rezultatele unei eventuale investigații, lăsând cazul deschis.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T00:54:24.651551+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:54"
-    },
-    {
-      "id": "23f920792233",
-      "titlu": "Utilizarea gazului ilariant în fotbal: o analiză după cazul Raheem Sterling",
-      "rezumat": "În urma cazului Raheem Sterling, BBC Sport a analizat frecvența utilizării protoxidului de azot, cunoscut sub numele de \"gaz ilariant\", în rândul fotbaliștilor. Articolul subliniază că această substanță a pus capăt unor cariere și ridică semne de întrebare cu privire la prevalența sa în sportul profesionist. Discuția se concentrează pe riscurile asociate și pe măsurile necesare pentru a aborda această problemă în comunitatea fotbalistică, evidențiind necesitatea conștientizării.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T00:54:24.652907+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:54"
-    },
-    {
-      "id": "ecd8f9f0a174",
-      "titlu": "Anglia U21 vizează un al treilea titlu european consecutiv",
-      "rezumat": "Selecționerul Angliei U21, Lee Carsley, a declarat că echipa sa va \"da totul\" pentru a obține un al treilea titlu consecutiv la Campionatele Europene Under-21. Anglia a câștigat ultimele două ediții ale competiției, iar Carsley este hotărât să continue această serie istorică. Declarația vine după o remiză recentă, care nu a diminuat ambițiile echipei de a scrie istorie în fotbalul european de tineret, subliniind încrederea în potențialul jucătorilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T00:54:24.654144+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:54"
-    },
-    {
-      "id": "e50ada55cccc",
-      "titlu": "Chelsea se confruntă cu o criză de formă și probleme interne",
-      "rezumat": "După două înfrângeri consecutive, inclusiv o umilință cu 4-1 în fața lui Leeds pe Stamford Bridge, Chelsea se află într-o perioadă dificilă. Reporterul Sky Sports News, James Savundra, analizează cele mai recente evoluții de la club, inclusiv întrebări despre o posibilă criză și viitorul fundașului Wesley Fofana, după interviul său controversat. Echipa se confruntă cu presiuni crescute din partea fanilor și a presei, iar performanțele slabe generează îngrijorare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-27T00:54:24.655399+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:54"
-    },
-    {
-      "id": "2e84641dfcf2",
-      "titlu": "Crystal Palace obține prima victorie sub comanda lui Thomas Frank în Europa League",
-      "rezumat": "Crystal Palace a înregistrat prima sa victorie sub conducerea noului antrenor Thomas Frank, reușind o revenire spectaculoasă împotriva echipei Real Sociedad în Europa League. Echipa londoneză a învins cu scorul de 2-1, după ce a fost condusă, demonstrând o determinare crescută. Acest rezultat este crucial pentru moralul echipei și marchează un început pozitiv în competiția europeană pentru Frank, care își propune să continue parcursul bun al clubului. Victoria a fost confirmată de mai multe surse sportive internaționale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-27T00:24:08.586862+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:24"
-    },
-    {
-      "id": "d442b3abc7f9",
-      "titlu": "Bournemouth scrie istorie europeană cu a zecea victorie consecutivă",
-      "rezumat": "Bournemouth și-a continuat seria impresionantă de victorii, înregistrând a zecea succes consecutiv în toate competițiile, după ce a învins Celta Vigo cu 2-1 în Europa League. Echipa a reușit să revină de la un gol în minus și cu un jucător eliminat, stabilind două noi recorduri istorice în proces. Fanii echipei visează acum la câștigarea trofeului, unii chiar rezervându-și deja cazare pentru finala competiției. Această performanță remarcabilă subliniază forma excelentă a echipei și ambițiile sale europene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-27T00:24:08.588144+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:24"
-    },
-    {
-      "id": "c0551dc1563c",
-      "titlu": "Speranțele europene ale echipei Hearts atârnă de un fir de păr după înfrângerea cu Monaco",
-      "rezumat": "Antrenorul principal al echipei Hearts, Wouter Vrancken, și-a exprimat atât mândria, cât și dezamăgirea după ce echipa sa a pierdut dramatic cu 3-2 în fața formației Monaco, într-un meci palpitant din Conference League. Înfrângerea pe teren propriu a lăsat speranțele europene ale clubului scoțian într-o situație precară, calificarea fiind acum incertă. Vrancken a lăudat efortul jucătorilor săi, dar a recunoscut că rezultatul este unul dureros, având în vedere miza partidei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-27T00:24:08.589538+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:24"
-    },
-    {
-      "id": "370e3d9b3c4e",
-      "titlu": "Angajați FIFA chemați la audieri într-o investigație a Congresului SUA",
-      "rezumat": "Mai mulți angajați actuali și foști ai FIFA au primit solicitări de a participa la audieri în cadrul unei investigații a Congresului Statelor Unite. Ancheta, inițiată de democrații din Comisia Judiciară a Camerei Reprezentanților, vizează scandalul \"Fifa Forward Enterprise\" și schema de vânzare a activelor, cu posibilitatea ca președintele Gianni Infantino să fie citat pentru a depune mărturie. Această acțiune subliniază presiunea crescândă asupra organismului de conducere al fotbalului mondial.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-27T00:24:08.590848+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:24"
-    },
-    {
-      "id": "30b15f542df7",
-      "titlu": "Incident diplomatic și întrerupere de meci la partida Besiktas vs. Hapoel Be'er-Sheva",
-      "rezumat": "Un meci din Europa League dintre Besiktas și echipa israeliană Hapoel Be'er-Sheva a fost întrerupt și a generat un incident diplomatic, după ce un banner pro-palestinian a fost afișat în tribune. Ministrul de externe al Turciei a discutat cu omologul său georgian în urma evenimentelor de la Batumi, unde poliția a intervenit în tribune. Incidentul subliniază tensiunile politice care pot afecta evenimentele sportive internaționale și necesitatea unor măsuri de securitate sporite.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-27T00:24:08.592193+00:00",
-      "data_afisaj": "27 noiembrie 2026, 02:24"
     }
   ]
 }
