@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T23:01:42.703516+00:00",
-  "updated_at_afisaj": "5 decembrie 2026, 01:01",
+  "updated_at": "2026-12-04T23:37:03.576759+00:00",
+  "updated_at_afisaj": "5 decembrie 2026, 01:37",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 104,
+  "numar_stiri": 106,
   "stiri": [
+    {
+      "id": "d1841d8a247e",
+      "titlu": "Bayern Munchen a învins-o pe Paderborn și a revenit pe primul loc în Bundesliga",
+      "rezumat": "Formația Bayern Munchen s-a impus la limită, scor 1-0, în partida disputată împotriva celor de la Paderborn, reușind astfel să urce din nou pe prima poziție în clasamentul din Bundesliga. Un rol esențial în obținerea acestei victorii l-a avut portarul de rezervă Sven Ulreich, care a avut o prestație remarcabilă și a fost desemnat omul meciului pe parcursul unei apariții rare ca titular în trupa bavareză.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-04T23:37:03.575713+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:37"
+    },
+    {
+      "id": "13851b818701",
+      "titlu": "Bristol Rovers l-a numit pe Ian Evatt în funcția de antrenor principal",
+      "rezumat": "Conducerea clubului Bristol Rovers a decis numirea lui Ian Evatt ca nou antrenor principal al echipei. Tehnicianul a semnat un contract valabil pentru un an și jumătate, având ca misiune redresarea parcursului formației în campionat și îmbunătățirea rezultatelor obținute în această stagiune competițională din fotbalul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-04T23:37:03.576744+00:00",
+      "data_afisaj": "5 decembrie 2026, 01:37"
+    },
     {
       "id": "b8fc1459ab42",
       "titlu": "Oficialul saudit Turki Alalshikh intenționează să reia negocierile pentru preluarea clubului Derby County",
