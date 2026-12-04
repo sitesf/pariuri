@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T15:43:33.096237+00:00",
-  "updated_at_afisaj": "4 decembrie 2026, 17:43",
+  "updated_at": "2026-12-04T16:39:04.878619+00:00",
+  "updated_at_afisaj": "4 decembrie 2026, 18:39",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 108,
+  "numar_stiri": 110,
   "stiri": [
+    {
+      "id": "97c9ab041a51",
+      "titlu": "Mikel Arteta exclude posibilitatea împrumutului lui Max Dowman în ianuarie",
+      "rezumat": "Tehnicianul celor de la Arsenal, Mikel Arteta, a infirmat zvonurile privind o potențială plecare sub formă de împrumut a tânărului mijlocaș Max Dowman în perioada de transferuri din iarnă. Antrenorul spaniol a lămurit situația jucătorului său, menționând că nu există planuri actuale pentru ca acesta să părăsească echipa temporar, în timp ce formația londoneză continuă lupta pentru obiectivele stabilite în acest sezon din Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-04T16:39:04.877080+00:00",
+      "data_afisaj": "4 decembrie 2026, 18:39"
+    },
+    {
+      "id": "ea107553b9bd",
+      "titlu": "Martin O'Neill dorește transferuri în iarnă pentru a întări lotul lui Celtic",
+      "rezumat": "Managerul formației scotiene Celtic, Martin O'Neill, a recunoscut public că echipa sa suferă din punct de vedere fizic și are nevoie de întăriri pentru a face față ritmului competițional. Tehnicianul a subliniat importanța realizării unor transferuri în fereastra de mercato din ianuarie, menite să aducă un plus de consistență și forță lotului pe care îl conduce, în perspectiva meciurilor decisive din a doua parte a sezonului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-04T16:39:04.878347+00:00",
+      "data_afisaj": "4 decembrie 2026, 18:39"
+    },
     {
       "id": "6cdfa722d272",
       "titlu": "Mauricio Pochettino îi cere lui Bruno Fernandes mai mult calm în relația cu arbitrii",
