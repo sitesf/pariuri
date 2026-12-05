@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T22:38:14.240380+00:00",
-  "updated_at_afisaj": "6 decembrie 2026, 00:38",
+  "updated_at": "2026-12-05T22:53:33.774020+00:00",
+  "updated_at_afisaj": "6 decembrie 2026, 00:53",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,54 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 90,
+  "numar_stiri": 91,
   "stiri": [
+    {
+      "id": "8b3ee2e15847",
+      "titlu": "Hull City a pus capăt seriei de invincibilitate a celor de la Bournemouth",
+      "rezumat": "Formația Hull City a obținut o victorie importantă în deplasare, impunându-se cu scorul de 2-0 pe terenul celor de la Bournemouth. Prin acest rezultat de succes, oaspeții au oprit o serie impresionantă de 12 meciuri fără înfrângere a adversarilor din Premier League. Victoria a fost conturată prin câte un gol marcat în fiecare repriză a partidului disputat la Vitality Stadium, confirmând forma excelentă a echipei învingătoare în aceasta etapă a campionatului englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:53:33.771181+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:53"
+    },
+    {
+      "id": "7dc526dc004e",
+      "titlu": "Wolverhampton a învins-o pe Southampton și a urcat pe primul loc în Championship",
+      "rezumat": "Echipa Wolverhampton a realizat o demonstrație de forță pe teren propriu, surclasând-o pe Southampton cu scorul de 4-1 pe Molineux. În urma acestui succes categoric, gazdele au preluat fotoliul de lider în clasamentul din Championship pentru prima dată în acest sezon competițional. Un autogol al lui Jack Stephens și reușitele semnate de Mateus Mané și Adam Armstrong au consfințit dominația clară a echipei victorioase pe parcursul întregii confruntări fotbalistice din liga secundă engleză.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:53:33.772120+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:53"
+    },
+    {
+      "id": "892242707b16",
+      "titlu": "Dominic Calvert-Lewin aduce victoria pentru Leeds United în prelungirile meciului cu Ipswich",
+      "rezumat": "Atacantul Dominic Calvert-Lewin a fost din nou eroul celor de la Leeds United, marcat un gol decisiv în minutele de prelungire ale partidei disputate împotriva formației Ipswich Town. Reușita târzie a stabilit scorul final și a menținut vii speranțele suporterilor pentru o clasare europeană la finalul sezonului actual din Premier League. Deși jocul prestat de gazde nu a strălucit prin aspectul artistic, cele trei puncte obținute consolidează parcursul pozitiv al echipei sub comanda tehnicianului Daniel Farke.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:53:33.773066+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:53"
+    },
+    {
+      "id": "ba647ab9e169",
+      "titlu": "Hearts s-a impus categoric în fața celor de la St Mirren în campionatul Scoției",
+      "rezumat": "Formația Hearts și-a demonstrat din plin potențiale ofensiv, obținând o victorie categorică cu 5-0 pe terenul celor de la St Mirren în runda programată din Scottish Premiership. Oaspeții și-au menținut astfel ritmul excelent de marcare și rămân ferm angrenați în lupta strânsă pentru titlul de campioană a Scoției. Această demonstrație de forță confirmă forma de moment excelentă a echipei, care continuă să pună presiune constantă pe formațiile din fruntea clasamentului intern.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:53:33.774002+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:53"
+    },
     {
       "id": "adfff640167f",
       "titlu": "Manchester City a remizat cu Brentford după un gol primit pe final",
@@ -1016,40 +1062,6 @@
       ],
       "data_publicare": "2026-11-29T16:03:50.365227+00:00",
       "data_afisaj": "29 noiembrie 2026, 18:03"
-    },
-    {
-      "id": "aec74a94bd96",
-      "titlu": "Ipswich Town obține o remiză spectaculoasă împotriva lui Aston Villa",
-      "rezumat": "Ipswich Town a revenit de două ori de la scor deficitar pentru a obține o remiză de 2-2 cu Aston Villa. Acest rezultat extinde seria de meciuri fără înfrângere a lui Aston Villa în Premier League la opt partide. Meciul a fost unul plin de emoție, cu ambele echipe luptând pentru puncte prețioase. Pentru Ipswich, remiza reprezintă un punct important obținut pe teren propriu împotriva unei echipe puternice, demonstrând rezistență și capacitate de a reveni în joc.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-28T22:39:31.582396+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:39"
-    },
-    {
-      "id": "3f1af2db40fa",
-      "titlu": "La Liga condamnă abuzurile rasiste împotriva fraților Williams",
-      "rezumat": "Liga spaniolă de fotbal, La Liga, a emis o condamnare fermă a presupuselor abuzuri rasiste la adresa fraților Nico și Iñaki Williams. Incidentul ar fi avut loc în timpul meciului dintre Athletic Club și Malaga, încheiat cu victoria lui Athletic, scor 4-3. Acest eveniment subliniază problema continuă a rasismului în fotbal și necesitatea unor măsuri stricte pentru a combate astfel de comportamente pe stadioane, asigurând un mediu sigur și respectuos pentru toți jucătorii.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-28T22:39:31.584856+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:39"
-    },
-    {
-      "id": "697748facbba",
-      "titlu": "Brentford vizează \"lucruri speciale\" după victoria istorică pe Old Trafford",
-      "rezumat": "Echipa Brentford și-a stabilit obiective ambițioase, vizând calificarea în competițiile europene, după ce a pus capăt unei așteptări de 89 de ani pentru o victorie în deplasare împotriva lui Manchester United. Succesul categoric de pe Old Trafford, scor 4-0, a marcat un moment istoric pentru club și a insuflat încredere în capacitatea echipei de a realiza performanțe notabile în acest sezon. Antrenorul Keith Andrews a lăudat mentalitatea jucătorilor de a se concentra pe performanță.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-28T22:39:31.586240+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:39"
     }
   ]
 }
