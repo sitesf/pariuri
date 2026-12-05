@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:09:30.675085+00:00",
-  "updated_at_afisaj": "5 decembrie 2026, 18:09",
+  "updated_at": "2026-12-05T16:49:04.961831+00:00",
+  "updated_at_afisaj": "5 decembrie 2026, 18:49",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,22 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 93,
+  "numar_stiri": 90,
   "stiri": [
+    {
+      "id": "c2e261e18194",
+      "titlu": "Meciul lui Manchester United cu Coventry a fost amânat din cauza suporterilor",
+      "rezumat": "Partida din Premier League dintre Manchester United și Coventry City a suferit o întârziere considerabilă de aproape două ore, după ce un grup de suporteri nemulțumiți a blocat plecarea autocarului echipei de la baza de antrenament din Carrington. Protestatarii s-au aflat într-un conflict tensionat cu forțele de ordine, care au intervenit pentru a debloca zona. În cele din urmă, autocarul a reușit să plece spre stadion, iar meciul a putut să înceapă cu o întârziere majoră față de programul stabilit inițial de organizatori.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football",
+        "Sky Sports Football",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-05T16:49:04.961783+00:00",
+      "data_afisaj": "5 decembrie 2026, 18:49"
+    },
     {
       "id": "961f882d98bf",
       "titlu": "Chelsea a învins-o pe Liverpool în Premier League",
@@ -1030,52 +1044,6 @@
       ],
       "data_publicare": "2026-11-28T22:26:25.465176+00:00",
       "data_afisaj": "29 noiembrie 2026, 00:26"
-    },
-    {
-      "id": "0bb93d20187a",
-      "titlu": "Ashley Cole, în discuții pentru postul de antrenor la Bristol Rovers",
-      "rezumat": "Fostul fundaș al Angliei și al lui Chelsea, Ashley Cole, poartă discuții cu clubul Bristol Rovers pentru a prelua prima sa funcție de antrenor principal în fotbalul englez. Actualul manager, Steve Evans, este aproape de demitere după o înfrângere acasă cu 3-1. Cole, în vârstă de 45 de ani, a avut anterior o experiență de antrenor la Cesena în Serie B și a început cariera de tehnician la Derby sub Frank Lampard. El este considerat un candidat important pentru a-i succeda lui Evans la clubul din League Two.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-28T16:38:48.477015+00:00",
-      "data_afisaj": "28 noiembrie 2026, 18:38"
-    },
-    {
-      "id": "f6e655d0b777",
-      "titlu": "Tensiuni în Championship: Antrenorul lui Norwich, Philippe Clement, eliminat în remiza cu Preston",
-      "rezumat": "O remiză tensionată, scor 1-1, între Preston și Norwich în Championship a fost marcată de eliminarea antrenorului oaspeților, Philippe Clement, și a antrenorului gazdelor, Chris Lucketti. Sam Field a egalat târziu pentru Norwich în minutul 86, anulând un penalty marcat de Delano Burgzorg cu 12 minute mai devreme. Meciul a fost presărat cu incidente și numeroase cartonașe, reflectând o atmosferă aprinsă pe stadionul Deepdale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-28T16:38:48.478447+00:00",
-      "data_afisaj": "28 noiembrie 2026, 18:38"
-    },
-    {
-      "id": "e68c59e8865b",
-      "titlu": "Swansea City este aproape de a-l numi pe Freyr Alexandersson noul antrenor principal",
-      "rezumat": "Clubul Swansea City este pe punctul de a ajunge la un acord pentru numirea lui Freyr Alexandersson în funcția de antrenor principal. Negocierile sunt avansate, iar anunțul oficial este așteptat în curând. Alexandersson ar urma să preia conducerea tehnică a echipei, marcând o nouă etapă în strategia clubului din Championship.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-28T16:38:48.479716+00:00",
-      "data_afisaj": "28 noiembrie 2026, 18:38"
-    },
-    {
-      "id": "a410d45f45a0",
-      "titlu": "Reacții după debutul lui Pochettino la Manchester United: Echipa, în dificultate după golurile lui Brentford",
-      "rezumat": "Paul Merson a comentat golurile marcate de Brentford împotriva lui Manchester United, într-un meci în care \"Diavolii Roșii\" s-au văzut conduși cu 2-0. Această partidă a marcat debutul lui Mauricio Pochettino pe banca tehnică a lui Manchester United pe Old Trafford, iar rezultatul inițial a generat îngrijorări. Merson a subliniat că echipa pare să fie \"în dificultate\", reflectând presiunea și așteptările mari de la noul antrenor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-28T16:38:48.481822+00:00",
-      "data_afisaj": "28 noiembrie 2026, 18:38"
     }
   ]
 }
