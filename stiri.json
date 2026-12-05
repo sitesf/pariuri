@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:49:04.961831+00:00",
-  "updated_at_afisaj": "5 decembrie 2026, 18:49",
+  "updated_at": "2026-12-05T22:38:14.240380+00:00",
+  "updated_at_afisaj": "6 decembrie 2026, 00:38",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -18,6 +18,69 @@
   },
   "numar_stiri": 90,
   "stiri": [
+    {
+      "id": "adfff640167f",
+      "titlu": "Manchester City a remizat cu Brentford după un gol primit pe final",
+      "rezumat": "Manchester City a ratat oportunitatea de a se apropia de liderul din Premier League, după un rezultat de egalitate, scor 1-1, în deplasarea de la Brentford. Formația gazdă a reușit egalarea în minutul 88 prin Igor Thiago, profitând de o eroare în defensiva oaspeților. Acest rezultat menține lupta strânsă în fruntea clasamentului campionatului englez, în timp ce City continuă să caute constanță în evoluțiile din deplasare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:38:14.235670+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:38"
+    },
+    {
+      "id": "edf7033b67a9",
+      "titlu": "Selecționata feminia a Angliei s-a calificat la Cupa Mondială din 2027",
+      "rezumat": "Echipa națională a Angliei și-a asigurat oficial prezența la turneul final al Cupei Mondiale feminine din 2027, care va avea loc în Brazilia. Jucătoarele conduse de Sarina Wiegman s-au impus fără probleme în runda de calificare, demonstrând o formă solidă și confirmându-statutul de una dintre principalele favorite la trofeul suprem. Reprezentativa continuă astfel seria de performanțe notabile pe scena internațională.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:38:14.236881+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:38"
+    },
+    {
+      "id": "3d24e54cd7b1",
+      "titlu": "Celtic a obținut o victorie categorică și a urcat pe primul loc în Scoția",
+      "rezumat": "Formația Celtic a revenit în fotoliul de lider al primei ligi din Scoția după un succes categoric, scor 5-1, obținut pe teren propriu în fața celor de la St Johnstone. Partida a consemnat momente importante pentru jucătorii cu vechime din lot, care au demonstrat din nou o formă excelentă și au contribuit decisiv la scorul final prin reușite spectaculoase. Victoria consolidează ambițiile campioanei în cursa pentru un nou titlu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:38:14.238061+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:38"
+    },
+    {
+      "id": "fb68e7fa3e78",
+      "titlu": "Crystal Palace a pierdut un avantaj de trei goluri în fața celor de la Aston Villa",
+      "rezumat": "Formația Crystal Palace a suferit o nouă dezamăgire în Premier League, după ce a remizat cu Aston Villa, scor 3-3, deși condusese cu 3-0 la pauză. Oaspeții au revenit spectaculos în actul secund, egalând situația pe tabela de marcaj în prelungirile partidei. Rezultatul menține presiunea uriașă asupra băncii tehnice și evidențiază problemele defensive majore ale echipei gazdă în acest sezon.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-05T22:38:14.239270+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:38"
+    },
+    {
+      "id": "ccaa85063162",
+      "titlu": "Inter a revenit miraculos de la 1-4 în meciul cu Frosinone",
+      "rezumat": "Campioana Italiei a evitat o înfrângere rușinoasă în Serie A, după ce a recuperat un ecart de trei goluri pe terenul celor de la Frosinone, partida încheindu-se la egalitate, scor 4-4. Gazdele au controlat prima repriză și au condus clar, însă o repriză secundă mult mai ofensivă a oaspeților a adus două goluri decisive în ultimele minute, stabilind rezultatul final și păstrând echipa în zona fruntașă a clasamentului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-05T22:38:14.240360+00:00",
+      "data_afisaj": "6 decembrie 2026, 00:38"
+    },
     {
       "id": "c2e261e18194",
       "titlu": "Meciul lui Manchester United cu Coventry a fost amânat din cauza suporterilor",
@@ -987,63 +1050,6 @@
       ],
       "data_publicare": "2026-11-28T22:39:31.586240+00:00",
       "data_afisaj": "29 noiembrie 2026, 00:39"
-    },
-    {
-      "id": "da25cf36a908",
-      "titlu": "Cristi Chivu, lăudat de presa italiană după meciul Inter U19 – Genoa",
-      "rezumat": "Antrenorul român Cristi Chivu a primit aprecieri pozitive din partea presei italiene în urma performanței echipei sale, Inter U19, în meciul împotriva formației Genoa. Publicațiile sportive din Italia au evidențiat tactica și rezultatele obținute de Chivu la conducerea echipei de tineret a lui Inter, sugerând o evoluție promițătoare în cariera sa de antrenor. Această recunoaștere subliniază impactul său în dezvoltarea tinerilor jucători și potențialul său de a progresa în fotbalul european.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-28T22:26:25.457996+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:26"
-    },
-    {
-      "id": "b87a58fc68b5",
-      "titlu": "Cartonașe roșii pentru Bellingham și Kimmich în meciurile din La Liga și Bundesliga",
-      "rezumat": "Jude Bellingham de la Real Madrid și Joshua Kimmich de la Bayern Munchen au fost eliminați în etapele recente din campionatele europene. Bellingham a primit un cartonaș roșu în înfrângerea lui Real Madrid cu Alaves, în timp ce Kimmich a fost trimis la vestiare pentru un gest nesportiv (tragere de păr) în remiza fără goluri a lui Bayern cu Hamburg. Eliminarea lui Kimmich a marcat o săptămână dificilă pentru Bayern, care a înregistrat a doua remiză consecutivă în Bundesliga, rămânând la un punct în spatele liderului Borussia Dortmund.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-28T22:26:25.460148+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:26"
-    },
-    {
-      "id": "47f310ca3b29",
-      "titlu": "Arsenal își consolidează poziția de lider, în timp ce rivalele se luptă să țină pasul în cursa pentru titlu",
-      "rezumat": "Arsenal continuă să domine Premier League, lărgind ecartul față de echipele urmăritoare, Liverpool și Brighton, în ciuda unor rezultate mai puțin convingătoare în ultimele meciuri. Analiza indică o frustrare crescândă în rândul rivalilor, inclusiv Manchester City, care se străduiesc să mențină ritmul impus de echipa lui Mikel Arteta. Chiar și cu mici sincope, \"tunarii\" par să aibă controlul, iar speranțele unei curse strânse pentru titlu se diminuează pe măsură ce Arsenal își demonstrează constanța.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-28T22:26:25.462010+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:26"
-    },
-    {
-      "id": "110673c2f63a",
-      "titlu": "Transformarea lui Leeds United sub Daniel Farke: De la huiduieli la visul european",
-      "rezumat": "Leeds United a cunoscut o ascensiune remarcabilă sub conducerea antrenorului Daniel Farke, ajungând pe locul șase în Premier League și reaprindând speranțele fanilor la o calificare în competițiile europene. Echipa, care în trecut a fost întâmpinată cu huiduieli, a beneficiat de tacticile eficiente ale lui Farke și de o strategie de recrutare inteligentă, fără investiții masive. Această transformare a propulsat Leeds printre echipele de top ale campionatului, demonstrând un progres evolutiv semnificativ.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-28T22:26:25.463597+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:26"
-    },
-    {
-      "id": "eb939708a56d",
-      "titlu": "Abdallah Sima de la Lens a marcat cinci goluri în 38 de minute în Ligue 1",
-      "rezumat": "Atacantul Abdallah Sima a realizat o performanță excepțională, marcând cinci goluri în doar 38 de minute pentru Lens, în victoria împotriva echipei Angers din Ligue 1. Această realizare îl transformă pe Sima în primul jucător care înscrie cinci goluri într-un singur meci în una dintre cele cinci mari ligi europene din 2018 încoace. Prestația sa remarcabilă a contribuit decisiv la succesul echipei sale și a atras atenția asupra talentului său ofensiv.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-28T22:26:25.465176+00:00",
-      "data_afisaj": "29 noiembrie 2026, 00:26"
     }
   ]
 }
