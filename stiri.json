@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T22:41:06.683263+00:00",
-  "updated_at_afisaj": "7 decembrie 2026, 00:41",
+  "updated_at": "2026-12-06T23:00:47.466410+00:00",
+  "updated_at_afisaj": "7 decembrie 2026, 01:00",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 84,
+  "numar_stiri": 81,
   "stiri": [
+    {
+      "id": "ab8c5fd4a0a8",
+      "titlu": "Manchester City a cheltuit sume masive dupa primirea proiectului de verdict",
+      "rezumat": "Noi documente publicate recent arata ca Manchester City a realizat transferuri importante in valoare de 420 de milioane de lire sterline pentru achizitionarea a cinci jucatori in perioada de vara. Aceasta mutare financiara a avut loc dupa ce clubul a intrat in posesia unui proiect de verdict din partea Premier League referitor la acuzatiile de incalcare a regulilor financiare, situatie care continua sa domine actualitatea din fotbalul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-06T23:00:47.465517+00:00",
+      "data_afisaj": "7 decembrie 2026, 01:00"
+    },
+    {
+      "id": "0f92773ce79a",
+      "titlu": "Echipa nationala a Angliei si-ar putea afla adversarii din preliminariile EURO 2028",
+      "rezumat": "Nationala Angliei va evolua in Grupa E a preliminariilor pentru Campionatul European din 2028 alaturi de reprezentativele Suediei, Romaniei si Belarusului, cu conditia sa treaca de barajul din sferturile de finala ale Ligii Natiunilor programat in luna martie. Tragerea la sorti stabileste treptat traseul formatiilor catre turneul final gazduit de natiunile britanice si Irlanda.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-06T23:00:47.466358+00:00",
+      "data_afisaj": "7 decembrie 2026, 01:00"
+    },
     {
       "id": "26e549245cdf",
       "titlu": "Arsenal a remizat cu Tottenham în derby-ul nordului Londonez",
@@ -929,61 +951,6 @@
       ],
       "data_publicare": "2026-11-30T20:00:27.892913+00:00",
       "data_afisaj": "30 noiembrie 2026, 22:00"
-    },
-    {
-      "id": "4458b8fd008d",
-      "titlu": "Richarlison on Man Utd's radar for January - Monday's gossip",
-      "rezumat": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:57:22.180054+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:57"
-    },
-    {
-      "id": "bffc5d28a043",
-      "titlu": "Impressive Bournemouth emerging as Champions League contenders",
-      "rezumat": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:57:22.181550+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:57"
-    },
-    {
-      "id": "81ab37aaa0b7",
-      "titlu": "Maddison stars in Spurs victory over 10-man Sunderland",
-      "rezumat": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:57:22.182990+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:57"
-    },
-    {
-      "id": "8601bf7b2d72",
-      "titlu": "Newcastle earn needed win against high-flying Brighton",
-      "rezumat": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:57:22.184403+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:57"
-    },
-    {
-      "id": "30a321ccca58",
-      "titlu": "Hull hold off late Palace push for back-to-back wins",
-      "rezumat": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:57:22.185848+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:57"
     }
   ]
 }
