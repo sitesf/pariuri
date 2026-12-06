@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:12:20.288760+00:00",
-  "updated_at_afisaj": "6 decembrie 2026, 18:12",
+  "updated_at": "2026-12-06T16:49:00.284182+00:00",
+  "updated_at_afisaj": "6 decembrie 2026, 18:49",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 89,
+  "numar_stiri": 86,
   "stiri": [
+    {
+      "id": "4737ed6ee2e5",
+      "titlu": "Meciul dintre Everton și Fulham s-a încheiat la egalitate",
+      "rezumat": "Partida disputată între formațiile Everton și Fulham s-a terminat la egalitate, scor 2-2, la capătul unui meci viu disputat în Premier League. Ambele echipe au căutat victoria pe parcursul celor 90 de minute, însă punctele au fost împărțite în cele din urmă. Rezultatul menține cele două grupări în lupta pentru obiectivele stabilite în campionat, oferind momente spectaculoase suporterilor prezenți la stadion, dar și o analiză amplă în presa internațională de specialitate.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T16:49:00.283388+00:00",
+      "data_afisaj": "6 decembrie 2026, 18:49"
+    },
+    {
+      "id": "aa000ada05e5",
+      "titlu": "Tragerea la sorți pentru preliminariile Campionatului European din 2028 se anunță complexă",
+      "rezumat": "Tragerea la sorți pentru preliminariile turneului final Euro 2028 programată să se desfășoare duminică promite a fi una dintre cele mai complicate din istoria competiției. Regulile de calificare și statutul gazdelor generează numeroase scenarii pentru națiunile participante care își vor afla adversarii din grupe. Specialiștii analizează detaliat mecanismele stabilite de UEFA pentru această campanie de calificare extrem de așteptată de suporterii din întreaga Europă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-06T16:49:00.284168+00:00",
+      "data_afisaj": "6 decembrie 2026, 18:49"
+    },
     {
       "id": "7ed2900449cc",
       "titlu": "Republica Irlanda s-a calificat la Campionatul Mondial",
@@ -980,64 +1005,6 @@
       ],
       "data_publicare": "2026-11-29T22:33:16.098407+00:00",
       "data_afisaj": "30 noiembrie 2026, 00:33"
-    },
-    {
-      "id": "a4d231b0fe19",
-      "titlu": "Arsenal și Manchester City se confruntă într-un meci decisiv pentru titlu",
-      "rezumat": "Arsenal și Manchester City se pregătesc pentru o confruntare directă în lupta pentru titlul de campioană, un meci care ar putea influența semnificativ deznodământul cursei. Deși importanța sa este evidentă, unii analiști sugerează că rezultatul ar putea fi, în cele din urmă, irelevant pentru ambițiile de titlu ale ambelor echipe, având în vedere complexitatea și durata sezonului. Partida este așteptată cu mare interes, fiind considerată un test crucial pentru ambele formații în vederea consolidării poziției în clasament.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-29T16:44:23.904895+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:44"
-    },
-    {
-      "id": "4c6982279c09",
-      "titlu": "Dubla lui James Maddison, inclusiv un gol direct din corner, aduce victoria lui Tottenham la Sunderland",
-      "rezumat": "James Maddison a fost eroul lui Tottenham, marcând o dublă, inclusiv un gol spectaculos direct dintr-un corner, pentru a asigura o victorie cu 2-0 împotriva lui Sunderland. Meciul s-a desfășurat cu Sunderland în inferioritate numerică, având un jucător eliminat. Acest rezultat o lasă pe Sunderland în zona retrogradării, în timp ce Tottenham își continuă parcursul bun în campionat, consolidându-și poziția în clasament grație performanței excepționale a mijlocașului său.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T16:44:23.906647+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:44"
-    },
-    {
-      "id": "18ebc165b6f5",
-      "titlu": "Bournemouth își extinde seria incredibilă la 11 victorii consecutive după succesul cu Fulham",
-      "rezumat": "Bournemouth a reușit să-și extindă seria remarcabilă de victorii la 11 meciuri consecutive în toate competițiile, după ce a învins-o pe Fulham cu scorul de 2-1. Schimbările inspirate făcute de antrenorul Marco Rose au jucat un rol crucial în obținerea acestui succes. Echipa demonstrează o formă excepțională și o determinare de fier, continuând să impresioneze în campionat și să urce în clasament, confirmând o perioadă de excepție pentru club.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T16:44:23.908146+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:44"
-    },
-    {
-      "id": "79788a79b05f",
-      "titlu": "Oli McBurnie, decisiv în victoria lui Hull, în timp ce Crystal Palace rămâne pe ultimul loc",
-      "rezumat": "Oli McBurnie a continuat forma sa remarcabilă, contribuind cu un gol și o pasă decisivă la victoria surprinzătoare a lui Hull City cu 3-2 împotriva lui Crystal Palace pe Selhurst Park. Această înfrângere extinde seria negativă a \"Vulturilor\" la șase meciuri consecutive fără victorie în Premier League, lăsând echipa antrenorului Thomas Frank pe ultimul loc în clasament. Hull City a reușit să obțină un rezultat important în deplasare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-29T16:44:23.909704+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:44"
-    },
-    {
-      "id": "94f1e27ab563",
-      "titlu": "Brighton suferă o nouă înfrângere, în timp ce Newcastle obține o victorie importantă",
-      "rezumat": "Brighton, o echipă cu un parcurs bun până recent, a înregistrat a doua înfrângere consecutivă în Premier League, după ce a fost învinsă cu 1-0 de Newcastle. Un penalty marcat devreme de Harvey Barnes a fost suficient pentru a asigura victoria echipei lui Jaissle pe Amex Stadium. Acest rezultat reprezintă un succes semnificativ pentru Newcastle și pune presiune pe Brighton, care încearcă să-și mențină poziția în partea superioară a clasamentului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-11-29T16:44:23.911293+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:44"
     }
   ]
 }
