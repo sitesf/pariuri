@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:49:00.284182+00:00",
-  "updated_at_afisaj": "6 decembrie 2026, 18:49",
+  "updated_at": "2026-12-06T22:41:06.683263+00:00",
+  "updated_at_afisaj": "7 decembrie 2026, 00:41",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,43 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 86,
+  "numar_stiri": 84,
   "stiri": [
+    {
+      "id": "26e549245cdf",
+      "titlu": "Arsenal a remizat cu Tottenham în derby-ul nordului Londonez",
+      "rezumat": "Formația Arsenal a obținut un rezultat de egalitate, scor 1-1, în partida disputată împotriva celor de la Tottenham pe terenul acesteia din urmă. Gazdele au deschis scorul printr-o reușită spectaculoasă a lui Mohammed Kudus, însă tunarii au egalat în minutul 74 prin fundașul Gabriel, care a marcat cu o lovitură de cap în urma unei centrări excelente trimise de Declan Rice. În urma acestui rezultat din Premier League, Arsenal își menține poziția fruntașă în clasament.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T22:41:06.681706+00:00",
+      "data_afisaj": "7 decembrie 2026, 00:41"
+    },
+    {
+      "id": "7f58a6ffe99f",
+      "titlu": "Sunderland s-a impus în fața rivalei Newcastle în derby-ul Tyne-Wear",
+      "rezumat": "Echipa Sunderland a obținut o victorie importantă cu scorul de 1-0 în deplasarea din derby-ul Tyne-Wear împotriva celor de la Newcastle United. Unicul gol al întâlnirii a fost marcat din penalty de Trai Hume în prima repriză. Misiunea gazdelor a fost îngreunată considerabil după ce Amar Dedic a fost eliminat de pe teren în urma unui incident considerat neinspirat de staff-ul tehnic, suferind un cartonaș roșu în perioada în care a evoluat din postura de rezervă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T22:41:06.682544+00:00",
+      "data_afisaj": "7 decembrie 2026, 00:41"
+    },
+    {
+      "id": "1a60a877e07f",
+      "titlu": "Real Madrid a remizat pe terenul celor de la Athletic Bilbao",
+      "rezumat": "Gruparea Real Madrid a încheiat la egalitate, scor 1-1, meciul disputat în deplasare contra celor de la Athletic Club. Echipa madrilenă a fost nevoită să evolueze o mare parte din partida din campionatul spaniol cu un jucător mai puțin pe teren, după ce Aurelien Tchouameni a fost eliminat în prima repriză. În urma acestui rezultat de pe San Mames, formația pregătită de tehnicianul său se află la o diferență considerabilă față de liderul din clasament.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T22:41:06.683246+00:00",
+      "data_afisaj": "7 decembrie 2026, 00:41"
+    },
     {
       "id": "4737ed6ee2e5",
       "titlu": "Meciul dintre Everton și Fulham s-a încheiat la egalitate",
@@ -949,62 +984,6 @@
       ],
       "data_publicare": "2026-11-29T22:57:22.185848+00:00",
       "data_afisaj": "30 noiembrie 2026, 00:57"
-    },
-    {
-      "id": "99ed240ebaec",
-      "titlu": "Man City a refuzat penalty-ul de întârziere de către VAR la egalitate furtunoasă cu Arsenal",
-      "rezumat": "Manchester City i s-a refuzat în mod controversat o penalizare pentru timpul oprit într-un egal 2-2 plin de incidente cu liderii Premier League, Arsenal, pe Emirates Stadium.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T22:33:16.092393+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:33"
-    },
-    {
-      "id": "85e1c13dc0d8",
-      "titlu": "Urmărește: Meciul zilei",
-      "rezumat": "Într-o duminică mare de acțiune în Premier League, Arsenal se confruntă cu Manchester City.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:33:16.093834+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:33"
-    },
-    {
-      "id": "df722c1a3761",
-      "titlu": "Handbal flagrant? Fault? Tragere de păr? - Furia lui Man City în remiză Arsenal",
-      "rezumat": "Manchester City va face o plângere oficială cu privire la o serie de decizii cheie în înfrângerea în fața lui Arsenal. Au avut dreptate?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:33:16.095404+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:33"
-    },
-    {
-      "id": "da8e238d439d",
-      "titlu": "Arsenal nu este cel mai bun - dar au rivali realiști la titlu?",
-      "rezumat": "BBC Sport analizează dacă mai există o cursă pentru titlu după egalitatea lui Arsenal cu Manchester City.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:33:16.096951+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:33"
-    },
-    {
-      "id": "99836e77c373",
-      "titlu": "Arsenal și Man City joacă o remiză plină de controverse",
-      "rezumat": "Jurrien Timber reușește să egaleze târziu pentru Arsenal, în timp ce aceștia împart prada cu Man City în meciul cu implicarea VAR în mai multe decizii cheie.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T22:33:16.098407+00:00",
-      "data_afisaj": "30 noiembrie 2026, 00:33"
     }
   ]
 }
