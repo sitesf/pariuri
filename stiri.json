@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T22:53:33.774020+00:00",
-  "updated_at_afisaj": "6 decembrie 2026, 00:53",
+  "updated_at": "2026-12-06T16:12:20.288760+00:00",
+  "updated_at_afisaj": "6 decembrie 2026, 18:12",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,43 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 91,
+  "numar_stiri": 89,
   "stiri": [
+    {
+      "id": "7ed2900449cc",
+      "titlu": "Republica Irlanda s-a calificat la Campionatul Mondial",
+      "rezumat": "Selecționata Republicii Irlanda și-a asigurat prezența la Cupa Mondială după o victorie categorică cu scorul general de 3-0 în dublă manșă împotriva Poloniei, în runda de baraj. Selecționerul Carla Ward și căpitanul Katie McCabe au condus echipa spre această performanță istorică, marcând a doua calificare consecutivă la turneul final pentru reprezentativa feminină a Irlandei, confirmând progresul constant din ultimii ani.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-06T16:12:20.287138+00:00",
+      "data_afisaj": "6 decembrie 2026, 18:12"
+    },
+    {
+      "id": "b9172b41c14f",
+      "titlu": "Premier League a publicat concluziile integrale în cazul acuzațiilor aduse clubului Manchester City",
+      "rezumat": "Premier League a făcut publice motivele scrise ale deciziei luate de o comisie independentă, care a găsit clubul Manchester City vinovat de încălcarea regulilor financiare în repetate rânduri. Documentul detaliat arată că oficiali de rang înalt de la club au fost acuzați că au indus în eroare anchetatorii, în timp ce reprezentanții campioanei Angliei contestă concluziile și susțin că raportul conține erori materiale semnificative de drept și de fapt.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T16:12:20.287957+00:00",
+      "data_afisaj": "6 decembrie 2026, 18:12"
+    },
+    {
+      "id": "f34ef0e60d1b",
+      "titlu": "Avram Glazer recunoaște frustrarea suporterilor lui Manchester United după protestele de la baza de antrenor",
+      "rezumat": "Co-președintele clubului Manchester United, Avram Glazer, a comentat protestele organizate de fani care au întârziat cu aproape o oră și jumătate startul meciului de pe teren propriu împotriva celor de la Coventry. Oficialul clubului a declarat că înțelege nemulțumirea suporterilor și consideră că aceștia au dreptul să își exprime frustrarea, deși a catalogat drept dezamăgitoare acțiunile grupului care a încercat să blocheze autocarul echipei la baza de la Carrington.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-06T16:12:20.288746+00:00",
+      "data_afisaj": "6 decembrie 2026, 18:12"
+    },
     {
       "id": "8b3ee2e15847",
       "titlu": "Hull City a pus capăt seriei de invincibilitate a celor de la Bournemouth",
@@ -1003,65 +1038,6 @@
       ],
       "data_publicare": "2026-11-29T16:44:23.911293+00:00",
       "data_afisaj": "29 noiembrie 2026, 18:44"
-    },
-    {
-      "id": "37a726e5e453",
-      "titlu": "Swansea câștigă derby-ul Țării Galilor de Sud cu 3-0 împotriva lui Cardiff",
-      "rezumat": "Swansea City a obținut o victorie categorică, scor 3-0, împotriva rivalei Cardiff City în derby-ul Țării Galilor de Sud. Acest succes a propulsat echipa înapoi în zona locurilor de play-off din Championship. Pentru Cardiff, înfrângerea a scos în evidență lipsa de profunzime a lotului și o prestație defensivă considerată \"jalnică\" de către observatori, marcând o realitate dură pentru club.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T16:03:50.358701+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:03"
-    },
-    {
-      "id": "90a58e9af923",
-      "titlu": "Protest pașnic al fanilor la centrul de antrenament al lui Manchester United",
-      "rezumat": "Fanii lui Manchester United au organizat un protest la centrul de antrenament Carrington al clubului. Poliția a confirmat că manifestația s-a desfășurat în mod pașnic, fără incidente majore. Protestul vine în contextul unei perioade dificile pentru club, marcată de rezultate slabe și de un început sub așteptări pentru noul antrenor, Mauricio Pochettino, generând nemulțumiri în rândul suporterilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T16:03:50.360384+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:03"
-    },
-    {
-      "id": "352d3effbf26",
-      "titlu": "Bristol Rovers se desparte de antrenorul Steve Evans",
-      "rezumat": "Clubul Bristol Rovers a anunțat despărțirea de antrenorul principal Steve Evans, prin acord mutual. Decizia vine după o serie de rezultate nesatisfăcătoare, culminând cu a zecea înfrângere a sezonului, suferită împotriva echipei Tranmere Rovers. Această schimbare la nivelul băncii tehnice reflectă presiunea rezultatelor și ambiția clubului de a găsi o nouă direcție pentru a-și îmbunătăți performanțele în campionat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-11-29T16:03:50.361849+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:03"
-    },
-    {
-      "id": "d145fc08487f",
-      "titlu": "Liverpool, oprită din avânt de Everton într-un derby intens din Merseyside",
-      "rezumat": "Liverpool a fost oprită din seria victoriilor recente, obținând o remiză intensă, scor 1-1, împotriva rivalei Everton în derby-ul Merseyside. Dominik Szoboszlai a deschis scorul devreme pentru Liverpool, marcând al 300-lea gol al echipei în campionat împotriva lui Everton. Cu toate acestea, Everton a reușit să egaleze printr-un autogol nefericit al lui Jeremie Frimpong, asigurând un punct meritat în cea de-a 249-a ediție a celui mai jucat derby din fotbalul englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-11-29T16:03:50.363601+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:03"
-    },
-    {
-      "id": "140076d70bbd",
-      "titlu": "Imagini noi de la meciul FCSB – Csikszereda 2-0, cu antrenorul Reghecampf",
-      "rezumat": "Site-ul ProSport.ro a publicat două înregistrări video inedite de la partida dintre FCSB și Csikszereda, încheiată cu scorul de 2-0. Aceste filmări aduc în prim-plan momente neobservate anterior cu antrenorul Laurențiu Reghecampf, oferind o perspectivă nouă asupra reacțiilor și implicării sale pe banca tehnică pe parcursul meciului. Detaliile complete sunt disponibile pe platforma sursei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-11-29T16:03:50.365227+00:00",
-      "data_afisaj": "29 noiembrie 2026, 18:03"
     }
   ]
 }
