@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T05:30:01.036420+00:00",
-  "updated_at_afisaj": "8 decembrie 2026, 07:30",
+  "updated_at": "2026-12-08T19:22:29.839692+00:00",
+  "updated_at_afisaj": "8 decembrie 2026, 21:22",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,42 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 76,
+  "numar_stiri": 70,
   "stiri": [
+    {
+      "id": "444e90370d51",
+      "titlu": "Declan Rice și-a prelungit contractul cu Arsenal pe termen lung",
+      "rezumat": "Mijlocașul englez Declan Rice și-a pus semnătura pe un nou contract pe termen lung cu Arsenal, care îl va menține pe Emirates Stadium până în anul 2031. Anunțul oficial a fost făcut de clubul londonez, confirmând astfel importanța jucătorului în angrenajul echipei antrenate pentru sezoanele următoare. Această mutare vine ca o recunoaștere a evoluțiilor sale remarcabile în tricoul tunarilor și asigură stabilitate la mijlocul terenului pentru conducerea tehnică pe termen lung.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-08T19:22:29.838070+00:00",
+      "data_afisaj": "8 decembrie 2026, 21:22"
+    },
+    {
+      "id": "c6a092ebcccb",
+      "titlu": "Federațiile din Asia de Est susțin realegerea lui Gianni Infantino la conducerea FIFA",
+      "rezumat": "Opt federații de fotbal din Asia de Est, printre care se numără China și Coreea de Sud, și-au exprimat oficial susținerea pentru reînnoirea mandatului lui Gianni Infantino în funcția de președinte al FIFA. Decizia reprezintă o lovitură importantă pentru candidatul japonez Kozo Tashima, care planifica să intre în cursă împotriva actualului conducător. Susținerea a fost oficializată în cadrul unei reuniuni a comitetului executiv desfășurate în China, la care a participat în personaj și președintele organismului internațional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-08T19:22:29.838876+00:00",
+      "data_afisaj": "8 decembrie 2026, 21:22"
+    },
+    {
+      "id": "c5da6601215d",
+      "titlu": "Robbie Keane, în discuții avansate preluarea conducerii tehnice la New York City FC",
+      "rezumat": "Fostul internațional irlandez Robbie Keane poartă negocieri oficiale cu oficialii clubului New York City FC pentru a prelua postul vacant de antrenor principal. Echipa din Major League Soccer este în căutarea unui tehnician experimentat care să redreseze parcursul formației în campionat. Tratativele sunt în desfășurare, iar fostul atacant ar putea bifa astfel o nouă experiență importantă ca principal pe banca tehnică în fotbalul nord-american.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-08T19:22:29.839673+00:00",
+      "data_afisaj": "8 decembrie 2026, 21:22"
+    },
     {
       "id": "cca9643cadc3",
       "titlu": "Meciul dintre Chelsea și Manchester United cap de afiș în turul al treilea din Cupa Angliei",
@@ -799,105 +833,6 @@
       ],
       "data_publicare": "2026-12-02T04:05:11.251485+00:00",
       "data_afisaj": "2 decembrie 2026, 06:05"
-    },
-    {
-      "id": "5a532978bd60",
-      "titlu": "După încă o controversă VAR - este un sistem de contestare răspunsul?",
-      "rezumat": "După încă o controversă VAR, EFL Trophy ar putea oferi o soluție - contestările managerilor. Ar putea fi acesta răspunsul?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-01T07:27:14.868370+00:00",
-      "data_afisaj": "1 decembrie 2026, 09:27"
-    },
-    {
-      "id": "e361a21d8389",
-      "titlu": "Palace și Sunderland îl vizează pe Richarlison - Bârfele de marți",
-      "rezumat": "Atacantul lui Tottenham, Richarlison, este subiectul unui interes crescut din partea cluburilor din Premier League, Brighton vizează două vedete în ascensiune de la Barcelona, Brentford este interesată de atacantul polonez Wiktor Nowak, plus altele.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-01T07:27:14.869918+00:00",
-      "data_afisaj": "1 decembrie 2026, 09:27"
-    },
-    {
-      "id": "acb727c41c47",
-      "titlu": "Poate Țara Galilor să o șocheze pe Grainger în play-off-ul Cupei Mondiale?",
-      "rezumat": "O reîntâlnire cu fosta antrenoare Gemma Grainger este un subplot interesant în finala play-off-ului Cupei Mondiale feminine dintre Țara Galilor și Norvegia.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-01T07:27:14.871462+00:00",
-      "data_afisaj": "1 decembrie 2026, 09:27"
-    },
-    {
-      "id": "d0986027fb4e",
-      "titlu": "Cine sunt eu? Plus celelalte quiz-uri de astăzi",
-      "rezumat": "Testează-ți cunoștințele despre fotbal cu quiz-urile de astăzi Cine sunt eu?, Cinci în cinci și Ghicitoare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-01T07:27:14.872896+00:00",
-      "data_afisaj": "1 decembrie 2026, 09:27"
-    },
-    {
-      "id": "8d4bda6ee18d",
-      "titlu": "'Am colege de echipă ale căror familii sunt pe front'",
-      "rezumat": "Atacanta ucraineană accidentată Nicola Kozlova povestește pentru BBC Sport ce ar însemna pentru țara ei calificarea la Cupa Mondială feminină pentru prima dată.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-01T07:27:14.874451+00:00",
-      "data_afisaj": "1 decembrie 2026, 09:27"
-    },
-    {
-      "id": "daea7d37afb9",
-      "titlu": "Cristiano Ronaldo Jr. se antrenează cu echipa de seniori a lui Al-Nassr",
-      "rezumat": "Cristiano Ronaldo Junior, fiul starului portughez, s-a antrenat pentru prima dată cu echipa de seniori a clubului Al-Nassr, unde tatăl său este căpitan. La vârsta de 16 ani, Ronaldo Jr. a participat la sesiunile de pregătire, în timp ce tatăl său, în vârstă de 41 de ani, se antrena la sală. Această mișcare sugerează o posibilă viitoare colaborare pe teren între cei doi, îndeplinind dorința lui Ronaldo Jr. de a juca alături de tatăl său.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-01T06:33:56.227370+00:00",
-      "data_afisaj": "1 decembrie 2026, 08:33"
-    },
-    {
-      "id": "a3c0cf9cd66b",
-      "titlu": "Fostul vânzător de pantofi care inspiră echipa surpriză din Serie A",
-      "rezumat": "Massimiliano Alvini, antrenorul echipei Frosinone, a fost odată un vânzător de pantofi care își planifica călătoriile de vânzări pentru a urmări cei mai buni antrenori din Italia. Acum, echipa sa, Frosinone, este revelația sezonului în Serie A, impresionând prin jocul ofensiv și numărul mare de goluri marcate. Povestea lui Alvini este un exemplu de dedicare și pasiune, demonstrând că experiența non-convențională poate duce la succes în fotbalul de elită.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-01T06:33:56.228644+00:00",
-      "data_afisaj": "1 decembrie 2026, 08:33"
-    },
-    {
-      "id": "c02c9c3de88f",
-      "titlu": "Lovitură pentru Reghecampf: Jucătorii cer schimbarea antrenorului",
-      "rezumat": "Antrenorul Laurențiu Reghecampf se confruntă cu o situație dificilă, după ce jucătorii echipei sale ar fi solicitat schimbarea sa. Conducerea clubului ar fi intrat deja în negocieri pentru a găsi un înlocuitor, indicând o posibilă ruptură între staff-ul tehnic și vestiar. Această criză internă pune sub semnul întrebării viitorul lui Reghecampf la cârma echipei și stabilitatea clubului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-01T06:33:56.229913+00:00",
-      "data_afisaj": "1 decembrie 2026, 08:33"
-    },
-    {
-      "id": "6a1eca40ce30",
-      "titlu": "Nice se bucură de o renaștere, dar fanii continuă să lipsească de la stadion",
-      "rezumat": "OGC Nice a înregistrat șase victorii în ultimele opt meciuri de campionat, egalând numărul de succese obținute în precedentele 36 de partide. În ciuda acestei renașteri spectaculoase după un sezon dezastruos, președintele clubului este frustrat de prezența redusă a fanilor la meciuri, aceștia apărând în număr mare doar la partidele importante. Situația ridică întrebări despre loialitatea suporterilor și despre modul în care clubul poate atrage publicul înapoi pe Allianz Riviera.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-01T06:33:56.231172+00:00",
-      "data_afisaj": "1 decembrie 2026, 08:33"
     }
   ]
 }
