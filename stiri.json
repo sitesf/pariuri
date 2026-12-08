@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T19:22:29.839692+00:00",
-  "updated_at_afisaj": "8 decembrie 2026, 21:22",
+  "updated_at": "2026-12-08T20:01:13.264963+00:00",
+  "updated_at_afisaj": "8 decembrie 2026, 22:01",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 70,
+  "numar_stiri": 71,
   "stiri": [
+    {
+      "id": "1cfe722ef554",
+      "titlu": "Alisson Becker și clubul Liverpool pregătesc un omagiu emoționant pentru Diogo Jota",
+      "rezumat": "Portarul brazilian Alisson Becker a declarat că lumea fotbalului nu trebuie să uite niciodată contribuția adusă de Diogo Jota. Declarația vine în contextul unui eveniment comemorativ organizat înainte de partida din Liga Campionilor dintre Liverpool și Porto. Cele două cluburi la care a evoluat regretatul atacant vor găzdui un moment de reculegere, iar căpitanii Virgil van Dijk și Diogo Costa vor prezenta tricouri comemorative semnate de ambii loturi de jucători, care vor fi înmânate ulterior familiei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-08T20:01:13.264309+00:00",
+      "data_afisaj": "8 decembrie 2026, 22:01"
+    },
     {
       "id": "444e90370d51",
       "titlu": "Declan Rice și-a prelungit contractul cu Arsenal pe termen lung",
