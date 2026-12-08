@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T04:51:48.251092+00:00",
-  "updated_at_afisaj": "8 decembrie 2026, 06:51",
+  "updated_at": "2026-12-08T05:30:01.036420+00:00",
+  "updated_at_afisaj": "8 decembrie 2026, 07:30",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 75,
+  "numar_stiri": 76,
   "stiri": [
+    {
+      "id": "cca9643cadc3",
+      "titlu": "Meciul dintre Chelsea și Manchester United cap de afiș în turul al treilea din Cupa Angliei",
+      "rezumat": "Tragerea la sorți pentru turul al treilea din Cupa Angliei a pus cap în cap formațiile Chelsea și Manchester United pe Stamford Bridge, fiind cel mai important duel din această fază a competiției. Această confruntare directă atrage atenția iubitorilor de fotbal din Regatul Unit, având în vedere rivalitatea istorică dintre cele două cluburi de top din Premier League. În total, au fost stabilite șase partide între formații din prima ligă engleză, oferind suporterilor meciuri de o intensitate maximă și o miză uriașă pentru calificarea în runda următoare a turneului knock-out.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-08T05:30:01.036322+00:00",
+      "data_afisaj": "8 decembrie 2026, 07:30"
+    },
     {
       "id": "cadd526b90a8",
       "titlu": "Meci spectaculos în La Liga: Real Betis s-a impus în fața celor de la Atlético Madrid",
