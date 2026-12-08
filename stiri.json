@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T21:25:20.232543+00:00",
-  "updated_at_afisaj": "7 decembrie 2026, 23:25",
+  "updated_at": "2026-12-08T04:51:48.251092+00:00",
+  "updated_at_afisaj": "8 decembrie 2026, 06:51",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 74,
+  "numar_stiri": 75,
   "stiri": [
+    {
+      "id": "cadd526b90a8",
+      "titlu": "Meci spectaculos în La Liga: Real Betis s-a impus în fața celor de la Atlético Madrid",
+      "rezumat": "Partida dintre Real Betis și Atlético Madrid s-a încheiat cu un scor fabulos, de 6-5, oferind spectatorilor un adevărat spectacol fotbalistic plin de răsturnări de situație. Meciul a inclus unsprezece goluri, zece marcatori diferiți, trei reveniri spectaculoase și un gol decisiv marcat în minutul 99 al prelungirilor. Această confruntare memorabilă a intrat rapid în atenția presei internaționale ca fiind unul dintre cele mai nebunești și spectaculoase meciuri din istoria recentă a campionatului spaniol.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-08T04:51:48.251044+00:00",
+      "data_afisaj": "8 decembrie 2026, 06:51"
+    },
     {
       "id": "16b4a2cd14b5",
       "titlu": "Manchester United va juca în deplasare împotriva celor de la Chelsea în turul al treilea al Cupei Angliei",
