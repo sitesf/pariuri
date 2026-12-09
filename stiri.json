@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T01:43:23.455427+00:00",
-  "updated_at_afisaj": "9 decembrie 2026, 03:43",
+  "updated_at": "2026-12-09T02:13:55.612963+00:00",
+  "updated_at_afisaj": "9 decembrie 2026, 04:13",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 73,
+  "numar_stiri": 75,
   "stiri": [
+    {
+      "id": "f0b696fd560c",
+      "titlu": "Aston Villa, remiză spectaculoasă cu Paris Saint-Germain în Liga Campionilor",
+      "rezumat": "Echipa engleză Aston Villa a ratat o victorie importantă pe teren propriu în fața celor de la Paris Saint-Germain, meciul din faza a ligii a competiției încheindu-se la egalitate, scor 1-1. Deținătorii trofeului au reușit să egaleze pe final prin Willian Pacho, după ce gazdele au condus mare parte din partidă și au beneficiat de o susținere enervantă din tribune. Rezultatul menține echilibrul în clasament pentru ambele formații angrenate în lupta pentru calificare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-09T02:13:55.612125+00:00",
+      "data_afisaj": "9 decembrie 2026, 04:13"
+    },
+    {
+      "id": "3ecc8fa70adf",
+      "titlu": "Manchester United a remizat pe teren propriu cu RB Leipzig în Liga Campionilor",
+      "rezumat": "Manchester United a obținut doar un rezultat de egalitate, scor 1-1, în partida disputată pe Old Trafford împotriva celor de la RB Leipzig. Deși formația germană a controlat jocul și a trimis un număr mare de șuturi spre poartă, echipa engleză a arătat determinare defensivă și spirit de luptă. Acest rezultat subliniază însă necesitatea unor noi întăriri în compartimentul defensiv pentru formația condusă de tehnicianul argentinian în perioada de transferuri din iarnă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-09T02:13:55.612947+00:00",
+      "data_afisaj": "9 decembrie 2026, 04:13"
+    },
     {
       "id": "c4f964284eed",
       "titlu": "Victorie importantă pentru Barcelona în Liga Campionilor în fața celor de la Manchester City",
