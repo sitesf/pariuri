@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T22:10:19.312818+00:00",
-  "updated_at_afisaj": "10 decembrie 2026, 00:10",
+  "updated_at": "2026-12-09T23:05:00.136506+00:00",
+  "updated_at_afisaj": "10 decembrie 2026, 01:05",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 60,
+  "numar_stiri": 62,
   "stiri": [
+    {
+      "id": "4d61c6539b8a",
+      "titlu": "Porto a înviss-o pe Liverpool pe Anfield în runda din Liga Campionilor",
+      "rezumat": "Echipa portugheză Porto a produs surpriza pe stadionul Anfield, reușind să se impună cu o victorie spectaculoasă în fața celor de la Liverpool în meciul din Liga Campionilor. Deși englezii au condus pe tabelă și păreau în controlul partidei, o revenire fabuloasă pe final din partea oaspeților le-a adus acestora toate cele trei puncte, complicând situația englezilor în clasamentul grupei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-09T23:05:00.135823+00:00",
+      "data_afisaj": "10 decembrie 2026, 01:05"
+    },
+    {
+      "id": "62549fd930b0",
+      "titlu": "Borussia Dortmund a învis-o dramatic pe Inter Milano în Liga Campionilor",
+      "rezumat": "Formația germană Borussia Dortmund a obținut o victorie spectaculoasă pe teren propriu, scor 2-1, în fața italienilor de la Inter Milano, în etapa a șasea a fazei ligii din Liga Campionilor. Gazdele au revenit după ce au fost conduse pe tabelă, iar golul decisiv a fost marcat în prelungirile partidei, aducând trei puncte extrem de importante pentru germani în lupta pentru calificare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "GSP.ro",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-09T23:05:00.136490+00:00",
+      "data_afisaj": "10 decembrie 2026, 01:05"
+    },
     {
       "id": "b326a091c78c",
       "titlu": "Tehnicianul Philippe Clement a fost diagnosticat cu cancer pancreatic",
