@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T20:01:13.264963+00:00",
-  "updated_at_afisaj": "8 decembrie 2026, 22:01",
+  "updated_at": "2026-12-09T01:43:23.455427+00:00",
+  "updated_at_afisaj": "9 decembrie 2026, 03:43",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 71,
+  "numar_stiri": 73,
   "stiri": [
+    {
+      "id": "c4f964284eed",
+      "titlu": "Victorie importantă pentru Barcelona în Liga Campionilor în fața celor de la Manchester City",
+      "rezumat": "Formația spaniolă Barcelona s-a impus cu scorul de 2-1 împotriva celor de la Manchester City într-o partidă contând pentru faza grupelor Ligii Campionilor. Golul decisiv marcat de Raphinha a stabilit rezultatul final pe Camp Nou, după ce reușitele anterioare fuseseră semnate de Erling Haaland pentru oaspeți. Acest succes consolidează poziția catalanilor în competiția europeană, în timp ce campionii Angliei au evidențiat o serie de probleme în fața adversarilor de top.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-09T01:43:23.454726+00:00",
+      "data_afisaj": "9 decembrie 2026, 03:43"
+    },
+    {
+      "id": "db6a8b69fc7e",
+      "titlu": "Eșec dur pentru Bayern Munchen pe teren propriu în fața Slaviei Praga",
+      "rezumat": "Echipa germană Bayern Munchen a suferit o înfrângere surprinzătoare pe teren propriu, scor 3-5, în fața formației cehe Slavia Praga, într-un meci spectaculos disputat în Liga Campionilor. Confruntarea a marcat un moment dificil pentru trupa din Bundesliga, care a evoluat fără mai mulți jucători importanți accidentați. Rezultatul a fost catalogat de staff-ul tehnic drept un șec major în lupta pentru calificarea directă în fazele superioare ale competiției continentale.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-09T01:43:23.455411+00:00",
+      "data_afisaj": "9 decembrie 2026, 03:43"
+    },
     {
       "id": "1cfe722ef554",
       "titlu": "Alisson Becker și clubul Liverpool pregătesc un omagiu emoționant pentru Diogo Jota",
