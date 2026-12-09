@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T02:13:55.612963+00:00",
-  "updated_at_afisaj": "9 decembrie 2026, 04:13",
+  "updated_at": "2026-12-09T22:10:19.312818+00:00",
+  "updated_at_afisaj": "10 decembrie 2026, 00:10",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 75,
+  "numar_stiri": 60,
   "stiri": [
+    {
+      "id": "b326a091c78c",
+      "titlu": "Tehnicianul Philippe Clement a fost diagnosticat cu cancer pancreatic",
+      "rezumat": "Antrenorul principal al echipei Norwich City, Philippe Clement, a anunțat că a fost diagnosticat cu cancer pancreatic și va intra într-o perioadă extinsă de concediu medical de la clubul din Championship. Vestea a fost preluată și confirmată de mai multe instituții de presă din Marea Britanie, care i-au urat tehnicianului însănătoșire grabnică în această luptă dificilă cu o problemă gravă de sănătate.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-09T22:10:19.311999+00:00",
+      "data_afisaj": "10 decembrie 2026, 00:10"
+    },
+    {
+      "id": "1a0f870ed882",
+      "titlu": "Christian Eriksen a anunțat retragerea din fotbalul profesional la vârsta de 34 de ani",
+      "rezumat": "Mijlocașul danez Christian Eriksen a luat decizia de a se retrage din activitatea sportivă la vârsta de 34 de ani. Fostul jucător de la Tottenham, Brentford și Manchester United a precizat că decizia îi aparține în totalitate și că niciun medic nu i-a impus să se oprească, încheind astfel o carieră remarcabilă marcată și de revenirea miraculoasă pe teren după episodul de la Campionatul European din 2020.",
+      "categorie": "Fotbal",
+      "surse": [],
+      "data_publicare": "2026-12-09T22:10:19.312804+00:00",
+      "data_afisaj": "10 decembrie 2026, 00:10"
+    },
     {
       "id": "f0b696fd560c",
       "titlu": "Aston Villa, remiză spectaculoasă cu Paris Saint-Germain în Liga Campionilor",
@@ -696,203 +718,6 @@
       ],
       "data_publicare": "2026-12-03T08:46:32.871288+00:00",
       "data_afisaj": "3 decembrie 2026, 10:46"
-    },
-    {
-      "id": "f3ad1614a5ba",
-      "titlu": "Northampton Town s-a despărțit de antrenorul Chris Hogg după un start slab de sezon",
-      "rezumat": "Clubul Northampton Town a anunțat oficial demiterea managerului Chris Hogg, decizie luată în urma unei serii de rezultate negative care au adus echipa în zona periculoasă a clasamentului din League Two. Conducerea clubului a inițiat deja căutările pentru a găsi un nou tehnician care să redreseze situația echipei și să evite retrogradarea. Această schimbare vine pe fondul unei presiuni tot mai mari din partea suporterilor, nemulțumiți de parcursul din prima parte a campionatului, conducerea dorind o reacție rapidă din partea lotului în următoarele etape.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-02T14:14:58.752063+00:00",
-      "data_afisaj": "2 decembrie 2026, 16:14"
-    },
-    {
-      "id": "d371c9d2d624",
-      "titlu": "Selecționata Statelor Unite a suferit o înfrângere neașteptată în fața Jamaicăi în semifinalele CONCACAF W",
-      "rezumat": "Echipa națională feminină a Statelor Unite a înregistrat un eșec surprinzător, scor 1-0, în fața reprezentativei Jamaicăi în semifinalele Campionatului CONCACAF W. Deși americanele obținuseră recent calificarea la Cupa Mondială din 2027 după o victorie categorică împotriva El Salvadorului, prestația din acest meci a fost sub așteptări. Jamaicanele au profitat de ocaziile create și au reușit o performanță istorică, în timp ce formația pregătită de Emma Hayes nu a reușit să revină pe tabelă în repriza secundă, în ciuda eforturilor depuse pe final.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T14:14:58.753537+00:00",
-      "data_afisaj": "2 decembrie 2026, 16:14"
-    },
-    {
-      "id": "7f25b4bd9883",
-      "titlu": "Oli McBurnie traversează o formă excelentă și impresionează în tricoul celor de la Hull City",
-      "rezumat": "Atacantul Oli McBurnie a devenit unul dintre cei mai eficienți jucători din Europa pe parcursul acestei stagiuni, având o rată de conversie remarcabilă pentru Hull City. În ciuda faptului că echipa sa înregistrează procente scăzute de posesie în meciurile din Premier League, vârful britanic a reușit să marcheze cinci goluri din doar șase șuturi expediate recent pe poartă. Această formă de excepție a contribuit decisiv la urcarea formației pe locul al nouălea în clasament, aducând puncte extrem de important în lupta pentru menținerea în prima ligă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T14:14:58.754756+00:00",
-      "data_afisaj": "2 decembrie 2026, 16:14"
-    },
-    {
-      "id": "3332181dfb67",
-      "titlu": "Cop de 10 ani, scos din stadion în timpul unui meci din Anglia după acuzații de abuz rasist",
-      "rezumat": "Un minor în vârstă de 10 ani a fost îndepărtat din incinta stadionului în timpul partidei dintre Grimsby Town și Colchester United. Măsura a fost luată de urgență după ce mijlocașul echipei oaspete, Moses Sesay, ar fi fost ținta unor injurii rasiste venite din tribune. Forțele de ordine au deschis o anchetă oficială pentru a clarifica circumstanțele exacte în care s-a produs incidentul și pentru a lua măsurile legale care se impun în astfel de situații discriminatorii pe arenele sportive.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T13:39:37.561206+00:00",
-      "data_afisaj": "2 decembrie 2026, 15:39"
-    },
-    {
-      "id": "4bc4b7d3d367",
-      "titlu": "Chris Coleman a fost numit noul selecționer al naționalei Lituaniei",
-      "rezumat": "Fostul manager al reprezentativei Țării Galilor, Chris Coleman, a acceptat o nouă provocare în cariera sa de antrenor, fiind desemnat oficial la conducerea tehnică a primei reprezentative a Lituaniei. Experimentat tehnician preia echipa într-un moment de reconstrucție, având ca obiectiv îmbunătățirea parcursului în preliminarii și formarea unui lot competitiv capabil să facă față adversarilor din Europa. Numirea sa este privită drept o infuzie de experiență pentru fotbalul lituanian.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-02T13:39:37.562712+00:00",
-      "data_afisaj": "2 decembrie 2026, 15:39"
-    },
-    {
-      "id": "9ed8908e9b03",
-      "titlu": "Panoul Premier League susține decizia arbitrului privind cartonașul roșu acordat lui Leny Yoro",
-      "rezumat": "Comisia de Incidente Cheie din Premier League a validat decizia inițială a centralului Sam Barrott de a-l elimina pe Leny Yoro în partida pierdută de Manchester United în fața rivalei Liverpool. Deși Federația Engleză de Fotbal anulase ulterior suspendarea jucătorului în urma apelului depus de club, raportul comisiei independente arată că arbitrul a procedat corect pe teren în acea fază tensionată a meciului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-02T13:39:37.564394+00:00",
-      "data_afisaj": "2 decembrie 2026, 15:39"
-    },
-    {
-      "id": "de995e12c860",
-      "titlu": "Sol Campbell a fost inclus în Hall of Fame-ul Premier League",
-      "rezumat": "Fostul fundaș central Sol Campbell a primit o recunoaștere istorică pentru cariera sa remarcabilă, fiind introdus oficial în Hall of Fame-ul Premier League de către membrii existenți. Cunoscut în special pentru evoluțiile legendare din perioada în care a făcut parte din echipa invincibilă a celor de la Arsenal, Campbell a fost omagiat pentru constanța, determinarea și impactul major pe care l-a avut în campionatul Angliei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-02T13:39:37.565899+00:00",
-      "data_afisaj": "2 decembrie 2026, 15:39"
-    },
-    {
-      "id": "17771f86dc6c",
-      "titlu": "Arsenal poartă discuții avansate pentru transferul mijlocașului Nico Paz",
-      "rezumat": "Conducerea clubului Arsenal intensifică demersurile pe piața transferurilor și a demarat discuții oficiale pentru a-l achiziționa pe talentatul mijlocaș Nico Paz. Tunarii își propun să își întărească lotul disponibil pentru partea a doua a sezonului, sperând ca mutarea să le ofere un plus de creativitate și profunzime în cursa acerbă pentru trofeele interne și europene puse în joc.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-02T13:39:37.567415+00:00",
-      "data_afisaj": "2 decembrie 2026, 15:39"
-    },
-    {
-      "id": "003501c31260",
-      "titlu": "Gigi Becali a anunțat trei transferuri la FCSB",
-      "rezumat": "Patronul clubului FCSB, Gigi Becali, a anunțat realizarea a trei transferuri importante pentru întărirea lotului. Conform declarațiilor finanțatorului, jucătorii au intrat deja în posesia pașapoartelor necesare, iar semnarea contractelor este iminentă. Mutările vin în contextul în care campioana României caută soluții pentru a-și îmbunătăți parcursul în competițiile interne și Europene, oficialii roș-albaștrilor concentrându-se pe aducerea unor fotbalisti cu experiență care să aducă un plus de valoare echipei în perspectiva meciurilor din acest sezon.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-02T05:24:18.398193+00:00",
-      "data_afisaj": "2 decembrie 2026, 07:24"
-    },
-    {
-      "id": "f7a4268be40a",
-      "titlu": "Neymar explică plecarea de la Paris Saint-Germain",
-      "rezumat": "Atacantul brazilian Neymar a declarat că nu și-a dorit niciodată să plece de la Paris Saint-Germain și că deteriorarea relației sale cu Kylian Mbappe a contribuit decisiv la despărțirea de clubul parizian în anul 2023. Jucătorul a vorbit deschis despre tensiunile din culise care au dus la finalul aventurii sale pe Parc des Princes, oferind noi detalii despre atmosfera dificilă din vestiarul campioanei Franței în acea perioadă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-02T05:24:18.399737+00:00",
-      "data_afisaj": "2 decembrie 2026, 07:24"
-    },
-    {
-      "id": "727b2b3b8f4b",
-      "titlu": "Se pregătește un sistem de compensare pentru cluburile formatoare din Europa",
-      "rezumat": "Asociația Europeană a Cluburilor a propus introducerea unui nou sistem de compensare prin care cluburile mai mici care contribuie la formarea unor jucători ajunși ulterior la nivelul Ligii Campionilor să primească o parte din veniturile generate de competițiile UEFA. Proiectul urmărește sprijinirea financiară a peste o mie de grupări din ligile inferioare care investesc constant în creșterea tinerilor talente, recunoscând astfel rolul lor esențial în ecosistemul fotbalului european.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T05:24:18.401369+00:00",
-      "data_afisaj": "2 decembrie 2026, 07:24"
-    },
-    {
-      "id": "a8d119a6f2bb",
-      "titlu": "Xabi Alonso comentează reacțiile fanilor lui Chelsea față de Wesley Fofana",
-      "rezumat": "Antrenorul echipei Chelsea, Xabi Alonso, a declarat că suporterii clubului au dreptul să aibă propriile reacții și să-și exprime nemulțumirea, referindu-se la momentele în care fundașul Wesley Fofana a fost huiduit de propriul public în urma recentelor rezultate negative. Tehnicianul spaniol a subliniat importanța unității în cadrul clubului pentru depășirea acestei perioade dificile din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-02T05:24:18.403139+00:00",
-      "data_afisaj": "2 decembrie 2026, 07:24"
-    },
-    {
-      "id": "40119311cbec",
-      "titlu": "Mikel Arteta susține că Arsenal încă are de recuperat decizii favorabile din partea sistemului VAR",
-      "rezumat": "Managerul echipei Arsenal, Mikel Arteta, a declarat public că formația pe care o pregătește încă așteaptă ca deciziile arbitrilor din camera VAR să fie mai echilibrate în favoarea lor. Comentariile vin în contextul numeroaselor controverse recente legate de faze litigioase și henț, tehnicianul spaniol subliniind că echipa sa a pierdut puncte importante din cauza unor erori de interpretare care continuă să stârnească dezbateri aprinse în Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T04:05:11.247619+00:00",
-      "data_afisaj": "2 decembrie 2026, 06:05"
-    },
-    {
-      "id": "ff1bf2e66477",
-      "titlu": "Directorul de fotbal al lui Manchester United, Jason Wilcox, a părăsit clubul",
-      "rezumat": "Manchester United a confirmat oficial despărțirea de directorul de fotbal Jason Wilcox, după o perioadă de doi ani și jumătate petrecută pe Old Trafford. Această plecare de la nivelul conducerii executive vine pe fondul unei reorganizări ample dorite de conducerea minoritară a clubului și adaugă noi semne de întrebare cu privire la stabilitatea instituțională și la viitorul pe termen lung al echipei din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-02T04:05:11.248626+00:00",
-      "data_afisaj": "2 decembrie 2026, 06:05"
-    },
-    {
-      "id": "36dd9cc01a6e",
-      "titlu": "Brandon Thomas-Asante a adus o victorie importantă pentru Coventry City împotriva celor de la Ipswich Town",
-      "rezumat": "Atacantul Brandon Thomas-Asante a marcat primele sale goluri în Premier League, reușind o dublă decisivă pentru Coventry City în partida disputată împotriva formației Ipswich Town. Succesul cu scorul de 2-0 îi ajută pe gazzi să urce în clasament și să se îndepărteze la șase puncte de zona retrogradării, confirmând forma solidă arătată pe teren propriu în această stagiune.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T04:05:11.249641+00:00",
-      "data_afisaj": "2 decembrie 2026, 06:05"
-    },
-    {
-      "id": "72ca9fdddca0",
-      "titlu": "Sistemul inovator de tip VAR, solicitat de antrenori, va fi testat în EFL Trophy",
-      "rezumat": "Organizatorii fotbalului englez au anunțat că o versiune a sistemului video de sprijin care permite antrenorilor să conteste deciziile arbitrilor va fi pilotată în competiția EFL Trophy începând din luna ianuarie. Fiecare tehnician va avea la dispoziție cel puțin două solicitări de revizuire a fazelor în fiecare meci, măsura având rolul de a crește transparența și de a reduce discuțiile controverse legate de arbitraj.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T04:05:11.250582+00:00",
-      "data_afisaj": "2 decembrie 2026, 06:05"
-    },
-    {
-      "id": "dbb3ab71593c",
-      "titlu": "Echipa națională a Angliei feminin este aproape de calificarea la Cupa Mondială",
-      "rezumat": "Reprezentativa feminină a Angliei a obținut o victorie categorică, scor 4-0, în manșa tur a barajului de calificare pentru Cupa Mondială împotriva Ucrainei. Cu un avantaj considerabil obținut în deplasare, echipa condusă de Sarina Wiegman controlează complet propria destinatie fotbalistică înainte de meciul retur programat să se dispute pe stadionul Wembley.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-02T04:05:11.251485+00:00",
-      "data_afisaj": "2 decembrie 2026, 06:05"
     }
   ]
 }
