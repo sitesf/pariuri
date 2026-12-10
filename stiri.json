@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T23:05:00.136506+00:00",
-  "updated_at_afisaj": "10 decembrie 2026, 01:05",
+  "updated_at": "2026-12-10T06:08:14.173189+00:00",
+  "updated_at_afisaj": "10 decembrie 2026, 08:08",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 62,
+  "numar_stiri": 63,
   "stiri": [
+    {
+      "id": "798d0d63d24e",
+      "titlu": "FIFA va impune ca un procent din premiile de la Cupa Mondială Feminină să ajungă la jucătoare",
+      "rezumat": "Federația Internațională de Fotbal a ajuns la un acord de principiu pentru a obliga asociațiile naționale calificate la viitoarea Cupă Mondială Feminină să direcționeze cel puțin treizeci la sută din fondul total de premii către jucătoare. Această măsură vine în sprijinul fotbalului feminin și urmărește garantarea unor compensații financiare corecte pentru sportivele participante la turneul final, stabilind totodată un cadru transparent de distribuire a veniturilor generate de competiție la nivel global.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-10T06:08:14.173139+00:00",
+      "data_afisaj": "10 decembrie 2026, 08:08"
+    },
     {
       "id": "4d61c6539b8a",
       "titlu": "Porto a înviss-o pe Liverpool pe Anfield în runda din Liga Campionilor",
