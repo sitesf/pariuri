@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T06:29:39.495594+00:00",
-  "updated_at_afisaj": "10 decembrie 2026, 08:29",
+  "updated_at": "2026-12-10T23:48:55.025053+00:00",
+  "updated_at_afisaj": "11 decembrie 2026, 01:48",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,41 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 63,
+  "numar_stiri": 54,
   "stiri": [
+    {
+      "id": "e9a25a4d0e38",
+      "titlu": "Thomas Frank exclude plecarea lui Jean-Philippe Mateta de la Crystal Palace în ianuarie",
+      "rezumat": "Managerul echipei Crystal Palace, Thomas Frank, a oferit o garanție fermă că atacantul francez Jean-Philippe Mateta nu va părăsi clubul în perioada de transferuri din luna ianuarie. Oficialul a subliniat că jucătorul este o componentă esențială a lotului și că echipa se concentrează pe menținerea principalilor oameni de bază pentru a continua parcursul pozitiv din actualul sezon competițional, spulberând astfel speculațiile apărute în presa internațională privind un eventual transfer în această iarnă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-10T23:48:55.023574+00:00",
+      "data_afisaj": "11 decembrie 2026, 01:48"
+    },
+    {
+      "id": "7e6f936bbed3",
+      "titlu": "Sistemul VAR cu provocări din partea antrenorilor va fi testat în EFL Trophy",
+      "rezumat": "O variantă inovatoare a sistemului VAR, care le va permite tehnicienilor să conteste anumite decizii luate de arbitri pe teren, urmează să fie pilotată în meciurile din ediția actuală a competiției EFL Trophy. Această măsură experimentală are drept scop creșterea transparenței și reducerea erorilor majore de arbitraj, oferind echipelor o implicare directă prin intermediul unui număr limitat de solicitări oficiale de revizuire a fazelor controversate pe parcursul celor 90 de minute.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-10T23:48:55.024365+00:00",
+      "data_afisaj": "11 decembrie 2026, 01:48"
+    },
+    {
+      "id": "9e7e4ef462e1",
+      "titlu": "Premiul FIFA pentru Pace nu va fi acordat în acest an",
+      "rezumat": "Forul fotbalistic mondial a decis ca trofeul FIFA pentru Pace să nu fie atribuit în acest an, lăsând incertă viitoarea direcție a acestei distincții controversate până în anul 2027. O reuniune a comitetului de responsabilitate socială din cadrul organizației, desfășurată la Zurich, s-a finalizat cu recomandarea adresată comitetului executiv de a analiza propuneri alternative pentru promovarea armoniei sociale, în urma discuțiilor și reacțiilor generate anterior.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-10T23:48:55.025032+00:00",
+      "data_afisaj": "11 decembrie 2026, 01:48"
+    },
     {
       "id": "798d0d63d24e",
       "titlu": "FIFA va impune ca un procent din premiile de la Cupa Mondială Feminină să ajungă la jucătoare",
@@ -614,146 +647,6 @@
       ],
       "data_publicare": "2026-12-04T15:43:33.096219+00:00",
       "data_afisaj": "4 decembrie 2026, 17:43"
-    },
-    {
-      "id": "a9d6d86256ea",
-      "titlu": "Organul de conducere al arbitrilor recunoaște o eroare VAR în meciul dintre Arsenal și Manchester City",
-      "rezumat": "Comisia de arbitri din Anglia a recunoscut oficial că sistemul video de asistență a arbitrilor a comis o eroare majoră în timpul partidei recente dintre Arsenal și Manchester City. Forul a admis că o situație de henț comisă de atacantul Viktor Gyokeres de la Arsenal ar fi trebuit analizată pe monitorul de la marginea terenului printr-un arbitraj video suplimentar, confirmând astfel nemulțumirile exprimate de clubul din Manchester după disputarea confruntării din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-03T18:33:59.914021+00:00",
-      "data_afisaj": "3 decembrie 2026, 20:33"
-    },
-    {
-      "id": "8ea164c6f7de",
-      "titlu": "Sindicatul FIFPRO solicită o perioadă de pauză obligatorie de 14 zile la finalul sezonului pentru toți fotbalistii",
-      "rezumat": "Asociația internațională a fotbalistilor profesioniști a publicat un raport detaliat în care cere introducerea unei perioade stricte de repaus de două săptămâni la sfârșitul fiecărei stagiuni. Măsura propusă urmărește protejarea sănătății fizice și mentale a sportivilor, care sunt supuse unui volum imens de meciuri disputate consecutiv pentru echipele de club și reprezentativele naționale, organismul subliniind că suprasolicitarea a ajuns la cote alarmante în rândul sportivilor de elită.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-03T18:33:59.915678+00:00",
-      "data_afisaj": "3 decembrie 2026, 20:33"
-    },
-    {
-      "id": "8335b121be9c",
-      "titlu": "Aston Villa s-a impus dramatic în fața celor de la Everton după un gol decisiv marcat de tânărul Brian Madjo",
-      "rezumat": "Formația Aston Villa a obținut o victorie extrem de importantă pe teren propriu împotriva celor de la Everton, scor 2-1, punând astfel capăt unei serii negative de șapte meciuri fără succes. Managerul Unai Emery a fost inspirat la mutările făcute de pe bancă, introducându-l pe teren pe tânărul de 17 ani Brian Madjo, care a marcat golul victoriei la scurt timp după ce a fost înlocuit pe teren, aducând trei puncte vitale pentru echipa sa.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-03T18:33:59.917457+00:00",
-      "data_afisaj": "3 decembrie 2026, 20:33"
-    },
-    {
-      "id": "83d3f80dfa08",
-      "titlu": "Lamine Yamal, indisponibil o lună din cauza unei accidentări la coapsă",
-      "rezumat": "Atacantul Barcelonei, Lamine Yamal, va fi absent de pe teren cel puțin până la începutul noului an, în urma unei accidentări suferite la nivelul musculaturii coapsei. Această veste reprezintă o lovitură importantă pentru formația catalană în perioada aglomerată dinaintea iernii. Stafful medical a confirmat că jucătorul va urma un program strict de recuperare pentru a evita riscurile unei recidive. Absența sa va forța banca tehnică să găsească soluții alternative pentru compartimentul ofensiv în următoarele meciuri din competițiile interne și europene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-03T17:56:04.595542+00:00",
-      "data_afisaj": "3 decembrie 2026, 19:56"
-    },
-    {
-      "id": "2a8ed3d25f63",
-      "titlu": "Kilmarnock l-a demis pe antrenorul Neil McCann",
-      "rezumat": "Clubul scoțian Kilmarnock a anunțat oficial despărțirea de tehnicianul Neil McCann, după mai puțin de un an petrecut pe banca tehnică. Decizia a venit ca urmare a parcursului slab din acest sezon, echipa aflându-se în prezent pe ultimul loc în clasamentul din Scottish Premiership. Conducerea clubului a considerat că este necesară o schimbare imediată la nivelul conducerii tehnice pentru a redresa situația și a evita retrogradarea. Un nou antrenor urmează să fie numit în perioada următoare pentru a pregăti următoarele partide decisive.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-03T17:56:04.596846+00:00",
-      "data_afisaj": "3 decembrie 2026, 19:56"
-    },
-    {
-      "id": "b33563e78406",
-      "titlu": "Eroare VAR recunoscută în Premier League la un meci al lui Arsenal",
-      "rezumat": "Comisia de arbitri din Anglia a trimis o Notificare oficială către Manchester City prin care a recunoscut că trebuia acordată o lovitură de pedeapsă în urma unui fault comis prin henț de Viktor Gyokeres, atacantul celor de la Arsenal. Această decizie vine în contextul unor controverse continue legate de utilizarea sistemului VAR în campionatul intern, stârnind reacții aprinse în rândul cluburilor și al suporterilor, care cer mai multă transparență și consecvență din partea arbitrilor din teren și a celor din camera video.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-03T09:49:26.069627+00:00",
-      "data_afisaj": "3 decembrie 2026, 11:49"
-    },
-    {
-      "id": "d786c8f2336e",
-      "titlu": "Jose Mourinho a comentat situația lui Jude Bellingham la Real Madrid",
-      "rezumat": "Tehnicianul Jose Mourinho a oferit o declarație inedită cu privire la absența mijlocașului englez Jude Bellingham, suspendat pentru o partidă disputată de Real Madrid pe terenul celor de la Real Sociedad. Antrenorul a descris simbolic situația jucătorului prin comparație cu o detenție pe perioada ispășirii sancțiunii. Real Madrid a reușit totuși să se impună cu un scor de 4-0 în deplasare, menținându-se în fruntea clasamentului din La Liga și confirmând forma excelentă din ultima perioadă a echipei madrilene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-03T09:49:26.071094+00:00",
-      "data_afisaj": "3 decembrie 2026, 11:49"
-    },
-    {
-      "id": "b9be2d9eb070",
-      "titlu": "Jorginho riscă o suspendare uriașă după un test pozitiv la dopaj",
-      "rezumat": "Mijlocașul italian Jorginho, fost jucător la echipe importante din Premier League precum Arsenal și Chelsea, se confruntă cu riscul unei suspendări majore din activitatea competițională. Potrivit ultimelor rapoarte apărute în presa internațională, acesta ar fi fost depistat pozitiv la o substanță interzisă în cadrul unui control antidoping. Cazul este în curs de investigare de către organismele abilitate, iar o eventuală confirmare a rezultatului ar putea încheia prematur sau afecta grav cariera internațională a fotbalistului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-03T09:49:26.072200+00:00",
-      "data_afisaj": "3 decembrie 2026, 11:49"
-    },
-    {
-      "id": "3c004d7d4f29",
-      "titlu": "Mauricio Pochettino a înregistrat cel mai slab start pe banca lui Manchester United din ultimul secol",
-      "rezumat": "Manchester United continuă parcursul slab din acest sezon după o nouă înfrângere, scor 1-2 pe terenul celor de la Newcastle United. Această serie negativă marchează cel mai slab debut pentru un antrenor principal pe Old Trafford în ultimii 105 ani. Tehnicianul argentinian recunoaște dificultatea provocării cu care se confruntă, echipa sa aflându-se la trei puncte distanță de zona sigură a clasamentului din Premier League după primele etape.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-03T08:46:32.866248+00:00",
-      "data_afisaj": "3 decembrie 2026, 10:46"
-    },
-    {
-      "id": "834a8f488852",
-      "titlu": "Chelsea s-a impus dramatic în minutul de prelungire împotriva celor de la Crystal Palace",
-      "rezumat": "Formația Chelsea a obținut o victorie spectaculoasă pe teren propriu, scor 2-1, în fața rivalei Crystal Palace, grație unor reușite târzii venite în prelungirile partidei. Golul decisiv marcat de tânărul Estêvão a adus o descătușare uriașă pe Stamford Bridge și a mai redus din presiunea uriașă exercitată asupra tehnicianului Xabi Alonso, după un start de sezon considerat extrem de dificil pentru londonezi.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-03T08:46:32.867875+00:00",
-      "data_afisaj": "3 decembrie 2026, 10:46"
-    },
-    {
-      "id": "b343482874ad",
-      "titlu": "Liverpool a învins-o pe Sunderland printr-un gol marcat în prelungirile partidei",
-      "rezumat": "Gruparea Liverpool a reușit să obțină toate cele trei puncte în duelul de pe teren propriu împotriva celor de la Sunderland, impunându-se cu scorul de 1-0. Atacantul francez Bradley Barcola a marcat primul său gol în Premier League în minutul 95, aducând o victorie nesperată pe final pentru echipa lui Andoni Iraola și lăsându-i pe oaspeți profund dezamăgiți după un meci defensiv foarte solid.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-03T08:46:32.869537+00:00",
-      "data_afisaj": "3 decembrie 2026, 10:46"
-    },
-    {
-      "id": "adbafd37049d",
-      "titlu": "Barcelona s-a impus în fața lui Atletico Madrid și s-a desprins în fruntea clasamentului din La Liga",
-      "rezumat": "Formația catalană FC Barcelona a obținut o victorie importantă, scor 2-1, în partida disputată împotriva celor de la Atletico Madrid. Raphinha a deschis scorul din penalty, iar tânărul Lamine Yamal a dus scorul la 2-1 imediat după pauză, consolidând poziția de lider a echipei sale în campionatul spaniol, la o distanță de șase puncte fațăU de principalele urmăritoare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-03T08:46:32.871288+00:00",
-      "data_afisaj": "3 decembrie 2026, 10:46"
     }
   ]
 }
