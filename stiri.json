@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T07:57:32.845437+00:00",
-  "updated_at_afisaj": "11 decembrie 2026, 09:57",
+  "updated_at": "2026-12-11T08:17:09.140468+00:00",
+  "updated_at_afisaj": "11 decembrie 2026, 10:17",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 57,
+  "numar_stiri": 59,
   "stiri": [
+    {
+      "id": "6ea74c77e7ce",
+      "titlu": "Jose Mourinho a condus Real Madrid spre o victorie tactică importantă împotriva celor de la Arsenal",
+      "rezumat": "Tehnicianul Jose Mourinho a demonstrat din nou că poate pregăti impecabil meciurile mari, reușind să anihileze stilul de joc al celor de la Arsenal în partida disputată în Liga Campionilor. Real Madrid s-a impus printr-o organizare defensivă exemplară și o gestionare perfectă a momentelor cheie ale întâlnirii, confirmând renașterea tehnicianului portughez pe o scenă europeană de top. Această victorie subliniază capacitatea experimentatului antrenor de a descifra slăbiciunile adversarilor puternici.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-11T08:17:09.139282+00:00",
+      "data_afisaj": "11 decembrie 2026, 10:17"
+    },
+    {
+      "id": "c4f70cd5ba46",
+      "titlu": "Sunderland a cedat pe terenul celor de la AC Milan într-un duel dificil din Europa League",
+      "rezumat": "Echipa engleză Sunderland a pierdut confruntarea disputată pe legendarul stadion San Siro în cadrul cupelor europene, în fața unei formații experimentate de la AC Milan. Chiar dacă mii de suporteri au făcut deplasarea în Italia pentru a susține echipa, startul slab de partidă le-a complicat misiunea elevilor conduși de tehnician. Conducerea clubului a subliniat totuși că această experiență europeană este extrem de valoroasă pentru dezvoltarea lotului în viitor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football",
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-11T08:17:09.140010+00:00",
+      "data_afisaj": "11 decembrie 2026, 10:17"
+    },
     {
       "id": "ca4cb3cb5d81",
       "titlu": "Bournemouth a suferit primul eșec în Europa League în fața celor de la Viktoria Plzen",
