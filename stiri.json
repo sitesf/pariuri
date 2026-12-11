@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T23:48:55.025053+00:00",
-  "updated_at_afisaj": "11 decembrie 2026, 01:48",
+  "updated_at": "2026-12-11T01:06:53.010344+00:00",
+  "updated_at_afisaj": "11 decembrie 2026, 03:06",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 54,
+  "numar_stiri": 56,
   "stiri": [
+    {
+      "id": "b6bcfa0c91a9",
+      "titlu": "Eșec dur pentru Bournemouth și Crystal Palace în meciurile din Europa League",
+      "rezumat": "Echipele engleze au înregistrat rezultate negative în meciurile recente din Europa League. Bournemouth a pierdut pe teren propriu cu scorul de 3-2 în fața celor de la Viktoria Plzen, după ce a condus în mai multe rânduri pe tabela de marcaj. De asemenea, Crystal Palace a remizat în deplasare, scor 2-2, cu formația poloneză Jagiellonia Bialystok, după ce a ratat din nou avantajul obținut pe parcursul partidei. Ambele formații din Premier League speră la o revenire de formă în următoarele etape europene.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-11T01:06:53.009695+00:00",
+      "data_afisaj": "11 decembrie 2026, 03:06"
+    },
+    {
+      "id": "fcbe8137aaab",
+      "titlu": "Brighton a remizat cu AS Monaco după ce a condus în meciul din Conference League",
+      "rezumat": "Formația Brighton a ratat o oportunitate importantă de a se califica matematic în fazele eliminatorii ale competiției Conference League. Englezii au condus pe tabela de marcaj împotriva celor de la AS Monaco, însă o dublă reușită a adus egalarea pentru oaspeți. Antrenorul echipei a declarat la final că formația sa a irosit victoria prin erori defensive în repriza secundă, ratând șansa de a-și asigura liniștea înaintea ultimei etape din faza grupelor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-11T01:06:53.010327+00:00",
+      "data_afisaj": "11 decembrie 2026, 03:06"
+    },
     {
       "id": "e9a25a4d0e38",
       "titlu": "Thomas Frank exclude plecarea lui Jean-Philippe Mateta de la Crystal Palace în ianuarie",
