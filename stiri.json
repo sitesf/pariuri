@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T01:06:53.010344+00:00",
-  "updated_at_afisaj": "11 decembrie 2026, 03:06",
+  "updated_at": "2026-12-11T07:57:32.845437+00:00",
+  "updated_at_afisaj": "11 decembrie 2026, 09:57",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 56,
+  "numar_stiri": 57,
   "stiri": [
+    {
+      "id": "ca4cb3cb5d81",
+      "titlu": "Bournemouth a suferit primul eșec în Europa League în fața celor de la Viktoria Plzen",
+      "rezumat": "Formația Bournemouth a pierdut meciul disputat împotriva celor de la Viktoria Plzen cu scorul de 3-2 în runda actuală din Europa League. În ciuda reușitelor semnate de Eli Junior Kroupi și Amine Adli, care au adus echipa în avantaj pe parcursul partidere, englezii au cedat pe final și au înregistrat prima înfrângere din aceasta competiție europeană, pierzând șansa de a bifa șase victorii consecutive în grupe.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-11T07:57:32.845383+00:00",
+      "data_afisaj": "11 decembrie 2026, 09:57"
+    },
     {
       "id": "b6bcfa0c91a9",
       "titlu": "Eșec dur pentru Bournemouth și Crystal Palace în meciurile din Europa League",
