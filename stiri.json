@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:17:09.140468+00:00",
-  "updated_at_afisaj": "11 decembrie 2026, 10:17",
+  "updated_at": "2026-12-12T00:15:30.787647+00:00",
+  "updated_at_afisaj": "12 decembrie 2026, 02:15",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,65 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 59,
+  "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "fd4549129b9c",
+      "titlu": "Phil Parkinson critică dur arbitrajul după înfrângerea suferită de Wrexham în fața celor de la Bolton",
+      "rezumat": "Tehnicianul formației Wrexham, Phil Parkinson, și-a exprimat nemulțumirea față de maniera de arbitraj a centralului Gavin Ward, în urma eșecului suferit pe teren propriu, scor 1-0, în partida de campionat disputată împotriva celor de la Bolton Wanderers. Antrenorul a contestat vehement neacordarea unei lovituri de pedeapsă în favoarea echipei sale, o decizie pe care a considerat-o hotărâtoare pentru deznodământul jocului. Această înfrângere întrerupe o serie de rezultate favorabile pentru oaspeți, în timp ce Wrexham rămâne să își regrupeze rândurile pentru următoarele etape din liga secundă a Angliei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-12T00:15:30.784535+00:00",
+      "data_afisaj": "12 decembrie 2026, 02:15"
+    },
+    {
+      "id": "85fba0468390",
+      "titlu": "Selecția pentru Cupa Mondială Feminină 2027: Anglia și-a aflat adversarii din faza grupelor",
+      "rezumat": "Reprezentativa feminine a Angliei a fost repartizată în Grupa B pentru turneul final al Cupei Mondiale din 2027, care se va desfășura în Brazilia. „Leoaicele” vor concura pentru o poziție în fazele eliminatorii alături de selecționatelor Danemarcei, Columbiei și Marocului. Tragerea la sorți a adus confruntări interesante pentru toate echipele calificate, naționala țării gazdă urmând să deschidă competiția pe emblematicul stadion Maracana împotriva Noii Zeelande. Evenimentul a generat un interes uriaș în rândul suporterilor și al analiștilor sportivi internaționali.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-12T00:15:30.785325+00:00",
+      "data_afisaj": "12 decembrie 2026, 02:15"
+    },
+    {
+      "id": "de2a2fdc9ab4",
+      "titlu": "Fostul portar al naționalei Franței și al lui Tottenham, Hugo Lloris, și-a anunțat retragerea din activitate",
+      "rezumat": "Portarul francez Hugo Lloris a pus capăt unei cariere impresionante de fotbalist profesionist la vârsta de 39 de ani. Cunoscut pentru evoluțiile sale de la Tottenham Hotspur, unde a purtat banderola de căpitan pentru o lungă perioadă, și pentru rolul esențial avut în cucerirea titlului mondial cu naționala Franței în 2018, Lloris a decis să agțe mănușile în cui. Decizia marchează retragerea unuia dintre cei mai apreciați și longevivi portari din fotbalul european din ultimele două decenii.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-12T00:15:30.786125+00:00",
+      "data_afisaj": "12 decembrie 2026, 02:15"
+    },
+    {
+      "id": "fc5d5357ea3e",
+      "titlu": "Netflix obține drepturile exclusive de televizare în SUA pentru Cupele Mondiale din 2030 și 2034",
+      "rezumat": "Platforma de streaming Netflix a marcat o lovitură importantă pe piața drepturilor de televizare, reușind să achiziționeze exclusivitatea pentru transmisiile următoarelor două Cupe Mondiale masculine în Statele Unite. Tranzacția, estimată la o sumă record de aproximativ patru miliarde de dolari, reprezintă o schimbare majoră față de partenerii tradiționali de broadcast, precum Fox Sports. Această mutare subliniază expansiunea agresivă a companiilor de streaming în domeniul transmisiilor sportive live la scară globală.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T00:15:30.786871+00:00",
+      "data_afisaj": "12 decembrie 2026, 02:15"
+    },
+    {
+      "id": "be7b4d2358f8",
+      "titlu": "Enzo Maresca prefațează confruntarea cu Chelsea și analizează situația actuală de la Manchester City",
+      "rezumat": "Tehnicianul italian Enzo Maresca se pregătește pentru un meci încărcat de emoție împotriva fostei sale echipe, Chelsea, marcând prima revedere de la despărțirea oficială din sezonul precedent. Înaintea acestei partide, antrenorul a vorbit deschis despre perioada petrecută pe banca londonezilor și despre provocările actuale prin care trece la conducerea campioanei Angliei. Maresca a subliniat că rămâne concentrat pe obiectivele stabilite cu noua sa grupare, în ciuda tensiunilor și a contextului dificil creat în jurul clubului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T00:15:30.787625+00:00",
+      "data_afisaj": "12 decembrie 2026, 02:15"
+    },
     {
       "id": "6ea74c77e7ce",
       "titlu": "Jose Mourinho a condus Real Madrid spre o victorie tactică importantă împotriva celor de la Arsenal",
@@ -574,140 +631,6 @@
       ],
       "data_publicare": "2026-12-05T16:09:30.675029+00:00",
       "data_afisaj": "5 decembrie 2026, 18:09"
-    },
-    {
-      "id": "d1841d8a247e",
-      "titlu": "Bayern Munchen a învins-o pe Paderborn și a revenit pe primul loc în Bundesliga",
-      "rezumat": "Formația Bayern Munchen s-a impus la limită, scor 1-0, în partida disputată împotriva celor de la Paderborn, reușind astfel să urce din nou pe prima poziție în clasamentul din Bundesliga. Un rol esențial în obținerea acestei victorii l-a avut portarul de rezervă Sven Ulreich, care a avut o prestație remarcabilă și a fost desemnat omul meciului pe parcursul unei apariții rare ca titular în trupa bavareză.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-04T23:37:03.575713+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:37"
-    },
-    {
-      "id": "13851b818701",
-      "titlu": "Bristol Rovers l-a numit pe Ian Evatt în funcția de antrenor principal",
-      "rezumat": "Conducerea clubului Bristol Rovers a decis numirea lui Ian Evatt ca nou antrenor principal al echipei. Tehnicianul a semnat un contract valabil pentru un an și jumătate, având ca misiune redresarea parcursului formației în campionat și îmbunătățirea rezultatelor obținute în această stagiune competițională din fotbalul englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-04T23:37:03.576744+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:37"
-    },
-    {
-      "id": "b8fc1459ab42",
-      "titlu": "Oficialul saudit Turki Alalshikh intenționează să reia negocierile pentru preluarea clubului Derby County",
-      "rezumat": "Turki Alalshikh, oficial guvernamental din Arabia Saudită, pregătiți reluarea demersurilor pentru a prelua clubul Derby County, grupare care evoluează în prezent în Championship. Interesul investitorului pentru preluarea clubului englez reapare după ce discuțiile anterioare nu s-au concretizat. O astfel de preluare ar putea aduce o infuzie financiară considerabilă pentru echipa din liga a doua engleză, oferind clubului noi perspective de dezvoltare pe termen lung și ambiții ridicate pentru revenirea în elita fotbalului din Regatul Unit.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-04T23:01:42.700258+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:01"
-    },
-    {
-      "id": "3d1f6e7a4bdd",
-      "titlu": "Federația de Fotbal din Senegal a depus o contestație oficială după Gala CAF",
-      "rezumat": "Reprezentanții federației de fotbal din Senegal au înaintat un protest oficial către Confederația Africană de Fotbal, exprimându-și nemulțumirea față de faptul că Marocul a dominat autoritar categoriile de premii la gala anuală recent încheiată. Oficialii senegalezi consideră nedrept ca reprezentanții marocani să obțină trofeele pentru cea mai bună echipă, cel mai bun jucător, antrenor și portar, în contextul în care Senegalul și-a adjudecat titlul la Cupa Africii pe teren, dar și în urma disputelor juridice soluționate la tribunalul de arbitraj sportiv.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-04T23:01:42.701403+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:01"
-    },
-    {
-      "id": "a4a7578e18fd",
-      "titlu": "Wilfried Nancy a fost numit noul antrenor principal al echipei Los Angeles FC",
-      "rezumat": "Tehnicianul Wilfried Nancy a fost desemnat la conducerea tehnică a formației Los Angeles FC din Major League Soccer, revenind astfel pe banca unei echipe la aproape un an de la scurta și dificila sa experiență ca antrenor al celor de la Celtic. Anunțul numirii sale a fost făcut public de clubul american la doar două zile după eliminarea din primul tur al play-off-ului MLS. Nancy speră să repete în California parcursul excelent pe care l-a avut anterior pe banca celor de la Columbus Crew.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-04T23:01:42.702405+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:01"
-    },
-    {
-      "id": "c4610170f3f5",
-      "titlu": "Arsenal își menține interesul pentru transferul tânărului atacant Eli Junior Kroupi",
-      "rezumat": "Gruparea londoneză Arsenal analizează o nouă oportunitate de piață pentru a-și întări compartimentul ofensiv, având în vedere dificultățile recente înregistrate la finalizare. Tunarii au inclus pe lista de achiziții un nume promițător din fotbalul european, primind semnale pozitive care le pot facilita realizarea unei mutări viitoare. Conducerea clubului caută soluții ofensive viabile pentru a menține echipa în lupta pentru obiectivele majore din Premier League și competițiile continentale în acest sezon competițional.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-04T23:01:42.703501+00:00",
-      "data_afisaj": "5 decembrie 2026, 01:01"
-    },
-    {
-      "id": "97c9ab041a51",
-      "titlu": "Mikel Arteta exclude posibilitatea împrumutului lui Max Dowman în ianuarie",
-      "rezumat": "Tehnicianul celor de la Arsenal, Mikel Arteta, a infirmat zvonurile privind o potențială plecare sub formă de împrumut a tânărului mijlocaș Max Dowman în perioada de transferuri din iarnă. Antrenorul spaniol a lămurit situația jucătorului său, menționând că nu există planuri actuale pentru ca acesta să părăsească echipa temporar, în timp ce formația londoneză continuă lupta pentru obiectivele stabilite în acest sezon din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-04T16:39:04.877080+00:00",
-      "data_afisaj": "4 decembrie 2026, 18:39"
-    },
-    {
-      "id": "ea107553b9bd",
-      "titlu": "Martin O'Neill dorește transferuri în iarnă pentru a întări lotul lui Celtic",
-      "rezumat": "Managerul formației scotiene Celtic, Martin O'Neill, a recunoscut public că echipa sa suferă din punct de vedere fizic și are nevoie de întăriri pentru a face față ritmului competițional. Tehnicianul a subliniat importanța realizării unor transferuri în fereastra de mercato din ianuarie, menite să aducă un plus de consistență și forță lotului pe care îl conduce, în perspectiva meciurilor decisive din a doua parte a sezonului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-04T16:39:04.878347+00:00",
-      "data_afisaj": "4 decembrie 2026, 18:39"
-    },
-    {
-      "id": "6cdfa722d272",
-      "titlu": "Mauricio Pochettino îi cere lui Bruno Fernandes mai mult calm în relația cu arbitrii",
-      "rezumat": "Tehnicianul lui Manchester United, Mauricio Pochettino, i-a transmis căpitanului echipei, Bruno Fernandes, că trebuie să își îmbunătățească comportamentul și manierele atunci când poartă discuții cu oficialii meciurilor. Antrenorul argentinian a accentuat importanța păstrării calmului pe teren, în contextul în care formația de pe Old Trafford traversează o perioadă dificilă și are nevoie de o disciplină riguroasă din partea liderilor săi pentru a depăși momentele tensionate din meciuri.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-04T15:43:33.091751+00:00",
-      "data_afisaj": "4 decembrie 2026, 17:43"
-    },
-    {
-      "id": "9f616e42958b",
-      "titlu": "Organul de arbitraj a recunoscut o eroare la golul marcat de Liverpool împotriva lui Sunderland",
-      "rezumat": "Reprezentanții clubului Sunderland au anunțat că organismul responsabil cu arbitrajul profesionist a recunoscut existența unei erori de joc în faza premergătoare primului gol marcat de Liverpool. Incidentul s-a petrecut în timpul partidei în care „cormoranii” s-au impus cu scorul de 2-1 pe stadionul Anfield, decizia arbitrilor stârnind controverse în tabăra oaspeților, care au cerut clarificări oficiale privind fazele litigioase din campionat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-04T15:43:33.093276+00:00",
-      "data_afisaj": "4 decembrie 2026, 17:43"
-    },
-    {
-      "id": "5e876e3141f3",
-      "titlu": "Două jucătoare din WSL și-au cerut scuze public pentru utilizarea unui limbaj rasist",
-      "rezumat": "Fotbalistele Caitlin Dijkstra și Marisa Olislagers, care evoluează în Women's Super League, alături de colega lor de națională Janou Levels, au emis scuze publice pentru utilizarea unui limbaj rasist în cadrul unor comentarii publicate pe rețelele de socializare în trecut. Cazul a intrat în atenția opiniei publice și a autorităților sportive, accentuând necesitatea unei conduite adecvate din partea sportivilor profesioniști pe platformele digitale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-04T15:43:33.094813+00:00",
-      "data_afisaj": "4 decembrie 2026, 17:43"
-    },
-    {
-      "id": "397f702ec509",
-      "titlu": "Virgil van Dijk a organizat o vizită a lotului Liverpool la muzeul clubului",
-      "rezumat": "Căpitanul echipei Liverpool, Virgil van Dijk, a organizat un tur ghidat pentru întregul lot de jucători în cadrul muzeului oficial al clubului de pe Anfield. Această acțiune a avut rolul unei ședințe de coeziune a grupului, oferind noilor fotbaliști oportunitatea de a înțelege mai bine istoria clubului, tradiția celor șase Cupe Europene cucerite, precum și legătura profundă pe care clubul o are cu comunitatea locală.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-04T15:43:33.096219+00:00",
-      "data_afisaj": "4 decembrie 2026, 17:43"
     }
   ]
 }
