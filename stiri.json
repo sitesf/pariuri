@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T01:09:57.306846+00:00",
-  "updated_at_afisaj": "12 decembrie 2026, 03:09",
+  "updated_at": "2026-12-12T08:03:56.832755+00:00",
+  "updated_at_afisaj": "12 decembrie 2026, 10:03",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,31 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 52,
+  "numar_stiri": 54,
   "stiri": [
+    {
+      "id": "f2c88ef54ee2",
+      "titlu": "Enzo Maresca prefațează duelul cu Chelsea și promite o abordare fermă",
+      "rezumat": "Managerul celor de la Manchester City, Enzo Maresca, a declarat că este mulțumit de perioada petrecută anterior la Chelsea, însă a subliniat că nu va ezita să se bucure dacă va obține o victorie împotriva fostei sale echipe în partida programată sâmbătă. Tehnicianul italian se pregătește pentru o confruntare intensă pe teren propriu, subliniind importanța menținerii concentrării în campionat, în pofida trecutului său recent alături de gruparea londoneză, un meci care atrage atenția specialiștilor din Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T08:03:56.832022+00:00",
+      "data_afisaj": "12 decembrie 2026, 10:03"
+    },
+    {
+      "id": "91abfde7fca2",
+      "titlu": "FIFA renunță la planurile privind modificarea regulamentului cartonașelor roșii",
+      "rezumat": "Forul fotbalistic mondial a decis să abandoneze propunerea de modificare a regulamentului referitoare la eliminări, cunoscută sub denumirea de amendamentul Folarin Balogun. Comitetul legal al instituției nu a reușit să ajungă la un consens în cadrul reuniunilor recente de la Zurich, în urma solicitărilor venite din partea Federației Belgiene de Fotbal pentru eliminarea anumitor portițe legislative. Astfel, opțiunea de a suspenda suspendările automate de un meci pentru cartonașe roșii directe rămâne neschimbată pentru moment.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T08:03:56.832735+00:00",
+      "data_afisaj": "12 decembrie 2026, 10:03"
+    },
     {
       "id": "fd4549129b9c",
       "titlu": "Phil Parkinson critică dur arbitrajul după înfrângerea suferită de Wrexham în fața celor de la Bolton",
