@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T08:31:09.388637+00:00",
-  "updated_at_afisaj": "12 decembrie 2026, 10:31",
+  "updated_at": "2026-12-12T22:57:15.534102+00:00",
+  "updated_at_afisaj": "13 decembrie 2026, 00:57",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,56 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 54,
+  "numar_stiri": 47,
   "stiri": [
+    {
+      "id": "c5884fadd791",
+      "titlu": "Manchester City și Chelsea au remizat într-un meci spectaculos în Premier League",
+      "rezumat": "Partida dintre Manchester City și Chelsea s-a încheiat la egalitate, scor 3-3, pe stadionul Etihad, într-un meci plin de răsturnări de situație și faze controversate analizate prin sistemul VAR. Formația pregătită de Enzo Maresca a reușit să revină pe tabelă de mai multe ori, însă un autogol marcat de Levi Colwill în minutul 84 a stabilit scorul final. Acest rezultat menține tensiunea în tabăra cetățenilor, care continuă să aibă o serie de evoluții oscilante în actuala stagiune din campionatul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-12T22:57:15.531771+00:00",
+      "data_afisaj": "13 decembrie 2026, 00:57"
+    },
+    {
+      "id": "85c1139c474f",
+      "titlu": "Barcelona s-a impus categoric în deplasarea cu Malaga",
+      "rezumat": "Formația catalană a obținut o victorie categorică, scor 6-0, pe terenul celor de la Malaga, consolidându-și astfel poziția de lider în clasamentul din La Liga. Fermin Lopez și Gabriel Jesus au marcat câte două goluri fiecare, în timp ce restul reușitelor au contribuit la un succes autoritar al echipei conduse de Hansi Flick. Oaspeții au dictat ritmul jocului pe tot parcursul confruntării și și-au extins considerabil avansul în fruntea clasamentului intern.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T22:57:15.532766+00:00",
+      "data_afisaj": "13 decembrie 2026, 00:57"
+    },
+    {
+      "id": "3dc9a69337a8",
+      "titlu": "Newcastle United s-a impus categoric pe terenul celor de la Ipswich Town",
+      "rezumat": "Formația Newcastle United a obținut o victorie clară, scor 3-0, în partida disputată în deplasare împotriva celor de la Ipswich Town pe Portman Road. Matías Fernández-Pardo a marcat primele sale goluri în Premier League pentru oaspeți, având o contribuție decisivă la succesul categoric al echipei sale. În urma acestui rezultat negativ, Ipswich Town a coborât direct în zona locurilor retrogradabile, punând o presiune uriașă pe banca tehnică și pe antrenorul principal.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T22:57:15.533421+00:00",
+      "data_afisaj": "13 decembrie 2026, 00:57"
+    },
+    {
+      "id": "e70eac4ee78c",
+      "titlu": "Brentford a învins-o pe Fulham și a urcat în topul clasamentului",
+      "rezumat": "Echipa Brentford a obținut o victorie importantă în deplasare, scor 2-0, împotriva rivalei locale Fulham, grație unei evoluții foarte solide. Reușitele semnate de Jaidon Anthony și Keane Lewis-Potter în prima repriză au stabilit rapid avantajul oaspeților, care au gestionat cu succes restul partidei. Prin acest rezultat pozitiv obținut pe terenul adversarei din Londra, Brentford a urcat provizoriu în primele patru poziții ale clasamentului din Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-12T22:57:15.534083+00:00",
+      "data_afisaj": "13 decembrie 2026, 00:57"
+    },
     {
       "id": "f2c88ef54ee2",
       "titlu": "Enzo Maresca prefațează duelul cu Chelsea și promite o abordare fermă",
@@ -519,141 +567,6 @@
       ],
       "data_publicare": "2026-12-06T16:12:20.288746+00:00",
       "data_afisaj": "6 decembrie 2026, 18:12"
-    },
-    {
-      "id": "8b3ee2e15847",
-      "titlu": "Hull City a pus capăt seriei de invincibilitate a celor de la Bournemouth",
-      "rezumat": "Formația Hull City a obținut o victorie importantă în deplasare, impunându-se cu scorul de 2-0 pe terenul celor de la Bournemouth. Prin acest rezultat de succes, oaspeții au oprit o serie impresionantă de 12 meciuri fără înfrângere a adversarilor din Premier League. Victoria a fost conturată prin câte un gol marcat în fiecare repriză a partidului disputat la Vitality Stadium, confirmând forma excelentă a echipei învingătoare în aceasta etapă a campionatului englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:53:33.771181+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:53"
-    },
-    {
-      "id": "7dc526dc004e",
-      "titlu": "Wolverhampton a învins-o pe Southampton și a urcat pe primul loc în Championship",
-      "rezumat": "Echipa Wolverhampton a realizat o demonstrație de forță pe teren propriu, surclasând-o pe Southampton cu scorul de 4-1 pe Molineux. În urma acestui succes categoric, gazdele au preluat fotoliul de lider în clasamentul din Championship pentru prima dată în acest sezon competițional. Un autogol al lui Jack Stephens și reușitele semnate de Mateus Mané și Adam Armstrong au consfințit dominația clară a echipei victorioase pe parcursul întregii confruntări fotbalistice din liga secundă engleză.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:53:33.772120+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:53"
-    },
-    {
-      "id": "892242707b16",
-      "titlu": "Dominic Calvert-Lewin aduce victoria pentru Leeds United în prelungirile meciului cu Ipswich",
-      "rezumat": "Atacantul Dominic Calvert-Lewin a fost din nou eroul celor de la Leeds United, marcat un gol decisiv în minutele de prelungire ale partidei disputate împotriva formației Ipswich Town. Reușita târzie a stabilit scorul final și a menținut vii speranțele suporterilor pentru o clasare europeană la finalul sezonului actual din Premier League. Deși jocul prestat de gazde nu a strălucit prin aspectul artistic, cele trei puncte obținute consolidează parcursul pozitiv al echipei sub comanda tehnicianului Daniel Farke.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:53:33.773066+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:53"
-    },
-    {
-      "id": "ba647ab9e169",
-      "titlu": "Hearts s-a impus categoric în fața celor de la St Mirren în campionatul Scoției",
-      "rezumat": "Formația Hearts și-a demonstrat din plin potențiale ofensiv, obținând o victorie categorică cu 5-0 pe terenul celor de la St Mirren în runda programată din Scottish Premiership. Oaspeții și-au menținut astfel ritmul excelent de marcare și rămân ferm angrenați în lupta strânsă pentru titlul de campioană a Scoției. Această demonstrație de forță confirmă forma de moment excelentă a echipei, care continuă să pună presiune constantă pe formațiile din fruntea clasamentului intern.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:53:33.774002+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:53"
-    },
-    {
-      "id": "adfff640167f",
-      "titlu": "Manchester City a remizat cu Brentford după un gol primit pe final",
-      "rezumat": "Manchester City a ratat oportunitatea de a se apropia de liderul din Premier League, după un rezultat de egalitate, scor 1-1, în deplasarea de la Brentford. Formația gazdă a reușit egalarea în minutul 88 prin Igor Thiago, profitând de o eroare în defensiva oaspeților. Acest rezultat menține lupta strânsă în fruntea clasamentului campionatului englez, în timp ce City continuă să caute constanță în evoluțiile din deplasare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:38:14.235670+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:38"
-    },
-    {
-      "id": "edf7033b67a9",
-      "titlu": "Selecționata feminia a Angliei s-a calificat la Cupa Mondială din 2027",
-      "rezumat": "Echipa națională a Angliei și-a asigurat oficial prezența la turneul final al Cupei Mondiale feminine din 2027, care va avea loc în Brazilia. Jucătoarele conduse de Sarina Wiegman s-au impus fără probleme în runda de calificare, demonstrând o formă solidă și confirmându-statutul de una dintre principalele favorite la trofeul suprem. Reprezentativa continuă astfel seria de performanțe notabile pe scena internațională.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:38:14.236881+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:38"
-    },
-    {
-      "id": "3d24e54cd7b1",
-      "titlu": "Celtic a obținut o victorie categorică și a urcat pe primul loc în Scoția",
-      "rezumat": "Formația Celtic a revenit în fotoliul de lider al primei ligi din Scoția după un succes categoric, scor 5-1, obținut pe teren propriu în fața celor de la St Johnstone. Partida a consemnat momente importante pentru jucătorii cu vechime din lot, care au demonstrat din nou o formă excelentă și au contribuit decisiv la scorul final prin reușite spectaculoase. Victoria consolidează ambițiile campioanei în cursa pentru un nou titlu.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:38:14.238061+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:38"
-    },
-    {
-      "id": "fb68e7fa3e78",
-      "titlu": "Crystal Palace a pierdut un avantaj de trei goluri în fața celor de la Aston Villa",
-      "rezumat": "Formația Crystal Palace a suferit o nouă dezamăgire în Premier League, după ce a remizat cu Aston Villa, scor 3-3, deși condusese cu 3-0 la pauză. Oaspeții au revenit spectaculos în actul secund, egalând situația pe tabela de marcaj în prelungirile partidei. Rezultatul menține presiunea uriașă asupra băncii tehnice și evidențiază problemele defensive majore ale echipei gazdă în acest sezon.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T22:38:14.239270+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:38"
-    },
-    {
-      "id": "ccaa85063162",
-      "titlu": "Inter a revenit miraculos de la 1-4 în meciul cu Frosinone",
-      "rezumat": "Campioana Italiei a evitat o înfrângere rușinoasă în Serie A, după ce a recuperat un ecart de trei goluri pe terenul celor de la Frosinone, partida încheindu-se la egalitate, scor 4-4. Gazdele au controlat prima repriză și au condus clar, însă o repriză secundă mult mai ofensivă a oaspeților a adus două goluri decisive în ultimele minute, stabilind rezultatul final și păstrând echipa în zona fruntașă a clasamentului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-05T22:38:14.240360+00:00",
-      "data_afisaj": "6 decembrie 2026, 00:38"
-    },
-    {
-      "id": "c2e261e18194",
-      "titlu": "Meciul lui Manchester United cu Coventry a fost amânat din cauza suporterilor",
-      "rezumat": "Partida din Premier League dintre Manchester United și Coventry City a suferit o întârziere considerabilă de aproape două ore, după ce un grup de suporteri nemulțumiți a blocat plecarea autocarului echipei de la baza de antrenament din Carrington. Protestatarii s-au aflat într-un conflict tensionat cu forțele de ordine, care au intervenit pentru a debloca zona. În cele din urmă, autocarul a reușit să plece spre stadion, iar meciul a putut să înceapă cu o întârziere majoră față de programul stabilit inițial de organizatori.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "Sky Sports Football",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-05T16:49:04.961783+00:00",
-      "data_afisaj": "5 decembrie 2026, 18:49"
-    },
-    {
-      "id": "961f882d98bf",
-      "titlu": "Chelsea a învins-o pe Liverpool în Premier League",
-      "rezumat": "Formația Chelsea s-a impus categoric, scor 3-0, în partida disputată împotriva celor de la Liverpool în cadrul campionatului englez de fotbal. Meciul a contat pentru runda curentă din Premier League, iar rezultatul consolidează poziția gazdelor pe teren propriu. Golurile înscrise și evoluția solidă au contribuit la succesul obținut pe Stamford Bridge în fața unui adversar important din clasament.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-05T16:09:30.675029+00:00",
-      "data_afisaj": "5 decembrie 2026, 18:09"
     }
   ]
 }
