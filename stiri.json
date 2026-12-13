@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T22:40:31.482393+00:00",
-  "updated_at_afisaj": "14 decembrie 2026, 00:40",
+  "updated_at": "2026-12-13T23:29:31.349778+00:00",
+  "updated_at_afisaj": "14 decembrie 2026, 01:29",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,7 +16,7 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 52,
+  "numar_stiri": 47,
   "stiri": [
     {
       "id": "933d698f8c9b",
@@ -567,63 +567,6 @@
       ],
       "data_publicare": "2026-12-07T20:35:18.672417+00:00",
       "data_afisaj": "7 decembrie 2026, 22:35"
-    },
-    {
-      "id": "ab8c5fd4a0a8",
-      "titlu": "Manchester City a cheltuit sume masive dupa primirea proiectului de verdict",
-      "rezumat": "Noi documente publicate recent arata ca Manchester City a realizat transferuri importante in valoare de 420 de milioane de lire sterline pentru achizitionarea a cinci jucatori in perioada de vara. Aceasta mutare financiara a avut loc dupa ce clubul a intrat in posesia unui proiect de verdict din partea Premier League referitor la acuzatiile de incalcare a regulilor financiare, situatie care continua sa domine actualitatea din fotbalul englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-06T23:00:47.465517+00:00",
-      "data_afisaj": "7 decembrie 2026, 01:00"
-    },
-    {
-      "id": "0f92773ce79a",
-      "titlu": "Echipa nationala a Angliei si-ar putea afla adversarii din preliminariile EURO 2028",
-      "rezumat": "Nationala Angliei va evolua in Grupa E a preliminariilor pentru Campionatul European din 2028 alaturi de reprezentativele Suediei, Romaniei si Belarusului, cu conditia sa treaca de barajul din sferturile de finala ale Ligii Natiunilor programat in luna martie. Tragerea la sorti stabileste treptat traseul formatiilor catre turneul final gazduit de natiunile britanice si Irlanda.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-06T23:00:47.466358+00:00",
-      "data_afisaj": "7 decembrie 2026, 01:00"
-    },
-    {
-      "id": "26e549245cdf",
-      "titlu": "Arsenal a remizat cu Tottenham în derby-ul nordului Londonez",
-      "rezumat": "Formația Arsenal a obținut un rezultat de egalitate, scor 1-1, în partida disputată împotriva celor de la Tottenham pe terenul acesteia din urmă. Gazdele au deschis scorul printr-o reușită spectaculoasă a lui Mohammed Kudus, însă tunarii au egalat în minutul 74 prin fundașul Gabriel, care a marcat cu o lovitură de cap în urma unei centrări excelente trimise de Declan Rice. În urma acestui rezultat din Premier League, Arsenal își menține poziția fruntașă în clasament.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T22:41:06.681706+00:00",
-      "data_afisaj": "7 decembrie 2026, 00:41"
-    },
-    {
-      "id": "7f58a6ffe99f",
-      "titlu": "Sunderland s-a impus în fața rivalei Newcastle în derby-ul Tyne-Wear",
-      "rezumat": "Echipa Sunderland a obținut o victorie importantă cu scorul de 1-0 în deplasarea din derby-ul Tyne-Wear împotriva celor de la Newcastle United. Unicul gol al întâlnirii a fost marcat din penalty de Trai Hume în prima repriză. Misiunea gazdelor a fost îngreunată considerabil după ce Amar Dedic a fost eliminat de pe teren în urma unui incident considerat neinspirat de staff-ul tehnic, suferind un cartonaș roșu în perioada în care a evoluat din postura de rezervă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T22:41:06.682544+00:00",
-      "data_afisaj": "7 decembrie 2026, 00:41"
-    },
-    {
-      "id": "1a60a877e07f",
-      "titlu": "Real Madrid a remizat pe terenul celor de la Athletic Bilbao",
-      "rezumat": "Gruparea Real Madrid a încheiat la egalitate, scor 1-1, meciul disputat în deplasare contra celor de la Athletic Club. Echipa madrilenă a fost nevoită să evolueze o mare parte din partida din campionatul spaniol cu un jucător mai puțin pe teren, după ce Aurelien Tchouameni a fost eliminat în prima repriză. În urma acestui rezultat de pe San Mames, formația pregătită de tehnicianul său se află la o diferență considerabilă față de liderul din clasament.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T22:41:06.683246+00:00",
-      "data_afisaj": "7 decembrie 2026, 00:41"
     }
   ]
 }
