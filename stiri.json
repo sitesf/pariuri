@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:16:40.113925+00:00",
-  "updated_at_afisaj": "13 decembrie 2026, 08:16",
+  "updated_at": "2026-12-13T06:40:58.443202+00:00",
+  "updated_at_afisaj": "13 decembrie 2026, 08:40",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,42 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 49,
+  "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "c5f1c2d8f3af",
+      "titlu": "Liverpool și Leeds United au remizat fără goluri pe Anfield",
+      "rezumat": "Formația Liverpool a înregistrat un nou rezultat modest în Premier League, fiind ținută în șah pe teren propriu de Leeds United, într-o partidă încheiată la egalitate, scor 0-0. Echipa gazdă a întâmpinat din nou mari dificultăți în compartimentul ofensiv, nereușind să se impună în fața unui adversar bine organizat defensiv. Acest rezultat menține semnele de întrebare legate de randamentul din ofensivă al echipei conduse de tehnicianul spaniol, în timp ce oaspeții obțin un punct important în lupta pentru menținerea în prima ligă engleză.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T06:40:58.441830+00:00",
+      "data_afisaj": "13 decembrie 2026, 08:40"
+    },
+    {
+      "id": "5b3c91398281",
+      "titlu": "Beau Greaves scrie istorie la Campionatul Mondial de Darts",
+      "rezumat": "Deși competiția de darts nu face parte direct din fotbal, performanțele sportivilor britanici atrag atenția presei internaționale de sport. Beau Greaves a devenit doar a doua femeie din istorie care reușește să câștige un meci pe tabloul principal la Campionatul Mondial de la Alexandra Palace, impunându-se fără drept de apel în fața lui James Wade. Această performanță remarcabilă marchează un moment de cotitură pentru participarea feminină în cadrul turneului majore organizat la Londra, atrăgând aprecieri unanime din partea comunității sportive.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-13T06:40:58.442505+00:00",
+      "data_afisaj": "13 decembrie 2026, 08:40"
+    },
+    {
+      "id": "12befd2d0122",
+      "titlu": "Gigi Becali a anunțat revenirea lui Florin Tănase la FCSB",
+      "rezumat": "Patronul clubului FCSB, Gigi Becali, a confirmat că mijlocașul ofensiv Florin Tănase este aproape de a reveni la campionatul României pentru a îmbrăca din nou tricoul roș-albastru. Finanțatorul campioanei a explicat că înțelegerea este ca și făcută, iar jucătorul este așteptat să se alăture lotului pentru a spori opțiunile tactice în perspectiva meciurilor din competițiile interne și europene. Această mutare este considerată una dintre cele mai importante lovituri pe piața transferurilor din Superliga în această perioadă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-13T06:40:58.443181+00:00",
+      "data_afisaj": "13 decembrie 2026, 08:40"
+    },
     {
       "id": "1b602d89554f",
       "titlu": "Vancouver Whitecaps și New England Revolution se vor duela în finala MLS Cup",
