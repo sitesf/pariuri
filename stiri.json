@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:40:58.443202+00:00",
-  "updated_at_afisaj": "13 decembrie 2026, 08:40",
+  "updated_at": "2026-12-13T22:40:31.482393+00:00",
+  "updated_at_afisaj": "14 decembrie 2026, 00:40",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -18,6 +18,67 @@
   },
   "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "933d698f8c9b",
+      "titlu": "Nicolas Jackson a marcat un hat-trick în victoria clară obținută de Aston Villa împotriva celor de la Coventry City",
+      "rezumat": "Atacantul Nicolas Jackson a fost protagonistul absolut al partidei disputate pe terenul celor de la Coventry City, reușind să înscrie un hat-trick impresionant. Această performanță remarcabilă a contribuit decisiv la succesul categoric obținut de Aston Villa în prima confruntare directă din Premier League dintre cele două formații din ultimele două decenii și jumătate. Victoria consolidează parcursul pozitiv al echipei vizitatoare în actualul sezon intern, demonstrând o formă ofensivă deosebită.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T22:40:31.479388+00:00",
+      "data_afisaj": "14 decembrie 2026, 00:40"
+    },
+    {
+      "id": "ae34e099c36b",
+      "titlu": "Harry Kane a fost desemnat cel mai bun fotbalist masculin al anului 2026 în cadrul galei BBC",
+      "rezumat": "Căpitanul echipei naționale a Angliei, Harry Kane, a primit o nouă distincție importantă în cadrul galei anuale a personalităților sportive din Regatul Unit. După un sezon considerat excelent atât la nivelul primei reprezentative, cât și la echipă de klu, acesta a fost premiat pentru performanțele sale deosebite. Recunoașterea vine ca o confirmare a constanței și a rolului esențial pe care atacantul le-a avut în competițiile majore la care a luat parte de-a lungul întregului an.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T22:40:31.480144+00:00",
+      "data_afisaj": "14 decembrie 2026, 00:40"
+    },
+    {
+      "id": "5b79e41e5922",
+      "titlu": "Temwa Chawinga a fost votată cea mai bună fotbalistă a anului 2026 de către serviciul mondial BBC",
+      "rezumat": "Atacanta Temwa Chawinga, legitimată la formația Kansas City Current și componentă a echipei naționale a Malawi, a primit prestigiosul premiu acordat de postul britanic pentru fotbalul feminin internațional. Această recunoaștere subliniază evoluțiile remarcabile și consistența de care jucătoare a dat dovadă pe parcursul întregului an competițional, atât în competițiile interne, cât și în cele internaționale, impunându-se în fața unor nume grele din circuitul feminin global.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-13T22:40:31.480884+00:00",
+      "data_afisaj": "14 decembrie 2026, 00:40"
+    },
+    {
+      "id": "0525fe71e90c",
+      "titlu": "Manchester United rămâne în zona retrogradării după eșecul suferit în fața celor de la Crystal Palace",
+      "rezumat": "Formația Manchester United continuă parcursul modest din Premier League și rămâne în subsolul clasamentului după o nouă înfrângere. De această dată, „diavolii roșii” au cedat pe terenul celor de la Crystal Palace, unde o dublă reușită de Jean-Philippe Mateta a stabilit scorul final în favoarea echipei gazdă. Acest rezultat adâncește criza prin care trece clubul din Old Trafford și sporește presiunea asupra conducerii tehnice pentru a găsi soluții rapide de redresare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-13T22:40:31.481627+00:00",
+      "data_afisaj": "14 decembrie 2026, 00:40"
+    },
+    {
+      "id": "51f31f2ae93a",
+      "titlu": "Sunderland a obținut o remiză importantă în deplasarea de la Nottingham Forest grație reușitei lui Luke O’Nien",
+      "rezumat": "Partida disputată între Sunderland și Nottingham Forest s-a încheiat la egalitate, un rezultat care reflectă lupta acerbă pe care ambele formații o duc în partea inferioară a clasamentului din Premier League. Gazdele au condus pe tabela de marcaj, însă căpitanul oaspeților, fundașul central Luke O’Nien, a urcat inspirat în careu și a marcat golul egalizator spre finalul meciului, asigurând un punct prețios pentru echipa sa în cursa pentru menținerea în prima ligă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T22:40:31.482374+00:00",
+      "data_afisaj": "14 decembrie 2026, 00:40"
+    },
     {
       "id": "c5f1c2d8f3af",
       "titlu": "Liverpool și Leeds United au remizat fără goluri pe Anfield",
@@ -563,66 +624,6 @@
       ],
       "data_publicare": "2026-12-06T22:41:06.683246+00:00",
       "data_afisaj": "7 decembrie 2026, 00:41"
-    },
-    {
-      "id": "4737ed6ee2e5",
-      "titlu": "Meciul dintre Everton și Fulham s-a încheiat la egalitate",
-      "rezumat": "Partida disputată între formațiile Everton și Fulham s-a terminat la egalitate, scor 2-2, la capătul unui meci viu disputat în Premier League. Ambele echipe au căutat victoria pe parcursul celor 90 de minute, însă punctele au fost împărțite în cele din urmă. Rezultatul menține cele două grupări în lupta pentru obiectivele stabilite în campionat, oferind momente spectaculoase suporterilor prezenți la stadion, dar și o analiză amplă în presa internațională de specialitate.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T16:49:00.283388+00:00",
-      "data_afisaj": "6 decembrie 2026, 18:49"
-    },
-    {
-      "id": "aa000ada05e5",
-      "titlu": "Tragerea la sorți pentru preliminariile Campionatului European din 2028 se anunță complexă",
-      "rezumat": "Tragerea la sorți pentru preliminariile turneului final Euro 2028 programată să se desfășoare duminică promite a fi una dintre cele mai complicate din istoria competiției. Regulile de calificare și statutul gazdelor generează numeroase scenarii pentru națiunile participante care își vor afla adversarii din grupe. Specialiștii analizează detaliat mecanismele stabilite de UEFA pentru această campanie de calificare extrem de așteptată de suporterii din întreaga Europă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-06T16:49:00.284168+00:00",
-      "data_afisaj": "6 decembrie 2026, 18:49"
-    },
-    {
-      "id": "7ed2900449cc",
-      "titlu": "Republica Irlanda s-a calificat la Campionatul Mondial",
-      "rezumat": "Selecționata Republicii Irlanda și-a asigurat prezența la Cupa Mondială după o victorie categorică cu scorul general de 3-0 în dublă manșă împotriva Poloniei, în runda de baraj. Selecționerul Carla Ward și căpitanul Katie McCabe au condus echipa spre această performanță istorică, marcând a doua calificare consecutivă la turneul final pentru reprezentativa feminină a Irlandei, confirmând progresul constant din ultimii ani.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-06T16:12:20.287138+00:00",
-      "data_afisaj": "6 decembrie 2026, 18:12"
-    },
-    {
-      "id": "b9172b41c14f",
-      "titlu": "Premier League a publicat concluziile integrale în cazul acuzațiilor aduse clubului Manchester City",
-      "rezumat": "Premier League a făcut publice motivele scrise ale deciziei luate de o comisie independentă, care a găsit clubul Manchester City vinovat de încălcarea regulilor financiare în repetate rânduri. Documentul detaliat arată că oficiali de rang înalt de la club au fost acuzați că au indus în eroare anchetatorii, în timp ce reprezentanții campioanei Angliei contestă concluziile și susțin că raportul conține erori materiale semnificative de drept și de fapt.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T16:12:20.287957+00:00",
-      "data_afisaj": "6 decembrie 2026, 18:12"
-    },
-    {
-      "id": "f34ef0e60d1b",
-      "titlu": "Avram Glazer recunoaște frustrarea suporterilor lui Manchester United după protestele de la baza de antrenor",
-      "rezumat": "Co-președintele clubului Manchester United, Avram Glazer, a comentat protestele organizate de fani care au întârziat cu aproape o oră și jumătate startul meciului de pe teren propriu împotriva celor de la Coventry. Oficialul clubului a declarat că înțelege nemulțumirea suporterilor și consideră că aceștia au dreptul să își exprime frustrarea, deși a catalogat drept dezamăgitoare acțiunile grupului care a încercat să blocheze autocarul echipei la baza de la Carrington.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-06T16:12:20.288746+00:00",
-      "data_afisaj": "6 decembrie 2026, 18:12"
     }
   ]
 }
