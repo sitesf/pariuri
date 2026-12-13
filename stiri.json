@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T23:42:00.801849+00:00",
-  "updated_at_afisaj": "13 decembrie 2026, 01:42",
+  "updated_at": "2026-12-13T06:16:40.113925+00:00",
+  "updated_at_afisaj": "13 decembrie 2026, 08:16",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 47,
+  "numar_stiri": 49,
   "stiri": [
+    {
+      "id": "1b602d89554f",
+      "titlu": "Vancouver Whitecaps și New England Revolution se vor duela în finala MLS Cup",
+      "rezumat": "Echipele Vancouver Whitecaps și New England Revolution și-au asigurat prezența în finala MLS Cup după ce s-au impus cu scorul de 2-0 în meciurile din finalele de conferință disputate sâmbătă seara. Formația canadiană a obținut victoria pe teren propriu contra celor de la St Louis City, în timp ce New England a trecut de Charlotte FC. Ambele formații rămân în cursa pentru cucerirea primului titlu din istoria lor în această competiție.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T06:16:40.113181+00:00",
+      "data_afisaj": "13 decembrie 2026, 08:16"
+    },
+    {
+      "id": "288aa00c2308",
+      "titlu": "Middlesbrough a preluat conducerea în Championship după succesul din deplasare cu Preston",
+      "rezumat": "Formația Middlesbrough a urcat pe primul loc în clasamentul ligii secunde din Anglia, Championship, după o victorie categorică obținută în deplasare, scor 3-1, în fața celor de la Preston. Oaspeții au controlat mare parte a jocului prin reușitele semnate de jucătorii din lot, consolidându-și astfel poziția fruntașă în lupta pentru promovarea directă în Premier League, într-o etapă în care alte contracandidate au înregistrat rezultate mai puțin favorable.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-13T06:16:40.113907+00:00",
+      "data_afisaj": "13 decembrie 2026, 08:16"
+    },
     {
       "id": "c5884fadd791",
       "titlu": "Manchester City și Chelsea au remizat într-un meci spectaculos în Premier League",
