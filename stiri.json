@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T23:29:31.349778+00:00",
-  "updated_at_afisaj": "14 decembrie 2026, 01:29",
+  "updated_at": "2026-12-14T06:10:26.831587+00:00",
+  "updated_at_afisaj": "14 decembrie 2026, 08:10",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 47,
+  "numar_stiri": 48,
   "stiri": [
+    {
+      "id": "6b692175d1ae",
+      "titlu": "Rangers a cucerit Cupa Ligii Scoției după o finală disputată cu Hibernian",
+      "rezumat": "Formația Rangers a pus capăt unei perioade de trei ani fără trofee, impunându-se în finala Cupei Ligii Scoției în fața celor de la Hibernian. Partida a adus momente de tensiune, dar echipa câștigătoare a gestionat mai bine momentele cheie ale jocului, profitând și de inferioritatea numerică a adversarilor. Succesul aduce primul trofeu intern al sezonului pe Ibrox Park și readuce moralul ridicat în tabăra alb-albaștrilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-14T06:10:26.831539+00:00",
+      "data_afisaj": "14 decembrie 2026, 08:10"
+    },
     {
       "id": "933d698f8c9b",
       "titlu": "Nicolas Jackson a marcat un hat-trick în victoria clară obținută de Aston Villa împotriva celor de la Coventry City",
