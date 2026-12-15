@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T12:29:48.546618+00:00",
-  "updated_at_afisaj": "15 decembrie 2026, 14:29",
+  "updated_at": "2026-12-15T13:06:45.403590+00:00",
+  "updated_at_afisaj": "15 decembrie 2026, 15:06",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 49,
+  "numar_stiri": 54,
   "stiri": [
+    {
+      "id": "66e775c54157",
+      "titlu": "„Răspundere” Fernandes printre cei care nu ar trebui să fie la Man Utd - Rooney",
+      "rezumat": "Fostul atacant de la Manchester United Wayne Rooney spune că căpitanul Bruno Fernandes, Marcus Rashford, Luke Shaw și Harry Maguire nu ar trebui să fie încă la club.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T13:06:20.852114+00:00",
+      "data_afisaj": "15 decembrie 2026, 15:06"
+    },
+    {
+      "id": "f5c6ae18c8b2",
+      "titlu": "Seria de victorii a lui Hull este cea mai lungă din Premier League - și rezumă imprevizibilitatea acesteia",
+      "rezumat": "Luând-o pe liderii Premier League Arsenal, clasamentul de top al Angliei a fost rareori mai imprevizibil. Dar de ce?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T13:06:20.852951+00:00",
+      "data_afisaj": "15 decembrie 2026, 15:06"
+    },
+    {
+      "id": "f78d0b2f602c",
+      "titlu": "Fenomenul ciudat și minunat al jucătorilor „fără poziție”.",
+      "rezumat": "BBC Sport își propune să evidențieze fenomenul ciudat și minunat al jucătorilor „fără poziție” și gândirea din spatele acestei abordări.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T13:06:20.853698+00:00",
+      "data_afisaj": "15 decembrie 2026, 15:06"
+    },
+    {
+      "id": "daeb08d2b0eb",
+      "titlu": "Fostul fundaș al Scoției Pressley a demisionat din funcția de șef al Dundee",
+      "rezumat": "Steven Pressley demisionează din funcția de antrenor principal al Dundee cu efect imediat, spunând că „este nevoie de o voce diferită, energie proaspătă și o nouă perspectivă”.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T13:06:20.854292+00:00",
+      "data_afisaj": "15 decembrie 2026, 15:06"
+    },
+    {
+      "id": "718b089cc4a3",
+      "titlu": "Bradford se așteaptă la o opoziție „de clasă mondială” de la Man City",
+      "rezumat": "Șeful lui Bradford City, Michael Duff, spune că, indiferent de cine numește Manchester City în echipa lor pentru sferturile de finală de la Carabao Cup de marți, echipa sa se va confrunta cu o opoziție de „clasă mondială”.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T13:06:20.854863+00:00",
+      "data_afisaj": "15 decembrie 2026, 15:06"
+    },
     {
       "id": "de918a9ce441",
       "titlu": "Steven Pressley a demisionat din funcția de antrenor principal al echipei Dundee",
