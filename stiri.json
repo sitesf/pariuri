@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T04:30:23.323128+00:00",
-  "updated_at_afisaj": "15 decembrie 2026, 06:30",
+  "updated_at": "2026-12-15T12:29:48.546618+00:00",
+  "updated_at_afisaj": "15 decembrie 2026, 14:29",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,42 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 48,
+  "numar_stiri": 49,
   "stiri": [
+    {
+      "id": "de918a9ce441",
+      "titlu": "Steven Pressley a demisionat din funcția de antrenor principal al echipei Dundee",
+      "rezumat": "Steven Pressley a luat decizia de a demisiona din funcția de antrenor principal la clubul Dundee cu efect imediat. Tehnicianul a explicat că formația din Scottish Premiership are nevoie urgentă de o altă voce, de energie proaspătă și de o perspectivă complet nouă pentru a depăși perioada dificilă și a redresa rezultatele din campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-15T12:29:48.545230+00:00",
+      "data_afisaj": "15 decembrie 2026, 14:29"
+    },
+    {
+      "id": "1cf027ebc74a",
+      "titlu": "Fotbalul european a ajuns la un acord pentru protejarea bunăstării jucătorilor",
+      "rezumat": "Forurile conducătoare din fotbalul european au stabilit un nou acord important care are drept scop îmbunătățirea bunăstării jucătorilor. Conform noilor reglementări, fotbaliștii ar trebui să beneficieze de cel puțin trei săptămâni consecutive de odihnă protejată în perioada de pauză dintre sezoane, măsură menită să reducă riscul de accidentare și suprasolicitare fizică.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-15T12:29:48.545939+00:00",
+      "data_afisaj": "15 decembrie 2026, 14:29"
+    },
+    {
+      "id": "ae7cff8333de",
+      "titlu": "Jonathan Trott este noul selecționer al naționalei de cricket a Bangladeshului",
+      "rezumat": "Federația de la Dhaka a confirmat oficial numirea fostului internațional englez Jonathan Trott în funcția de nou selecționer principal al primei reprezentative. Această mutare determină conducerea federației din Anglia să înceapă căutările pentru un înlocuitor la nivelul echipelor secunde și al programelor de pregătire pentru tineret.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-15T12:29:48.546598+00:00",
+      "data_afisaj": "15 decembrie 2026, 14:29"
+    },
     {
       "id": "55919a11fa86",
       "titlu": "PSG intră în luptă cu Arsenal pentru transferul lui Antonio Nusa",
@@ -558,29 +592,6 @@
       ],
       "data_publicare": "2026-12-08T19:22:29.839673+00:00",
       "data_afisaj": "8 decembrie 2026, 21:22"
-    },
-    {
-      "id": "cca9643cadc3",
-      "titlu": "Meciul dintre Chelsea și Manchester United cap de afiș în turul al treilea din Cupa Angliei",
-      "rezumat": "Tragerea la sorți pentru turul al treilea din Cupa Angliei a pus cap în cap formațiile Chelsea și Manchester United pe Stamford Bridge, fiind cel mai important duel din această fază a competiției. Această confruntare directă atrage atenția iubitorilor de fotbal din Regatul Unit, având în vedere rivalitatea istorică dintre cele două cluburi de top din Premier League. În total, au fost stabilite șase partide între formații din prima ligă engleză, oferind suporterilor meciuri de o intensitate maximă și o miză uriașă pentru calificarea în runda următoare a turneului knock-out.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-08T05:30:01.036322+00:00",
-      "data_afisaj": "8 decembrie 2026, 07:30"
-    },
-    {
-      "id": "cadd526b90a8",
-      "titlu": "Meci spectaculos în La Liga: Real Betis s-a impus în fața celor de la Atlético Madrid",
-      "rezumat": "Partida dintre Real Betis și Atlético Madrid s-a încheiat cu un scor fabulos, de 6-5, oferind spectatorilor un adevărat spectacol fotbalistic plin de răsturnări de situație. Meciul a inclus unsprezece goluri, zece marcatori diferiți, trei reveniri spectaculoase și un gol decisiv marcat în minutul 99 al prelungirilor. Această confruntare memorabilă a intrat rapid în atenția presei internaționale ca fiind unul dintre cele mai nebunești și spectaculoase meciuri din istoria recentă a campionatului spaniol.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-08T04:51:48.251044+00:00",
-      "data_afisaj": "8 decembrie 2026, 06:51"
     }
   ]
 }
