@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:18:14.632301+00:00",
-  "updated_at_afisaj": "15 decembrie 2026, 05:18",
+  "updated_at": "2026-12-15T04:30:23.323128+00:00",
+  "updated_at_afisaj": "15 decembrie 2026, 06:30",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 47,
+  "numar_stiri": 48,
   "stiri": [
+    {
+      "id": "55919a11fa86",
+      "titlu": "PSG intră în luptă cu Arsenal pentru transferul lui Antonio Nusa",
+      "rezumat": "Paris Saint-Germain este gata să concureze cu Arsenal pentru obținerea semnăturii mijlocașului Antonio Nusa de la RB Leipzig. Internaționalul norvegian a impresionat prin evoluțiile sale constante, atrăgând interesul mai multor cluburi de top din Europa. În același timp, pe piața transferurilor se vehiculează că atacantul Victor Osimhen își dorește foarte mult un transfer la Manchester United în perioada următoare de mercato.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-15T04:30:23.323084+00:00",
+      "data_afisaj": "15 decembrie 2026, 06:30"
+    },
     {
       "id": "f3151693cfa1",
       "titlu": "Apelul clubului Manchester City privind regulile financiare din Premier League a început la Londra",
