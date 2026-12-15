@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T06:52:55.538315+00:00",
-  "updated_at_afisaj": "14 decembrie 2026, 08:52",
+  "updated_at": "2026-12-15T03:18:14.632301+00:00",
+  "updated_at_afisaj": "15 decembrie 2026, 05:18",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,34 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 48,
+  "numar_stiri": 47,
   "stiri": [
+    {
+      "id": "f3151693cfa1",
+      "titlu": "Apelul clubului Manchester City privind regulile financiare din Premier League a început la Londra",
+      "rezumat": "Manchester City a inițiat oficial în Londra apelul împotriva verdictului emis de o comisie independentă, care a decis anterior că gruparea din Premier League a încălcat reglementările financiare. Echipa de avocați a clubului s-a arătat încrezătoare în șansele de reușită ale demersului juridic. Cazul atrage o atenție deosebită în fotbalul englez, având mize majore pentru stabilitatea administrativă și sportivă a campioanei din Premier League, în timp ce reprezentanții legali analizează toate aspectele tehnice ale acuzațiilor formulate de comisia independentă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-15T03:18:14.631566+00:00",
+      "data_afisaj": "15 decembrie 2026, 05:18"
+    },
+    {
+      "id": "d7d68578a1e9",
+      "titlu": "Hull City a învins-o pe Tottenham și a urcat pe locul al șaselea în Premier League",
+      "rezumat": "Formația Hull City a obținut o victorie importantă pe teren propriu, scor 2-0, în fața celor de la Tottenham Hotspur, prelungind seria meciurilor fără eșec. Succesul a fost conturat după două erori majore comise în defensiva oaspeților în prima repriză, concretizate prin autogolul portarului Antonin Kinsky și un penalty transformat de Oli McBurnie. În urma acestui rezultat, Hull City continuă parcursul excelent de la revenirea în elită și urcă până pe poziția a șasea în clasamentul din Premier League, spre surprinderea specialiștilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-15T03:18:14.632280+00:00",
+      "data_afisaj": "15 decembrie 2026, 05:18"
+    },
     {
       "id": "6b692175d1ae",
       "titlu": "Rangers a cucerit Cupa Ligii Scoției după o finală disputată cu Hibernian",
@@ -543,42 +569,6 @@
       ],
       "data_publicare": "2026-12-08T04:51:48.251044+00:00",
       "data_afisaj": "8 decembrie 2026, 06:51"
-    },
-    {
-      "id": "16b4a2cd14b5",
-      "titlu": "Manchester United va juca în deplasare împotriva celor de la Chelsea în turul al treilea al Cupei Angliei",
-      "rezumat": "Tragerea la sorți a turului al treilea din Cupa Angliei a oferit mai multe dueluri interesante între formațiile din Premier League, capul de afiș fiind confruntarea directă dintre Chelsea și Manchester United. Aceasta este doar una dintre cele șase partide stabilite între echipele din primul eșalon al fotbalului englez în această fază a competiției. Meciurile promit spectacol total și interes maxim din partea suporterilor, programul complet urmând să se dispute în perioada următoare pe terenurile echipelor amintite.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-07T20:35:18.669840+00:00",
-      "data_afisaj": "7 decembrie 2026, 22:35"
-    },
-    {
-      "id": "34076aad5ca0",
-      "titlu": "Un consorțiu condus de Jeff Bezos a primit aprobarea pentru a cumpăra o participație la Liverpool",
-      "rezumat": "Autoritățile de reglementare au aprobat oficial tranzacția prin care un consorțiu investitor, din care fac parte fondatorul Amazon, Jeff Bezos, și cofondatorul Facebook, Eduardo Saverin, preia un pachet de acțiuni la clubul Liverpool. Această mutare financiară importantă aduce un nou impuls administrativ grupului de pe Anfield, oferind resurse suplimentare pentru obiectivele majore stabilite de conducerea clubului în viitorul apropiat pe scena internațională și internă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-07T20:35:18.671156+00:00",
-      "data_afisaj": "7 decembrie 2026, 22:35"
-    },
-    {
-      "id": "6c59e21c1c59",
-      "titlu": "Antrenorul echipei Norwich City, Philippe Clement, se va retrage temporar din motive medicale",
-      "rezumat": "Conducerea clubului Norwich City din Championship a anunțat oficial că tehnicianul Philippe Clement va lua o pauză de la activitatea sa profesională pentru a urma o perioadă de concediu medical. Clubul a precizat că sănătatea antrenorului este prioritară, stafful urmând să gestioneze pregătirea echipei în absența sa temporară. Decizia a fost luată de comun acord, suporterii și oficialii transmițând mesaje de susținere pentru revenirea rapidă a tehnicianului pe banca tehnică.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-07T20:35:18.672417+00:00",
-      "data_afisaj": "7 decembrie 2026, 22:35"
     }
   ]
 }
