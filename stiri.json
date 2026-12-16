@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T17:49:46.167538+00:00",
-  "updated_at_afisaj": "16 decembrie 2026, 19:49",
+  "updated_at": "2026-12-16T18:39:25.144863+00:00",
+  "updated_at_afisaj": "16 decembrie 2026, 20:39",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,31 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 55,
+  "numar_stiri": 57,
   "stiri": [
+    {
+      "id": "fe5632f2b82b",
+      "titlu": "Acuzații de abuz și comportament neadecvat îndreptate împotriva co-patronului de la West Ham, David Sullivan",
+      "rezumat": "Omul de afaceri și co-patronul clubului West Ham United, David Sullivan, se confruntă cu acuzații publice de comportament prădător și abuz formulate de mai multe femei. Reprezentanții milionarului britanic au respins ferm aceste afirmații, catalogându-le drept nefondate. Cazul a intrat în atenția presei internaționale și a generat dezbateri ample referitoare la conduita etică și responsabilitatea conducerilor din fotbalul englez, anchetele preliminare fiind în curs de desfășurare pe marginea acestui subiect delicat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T18:39:25.143981+00:00",
+      "data_afisaj": "16 decembrie 2026, 20:39"
+    },
+    {
+      "id": "57482ee51294",
+      "titlu": "Paris Saint-Germain a cucerit trofeul Cupei Intercontinentale",
+      "rezumat": "Formația franceză Paris Saint-Germain și-a adăugat un nou trofeu în palmares după ce s-a impus în finala Cupei Intercontinentale. Echipa pregătită de tehnicianul Luis Enrique a reușit o evoluție solidă care i-a adus succesul mult dorit pe plan internațional. Jucătorii parizieni au confirmat forma bună din acest sezon competițional, aducând bucurie suporterilor printr-o victorie categorică ce le certifică supremația în această competiție globală organizată sub egida FIFA.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-16T18:39:25.144841+00:00",
+      "data_afisaj": "16 decembrie 2026, 20:39"
+    },
     {
       "id": "d822e1e6b254",
       "titlu": "Newcastle United a anunțat planul de a construi un stadion nou",
