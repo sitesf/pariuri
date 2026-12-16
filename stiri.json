@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T13:06:45.403590+00:00",
-  "updated_at_afisaj": "15 decembrie 2026, 15:06",
+  "updated_at": "2026-12-16T02:50:35.461748+00:00",
+  "updated_at_afisaj": "16 decembrie 2026, 04:50",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 54,
+  "numar_stiri": 47,
   "stiri": [
+    {
+      "id": "b7f1e6f7af55",
+      "titlu": "Manchester City s-a calificat în semifinalele Cupei Ligii Angliei după o victorie categorică împotriva celor de la Bradford City",
+      "rezumat": "Manchester City și-a asigurat prezența în semifinalele Cupei Ligii Angliei după ce s-a impus fără drept de apel cu scorul de 5-0 în fața formației Bradford City. Partida a consemnat o evoluție excelentă a echipei de pe teren propriu, care a controlat autoritar jocul încă din primele minute. În urma acestui succes clar, deținătorii trofeului fac un nou pas important spre apărarea titlului în această competiție internă, demonstrând încă o dată diferența de valoare față de adversarul din League One.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T02:50:35.461698+00:00",
+      "data_afisaj": "16 decembrie 2026, 04:50"
+    },
     {
       "id": "66e775c54157",
       "titlu": "„Răspundere” Fernandes printre cei care nu ar trebui să fie la Man Utd - Rooney",
@@ -553,100 +565,6 @@
       "surse": [],
       "data_publicare": "2026-12-09T22:10:19.312804+00:00",
       "data_afisaj": "10 decembrie 2026, 00:10"
-    },
-    {
-      "id": "f0b696fd560c",
-      "titlu": "Aston Villa, remiză spectaculoasă cu Paris Saint-Germain în Liga Campionilor",
-      "rezumat": "Echipa engleză Aston Villa a ratat o victorie importantă pe teren propriu în fața celor de la Paris Saint-Germain, meciul din faza a ligii a competiției încheindu-se la egalitate, scor 1-1. Deținătorii trofeului au reușit să egaleze pe final prin Willian Pacho, după ce gazdele au condus mare parte din partidă și au beneficiat de o susținere enervantă din tribune. Rezultatul menține echilibrul în clasament pentru ambele formații angrenate în lupta pentru calificare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-09T02:13:55.612125+00:00",
-      "data_afisaj": "9 decembrie 2026, 04:13"
-    },
-    {
-      "id": "3ecc8fa70adf",
-      "titlu": "Manchester United a remizat pe teren propriu cu RB Leipzig în Liga Campionilor",
-      "rezumat": "Manchester United a obținut doar un rezultat de egalitate, scor 1-1, în partida disputată pe Old Trafford împotriva celor de la RB Leipzig. Deși formația germană a controlat jocul și a trimis un număr mare de șuturi spre poartă, echipa engleză a arătat determinare defensivă și spirit de luptă. Acest rezultat subliniază însă necesitatea unor noi întăriri în compartimentul defensiv pentru formația condusă de tehnicianul argentinian în perioada de transferuri din iarnă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-09T02:13:55.612947+00:00",
-      "data_afisaj": "9 decembrie 2026, 04:13"
-    },
-    {
-      "id": "c4f964284eed",
-      "titlu": "Victorie importantă pentru Barcelona în Liga Campionilor în fața celor de la Manchester City",
-      "rezumat": "Formația spaniolă Barcelona s-a impus cu scorul de 2-1 împotriva celor de la Manchester City într-o partidă contând pentru faza grupelor Ligii Campionilor. Golul decisiv marcat de Raphinha a stabilit rezultatul final pe Camp Nou, după ce reușitele anterioare fuseseră semnate de Erling Haaland pentru oaspeți. Acest succes consolidează poziția catalanilor în competiția europeană, în timp ce campionii Angliei au evidențiat o serie de probleme în fața adversarilor de top.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-09T01:43:23.454726+00:00",
-      "data_afisaj": "9 decembrie 2026, 03:43"
-    },
-    {
-      "id": "db6a8b69fc7e",
-      "titlu": "Eșec dur pentru Bayern Munchen pe teren propriu în fața Slaviei Praga",
-      "rezumat": "Echipa germană Bayern Munchen a suferit o înfrângere surprinzătoare pe teren propriu, scor 3-5, în fața formației cehe Slavia Praga, într-un meci spectaculos disputat în Liga Campionilor. Confruntarea a marcat un moment dificil pentru trupa din Bundesliga, care a evoluat fără mai mulți jucători importanți accidentați. Rezultatul a fost catalogat de staff-ul tehnic drept un șec major în lupta pentru calificarea directă în fazele superioare ale competiției continentale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-09T01:43:23.455411+00:00",
-      "data_afisaj": "9 decembrie 2026, 03:43"
-    },
-    {
-      "id": "1cfe722ef554",
-      "titlu": "Alisson Becker și clubul Liverpool pregătesc un omagiu emoționant pentru Diogo Jota",
-      "rezumat": "Portarul brazilian Alisson Becker a declarat că lumea fotbalului nu trebuie să uite niciodată contribuția adusă de Diogo Jota. Declarația vine în contextul unui eveniment comemorativ organizat înainte de partida din Liga Campionilor dintre Liverpool și Porto. Cele două cluburi la care a evoluat regretatul atacant vor găzdui un moment de reculegere, iar căpitanii Virgil van Dijk și Diogo Costa vor prezenta tricouri comemorative semnate de ambii loturi de jucători, care vor fi înmânate ulterior familiei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-08T20:01:13.264309+00:00",
-      "data_afisaj": "8 decembrie 2026, 22:01"
-    },
-    {
-      "id": "444e90370d51",
-      "titlu": "Declan Rice și-a prelungit contractul cu Arsenal pe termen lung",
-      "rezumat": "Mijlocașul englez Declan Rice și-a pus semnătura pe un nou contract pe termen lung cu Arsenal, care îl va menține pe Emirates Stadium până în anul 2031. Anunțul oficial a fost făcut de clubul londonez, confirmând astfel importanța jucătorului în angrenajul echipei antrenate pentru sezoanele următoare. Această mutare vine ca o recunoaștere a evoluțiilor sale remarcabile în tricoul tunarilor și asigură stabilitate la mijlocul terenului pentru conducerea tehnică pe termen lung.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-08T19:22:29.838070+00:00",
-      "data_afisaj": "8 decembrie 2026, 21:22"
-    },
-    {
-      "id": "c6a092ebcccb",
-      "titlu": "Federațiile din Asia de Est susțin realegerea lui Gianni Infantino la conducerea FIFA",
-      "rezumat": "Opt federații de fotbal din Asia de Est, printre care se numără China și Coreea de Sud, și-au exprimat oficial susținerea pentru reînnoirea mandatului lui Gianni Infantino în funcția de președinte al FIFA. Decizia reprezintă o lovitură importantă pentru candidatul japonez Kozo Tashima, care planifica să intre în cursă împotriva actualului conducător. Susținerea a fost oficializată în cadrul unei reuniuni a comitetului executiv desfășurate în China, la care a participat în personaj și președintele organismului internațional.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-08T19:22:29.838876+00:00",
-      "data_afisaj": "8 decembrie 2026, 21:22"
-    },
-    {
-      "id": "c5da6601215d",
-      "titlu": "Robbie Keane, în discuții avansate preluarea conducerii tehnice la New York City FC",
-      "rezumat": "Fostul internațional irlandez Robbie Keane poartă negocieri oficiale cu oficialii clubului New York City FC pentru a prelua postul vacant de antrenor principal. Echipa din Major League Soccer este în căutarea unui tehnician experimentat care să redreseze parcursul formației în campionat. Tratativele sunt în desfășurare, iar fostul atacant ar putea bifa astfel o nouă experiență importantă ca principal pe banca tehnică în fotbalul nord-american.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-08T19:22:29.839673+00:00",
-      "data_afisaj": "8 decembrie 2026, 21:22"
     }
   ]
 }
