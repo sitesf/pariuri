@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:39:25.144863+00:00",
-  "updated_at_afisaj": "16 decembrie 2026, 20:39",
+  "updated_at": "2026-12-16T22:56:45.945808+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 00:56",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 57,
+  "numar_stiri": 56,
   "stiri": [
+    {
+      "id": "00e08519a5e9",
+      "titlu": "Manchester City a ratat calificarea directă în sferturile Ligii Campionilor feminine",
+      "rezumat": "Echipa feminină a lui Manchester City s-a impus cu scorul de 3-0 în partida disputată împotriva formației Austria Viena, însă acest rezultat nu a fost suficient pentru a obține o clasare în topul grupei. Din cauza parcursului celorlalte contracandidate, City a încheiat faza ligii pe a șasea poziție și va fi nevoită să dispute meciurile din runda de play-off pentru a accede în sferturile de finală ale competiției europene.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T22:56:45.945731+00:00",
+      "data_afisaj": "17 decembrie 2026, 00:56"
+    },
     {
       "id": "fe5632f2b82b",
       "titlu": "Acuzații de abuz și comportament neadecvat îndreptate împotriva co-patronului de la West Ham, David Sullivan",
@@ -659,28 +671,6 @@
       ],
       "data_publicare": "2026-12-09T23:05:00.136490+00:00",
       "data_afisaj": "10 decembrie 2026, 01:05"
-    },
-    {
-      "id": "b326a091c78c",
-      "titlu": "Tehnicianul Philippe Clement a fost diagnosticat cu cancer pancreatic",
-      "rezumat": "Antrenorul principal al echipei Norwich City, Philippe Clement, a anunțat că a fost diagnosticat cu cancer pancreatic și va intra într-o perioadă extinsă de concediu medical de la clubul din Championship. Vestea a fost preluată și confirmată de mai multe instituții de presă din Marea Britanie, care i-au urat tehnicianului însănătoșire grabnică în această luptă dificilă cu o problemă gravă de sănătate.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-09T22:10:19.311999+00:00",
-      "data_afisaj": "10 decembrie 2026, 00:10"
-    },
-    {
-      "id": "1a0f870ed882",
-      "titlu": "Christian Eriksen a anunțat retragerea din fotbalul profesional la vârsta de 34 de ani",
-      "rezumat": "Mijlocașul danez Christian Eriksen a luat decizia de a se retrage din activitatea sportivă la vârsta de 34 de ani. Fostul jucător de la Tottenham, Brentford și Manchester United a precizat că decizia îi aparține în totalitate și că niciun medic nu i-a impus să se oprească, încheind astfel o carieră remarcabilă marcată și de revenirea miraculoasă pe teren după episodul de la Campionatul European din 2020.",
-      "categorie": "Fotbal",
-      "surse": [],
-      "data_publicare": "2026-12-09T22:10:19.312804+00:00",
-      "data_afisaj": "10 decembrie 2026, 00:10"
     }
   ]
 }
