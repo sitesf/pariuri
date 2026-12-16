@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T03:28:57.389133+00:00",
-  "updated_at_afisaj": "16 decembrie 2026, 05:28",
+  "updated_at": "2026-12-16T07:38:34.522530+00:00",
+  "updated_at_afisaj": "16 decembrie 2026, 09:38",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,52 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 47,
+  "numar_stiri": 51,
   "stiri": [
+    {
+      "id": "cdaa91509e21",
+      "titlu": "Incidente la meciul din Copa del Rey: autocarul Barcelonei, atacat de suporteri",
+      "rezumat": "Autocarul echipei FC Barcelona a fost ținta unui atac violent din partea fanilor adversi înaintea partidului din șaisprezecimile Cupei Spaniei disputat în deplasare împotriva formației Real Zaragoza. Suporterii rivali au aruncat cu pietre și sticle, spărgând geamurile vehiculului în timp ce acesta se îndrepta spre stadion sub escorta poliției. În ciuda momentelor de tensiune extremă și a incidentelor neplăcute înregistrate pe traseu, jucătorii catalani au lăsat la o parte evenimentele extra sportive și s-au impus fără drept de apel, scor 3-0, obținând calificarea în runda următoare a competiției.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T07:38:34.520982+00:00",
+      "data_afisaj": "16 decembrie 2026, 09:38"
+    },
+    {
+      "id": "43086eaaa6cc",
+      "titlu": "Candidatul la președinția FIFA Philippe Diallo solicită schimbarea șefului comisiei electorale",
+      "rezumat": "Philippe Diallo, unul dintre candidații la conducerea fotbalului mondial, a cerut demisia lui Bruno Chiomento din funcția de președinte al comisiei electorale a FIFA, invocând motive legate de lipsa de imparțialitate. Solicitarea oficială vine în plină campanie pentru alegerile programate în luna martie, unde actualul președinte caută un nou mandat. Această contestație aduce în discuție transparența procesului electoral și necesitatea garantării unei competiții corecte între toți candidații înscriși în cursa pentru fotoliul de la Zurich.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T07:38:34.521519+00:00",
+      "data_afisaj": "16 decembrie 2026, 09:38"
+    },
+    {
+      "id": "570b811d6035",
+      "titlu": "Whistleblower-ul Rui Pinto va pierde statutul de martor protejat și locuința secretă",
+      "rezumat": "Autoritățile portugheze au confirmat că Rui Pinto, cel care a expus numeroase nereguli financiare în fotbalul european, inclusiv investigații legate de clubul Manchester City, va rămâne fără protecția oficială începând de la sfârșitul lunii ianuarie. Decizia, luată în urma unei evaluări a programului special de securitate, înseamnă că acesta va pierde accesul la o locuință sigură și la paza asigurată de poliție, măsură care a atras atenția presei internaționale având în vedere rolul important pe care l-a avut în dezvăluirile din lumea sportului rege.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T07:38:34.522019+00:00",
+      "data_afisaj": "16 decembrie 2026, 09:38"
+    },
+    {
+      "id": "5547b81945e7",
+      "titlu": "Thomas Frank critică formatul tur-retur din semifinalele Cupei Ligii Angliei",
+      "rezumat": "Tehnicianul a catalogat drept anevoios și nerealist programul semifinalelor din Carabao Cup care se dispută în manșă dublă, subliniind presiunea imensă la care sunt supuse loturile în perioada aglomerată din sezonul competițional. Într-un calendar extrem de încărcat, cu meciuri programate la intervale scurte de timp, antrenorul consideră că menținerea sistemului tur-retur reprezintă un impediment major pentru refacerea fizică a jucătorilor, solicitând o reevaluare a formatului din partea organizatorilor pentru a proteja sănătatea fotbaliștilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T07:38:34.522518+00:00",
+      "data_afisaj": "16 decembrie 2026, 09:38"
+    },
     {
       "id": "b7f1e6f7af55",
       "titlu": "Manchester City s-a calificat în semifinalele Cupei Ligii Angliei după o victorie categorică împotriva celor de la Bradford City",
