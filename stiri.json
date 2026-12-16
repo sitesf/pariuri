@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T07:38:34.522530+00:00",
-  "updated_at_afisaj": "16 decembrie 2026, 09:38",
+  "updated_at": "2026-12-16T07:50:05.842114+00:00",
+  "updated_at_afisaj": "16 decembrie 2026, 09:50",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 51,
+  "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "d69a0787beb1",
+      "titlu": "Prințul William critică reglementările financiare din Premier League",
+      "rezumat": "Prințul de Wales și-a exprimat public nemulțumirea față de actualele reglementări financiare din fotbalul englez, catalogându-le drept necorespunzătoare pentru susținerea corectă a tuturor cluburilor. Afirmațiile vin pe fondul frustrărilor exprimate legat de impactul restrictiv pe care aceste reguli l-au avut asupra unor echipe precum Aston Villa în perioada de transferuri, generând o amplă dezbatere în mediul sportiv internațional privind sustenabilitatea și echitatea economică la nivelul primei ligi.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T07:50:05.841876+00:00",
+      "data_afisaj": "16 decembrie 2026, 09:50"
+    },
     {
       "id": "cdaa91509e21",
       "titlu": "Incidente la meciul din Copa del Rey: autocarul Barcelonei, atacat de suporteri",
