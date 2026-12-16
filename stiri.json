@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:56:45.945808+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 00:56",
+  "updated_at": "2026-12-16T23:17:40.000765+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 01:17",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,41 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 56,
+  "numar_stiri": 57,
   "stiri": [
+    {
+      "id": "c7728ca78d8c",
+      "titlu": "Explicațiile fostului selecționer al Senegalului privind abandonul din finala Cupei Africii pe Națiuni",
+      "rezumat": "Fostul selecționer al naționalei din Senegal, Pape Thiaw, a rupt tăcerea și a explicat motivele pentru care și-a chemat jucătorii de pe teren în timpul finalei Cupei Africii pe Națiuni din 2025. Tehnicianul a invocat un sentiment profund de injustiție legat de desfășurarea partidei, dar și motive întemeiate legate de siguranța fizică a fotbalștilor săi. Gestul extrem a provocat o undă de șoc în fotbalul african și internațional, deschizând o serie de dezbateri privind arbitrajul, măsurile de securitate și gestionarea momentelor critice din meciurile cu miza decisivă pe continent.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-16T23:17:39.998803+00:00",
+      "data_afisaj": "17 decembrie 2026, 01:17"
+    },
+    {
+      "id": "5b04e8020495",
+      "titlu": "Proprietarul lui Watford, Gino Pozzo, poartă discuții avansate pentru vânzarea clubului",
+      "rezumat": "Gino Pozzo se află în negocieri avansate pentru cedarea pachetului majoritar de acțiuni la clubul din Championship, o mișcare care ar putea pune capăt unei perioade de 14 ani în care familia sa s-a aflat la conducerea formației engleze. Tranzacția s-ar putea concretiza în viitorul apropiat, marcând un moment de cotitură important pentru viitorul administrativ și sportiv al echipei. Suporterii așteaptă cu interes deznodământul acestor discuții, în speranța unei tranziții line și a unei noi strategii de dezvoltare pentru clubul din liga a doua engleză.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-16T23:17:39.999663+00:00",
+      "data_afisaj": "17 decembrie 2026, 01:17"
+    },
+    {
+      "id": "ad151fe003f9",
+      "titlu": "Un studiu recent arată că Arsenal a câștigat titlul în Premier League în sezonul trecut în ciuda unui număr record de accidentări",
+      "rezumat": "Un raport recent publicat scoate în evidență o performanță remarcabilă reușită de formația Arsenal, care a cucerit titlul în Premier League în sezonul 2025-2026 deși s-a confruntat cu un vârf de 102 accidentări în rândul lotului. Această cifră depășește considerabil situația de la alte echipe importante din campionat, plasând trupa lui Mikel Arteta pe primul loc într-un clasament medical deloc de invidiat. În ciuda problemelor constante de lot și a absențelor frecvente ale jucătorilor de bază, gruparea londoneză a găsit resursele necesare pentru a gestiona presiunea și a ridica trofeul de campion la finalul stagiunii.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-16T23:17:40.000748+00:00",
+      "data_afisaj": "17 decembrie 2026, 01:17"
+    },
     {
       "id": "00e08519a5e9",
       "titlu": "Manchester City a ratat calificarea directă în sferturile Ligii Campionilor feminine",
@@ -646,31 +679,6 @@
       ],
       "data_publicare": "2026-12-10T06:08:14.173139+00:00",
       "data_afisaj": "10 decembrie 2026, 08:08"
-    },
-    {
-      "id": "4d61c6539b8a",
-      "titlu": "Porto a înviss-o pe Liverpool pe Anfield în runda din Liga Campionilor",
-      "rezumat": "Echipa portugheză Porto a produs surpriza pe stadionul Anfield, reușind să se impună cu o victorie spectaculoasă în fața celor de la Liverpool în meciul din Liga Campionilor. Deși englezii au condus pe tabelă și păreau în controlul partidei, o revenire fabuloasă pe final din partea oaspeților le-a adus acestora toate cele trei puncte, complicând situația englezilor în clasamentul grupei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-09T23:05:00.135823+00:00",
-      "data_afisaj": "10 decembrie 2026, 01:05"
-    },
-    {
-      "id": "62549fd930b0",
-      "titlu": "Borussia Dortmund a învis-o dramatic pe Inter Milano în Liga Campionilor",
-      "rezumat": "Formația germană Borussia Dortmund a obținut o victorie spectaculoasă pe teren propriu, scor 2-1, în fața italienilor de la Inter Milano, în etapa a șasea a fazei ligii din Liga Campionilor. Gazdele au revenit după ce au fost conduse pe tabelă, iar golul decisiv a fost marcat în prelungirile partidei, aducând trei puncte extrem de importante pentru germani în lupta pentru calificare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "GSP.ro",
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-09T23:05:00.136490+00:00",
-      "data_afisaj": "10 decembrie 2026, 01:05"
     }
   ]
 }
