@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T14:02:43.967051+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 16:02",
+  "updated_at": "2026-12-17T14:52:50.634194+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 16:52",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 61,
+  "numar_stiri": 66,
   "stiri": [
+    {
+      "id": "cb9457d6fa61",
+      "titlu": "Neil de la Rangers, indisponibil două luni după o operație",
+      "rezumat": "Vicecăpitanul lui Rangers, Dan Neil, va lipsi aproximativ opt săptămâni după ce a suferit o intervenție chirurgicală la claviculă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:52:42.810302+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:52"
+    },
+    {
+      "id": "ccf99bbade84",
+      "titlu": "Fletcher are „mult potențial” în ciuda minutelor puține la Man Utd",
+      "rezumat": "Tyler Fletcher are potențial, dar trebuie să continue să impresioneze noul antrenor Mauricio Pochettino după câteva luni frustrante de când a călătorit cu Scoția la Cupa Mondială, a declarat antrenorul echipei U-21 a lui Manchester United, Adam Lawrence.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:52:42.810950+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:52"
+    },
+    {
+      "id": "4317b16c1ac3",
+      "titlu": "Trey Nyoni impresionează printr-o reușită „specială”, pe măsură ce tinerii readuc entuziasmul pe Anfield",
+      "rezumat": "Sezonul de consacrare al adolescentului Trey Nyoni continuă pe măsură ce acesta marchează un gol individual special pentru a duce-o pe Liverpool în semifinalele Cupei EFL.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:52:42.811531+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:52"
+    },
+    {
+      "id": "2ba027c238d9",
+      "titlu": "Hake speră că interviurile cu Hearts și Aberdeen vor ajuta echipa Pafos",
+      "rezumat": "Rene Hake dezvăluie că a susținut interviuri pentru posturile vacante recente de la Heart of Midlothian și Aberdeen și speră că informațiile din interior vor ajuta echipa sa, Pafos, să învingă oaspeții din Edinburgh joi.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:52:42.812063+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:52"
+    },
+    {
+      "id": "c9c60f24a257",
+      "titlu": "„Ne-am mutat petrecerea de Crăciun” - acum „Armata Cod” își propune să strice petrecerea lui Everton",
+      "rezumat": "Fleetwood nu a ajuns niciodată până acum în sferturile de finală ale Cupei Ligii.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:52:42.812691+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:52"
+    },
     {
       "id": "4efb5e807e1e",
       "titlu": "Au fost dezvăluite opțiunile TV pentru meciurile Angliei din faza grupelor la Cupa Mondială",
