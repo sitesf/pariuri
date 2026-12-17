@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:17:40.000765+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 01:17",
+  "updated_at": "2026-12-17T14:02:43.967051+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 16:02",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 57,
+  "numar_stiri": 61,
   "stiri": [
+    {
+      "id": "4efb5e807e1e",
+      "titlu": "Au fost dezvăluite opțiunile TV pentru meciurile Angliei din faza grupelor la Cupa Mondială",
+      "rezumat": "BBC va transmite ultimele două meciuri din faza grupelor ale Angliei la Cupa Mondială feminină de vara viitoare din Brazilia.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:02:33.469762+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:02"
+    },
+    {
+      "id": "b70d80f4a43b",
+      "titlu": "Va fi obligat Sheikh Mansour să o vândă pe Man City?",
+      "rezumat": "Un nume a lipsit în mod evident din așa-numitul „cerc de încredere” pentru neregulile financiare ale lui Manchester City - cel al proprietarului Sheikh Mansour. Ar putea IFR totuși să oblige o vânzare?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:02:33.470424+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:02"
+    },
+    {
+      "id": "4b83adc8aef6",
+      "titlu": "Federația Belgiană de Fotbal ia în considerare acțiuni legale împotriva FIFA în cazul Balogun",
+      "rezumat": "Federația Belgiană de Fotbal spune că va „căuta expertiză juridică externă” după ce nu a primit răspunsuri cu privire la suspendarea ridicată pentru atacantul american Folarin Balogun la Cupa Mondială.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:02:33.471046+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:02"
+    },
+    {
+      "id": "5a9d16f5d191",
+      "titlu": "Evoluția lui Arsenal - care este următorul pas pentru Arteta?",
+      "rezumat": "Arsenal are un avans de șase puncte în Premier League, dar care este următoarea fază a evoluției tactice a lui Mikel Arteta?",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:02:33.471643+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:02"
+    },
+    {
+      "id": "ff0a8a839d5b",
+      "titlu": "Viitorul antrenorului lui Ipswich, O'Neil, este incert înaintea meciului cu Brighton",
+      "rezumat": "Surse au declarat pentru BBC Sport că viitorul antrenorului lui Ipswich Town, Gary O'Neil, este supus unui scrutin considerabil înaintea weekendului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T14:02:33.472231+00:00",
+      "data_afisaj": "17 decembrie 2026, 16:02"
+    },
     {
       "id": "c7728ca78d8c",
       "titlu": "Explicațiile fostului selecționer al Senegalului privind abandonul din finala Cupei Africii pe Națiuni",
@@ -668,17 +723,6 @@
       ],
       "data_publicare": "2026-12-10T23:48:55.025032+00:00",
       "data_afisaj": "11 decembrie 2026, 01:48"
-    },
-    {
-      "id": "798d0d63d24e",
-      "titlu": "FIFA va impune ca un procent din premiile de la Cupa Mondială Feminină să ajungă la jucătoare",
-      "rezumat": "Federația Internațională de Fotbal a ajuns la un acord de principiu pentru a obliga asociațiile naționale calificate la viitoarea Cupă Mondială Feminină să direcționeze cel puțin treizeci la sută din fondul total de premii către jucătoare. Această măsură vine în sprijinul fotbalului feminin și urmărește garantarea unor compensații financiare corecte pentru sportivele participante la turneul final, stabilind totodată un cadru transparent de distribuire a veniturilor generate de competiție la nivel global.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-10T06:08:14.173139+00:00",
-      "data_afisaj": "10 decembrie 2026, 08:08"
     }
   ]
 }
