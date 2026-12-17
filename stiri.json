@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:23:22.237855+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 22:23",
+  "updated_at": "2026-12-17T20:53:02.060229+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 22:53",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,53 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 68,
+  "numar_stiri": 72,
   "stiri": [
+    {
+      "id": "b2d4c2cc273a",
+      "titlu": "Doi bărbați puși sub acuzare după amenințarea cu o armă falsă asupra fundașului Destiny Udogie",
+      "rezumat": "Poliția britanică a formulat acuzații oficiale împotriva a două persoane, printre care se numără și un agent de fotbal, în urma unui incident grav în care fundașul celor de la Tottenham Hotspur, Destiny Udogie, ar fi fost amenințat cu o armă de jucărie sau imitație. Forțele de ordine au instrumentat cazul cu celeritate, stabilind implicarea directă a celor doi suspecți în acest eveniment neplăcut. Clubul londonez și reprezentanții jucătorului nu au oferit deocamdată comentarii extinse, lăsând autoritățile competente să gestioneze procedurile legale necesare în astfel de situații delicate.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-17T20:53:02.058088+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:53"
+    },
+    {
+      "id": "5ac28ca3f872",
+      "titlu": "Lazio devine lider surpriză în Serie A în plină criză și proteste ale fanilor",
+      "rezumat": "Formația italiană Lazio a reușit să se propulseze în fotoliul de lider al clasamentului din Serie A, contrar tuturor așteptărilor de la începutul sezonului. Această performanță remarcabilă vine pe fondul unei perioade extrem de tensionate pentru club, marcată anterior de boicotarea meciurilor de pe teren propriu de către propria galerie și de o eliminare considerată umilitoare din Cupa Italiei. Obiectivul actual al echipei este menținerea acestei forme excepționale pentru a încerca să cucerească primul titlu de campion național după cel obținut în anul 2000.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-17T20:53:02.058807+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:53"
+    },
+    {
+      "id": "258e2862544b",
+      "titlu": "RB Leipzig intenționează să blocheze o mutare a lui Antonio Nusa la Arsenal în ianuarie",
+      "rezumat": "Conducerea clubului german RB Leipzig a transmis că nu are în plan să renunțe la serviciile extremei norvegiene Antonio Nusa în Perioada de transferuri din iarnă. Atacantul lateral se află pe lista capabilului antrenor Mikel Arteta, care își dorește întărirea compartimentului ofensiv pentru ca Arsenal să își poată susține șansele în cursa pentru titlu în Premier League. Totuși, gruparea din Bundesliga a lăsat de înțeles că jucătorul va rămâne la dispoziția echipei cel puțin până la finalul actualului sezon competițional, reprezentând un obstacol important pentru planurile londonezilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-17T20:53:02.059469+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:53"
+    },
+    {
+      "id": "0d6b9dd4d06c",
+      "titlu": "Incident la baza de antrenament a lui Bayern Munchen: un bărbat deghizat a pătruns în incintă",
+      "rezumat": "Echipele de intervenție ale poliției, pompierii și un echipaj de ambulanță au fost solicitate de urgență la baza de pregătire a clubului Bayern Munchen, după ce un individ mascat și desculț a reușit să se cațere pe o instalație de iluminat. Martorii oculari au relatat că intrusul deținea un dispozitiv de aprindere și a cerut în mod expres să poarte o discuție cu mijlocașul Joshua Kimmich. Forțele de ordine au intervenit prompt pentru aplanarea situației și asigurarea securității personalului și a jucătorilor aflați în complexul sportiv german.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-17T20:53:02.060216+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:53"
+    },
     {
       "id": "82290d0cbf29",
       "titlu": "Fostul internațional englez Paul Ince, acuzat de agresiune asupra unui polițist",
