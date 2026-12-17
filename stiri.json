@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T14:52:50.634194+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 16:52",
+  "updated_at": "2026-12-17T20:23:22.237855+00:00",
+  "updated_at_afisaj": "17 decembrie 2026, 22:23",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 66,
+  "numar_stiri": 68,
   "stiri": [
+    {
+      "id": "82290d0cbf29",
+      "titlu": "Fostul internațional englez Paul Ince, acuzat de agresiune asupra unui polițist",
+      "rezumat": "Fostul mijlocaș emblematic de la Manchester United și Liverpool, Paul Ince, a fost pus sub acuzare de autorități pentru presupusa agresiune a unui ofițer de poliție. Incidentul s-a petrecut în contextul în care fostul fotbalist ar fi fost observat conducând un autovehicul cu o viteză care depășea limita legală admisă. Cazul a intrat în atenția opiniei publice și a fost preluat de mai multe instituții mass-media importante din Regatul Unit, care investighează evoluția procedurilor legale deschise pe numele fostului sportiv.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-17T20:23:22.236979+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:23"
+    },
+    {
+      "id": "faa464c1e1be",
+      "titlu": "Două persoane puse sub acuzare după ce fundașul lui Tottenham, Destiny Udogie, ar fi fost amenințat cu o armă",
+      "rezumat": "Un agent de jucători se numără printre cele două persoane puse sub acuzare de autoritățile polițienești, în urma unui incident grav în care fundașul celor de la Tottenham Hotspur, Destiny Udogie, ar fi fost amenințat cu o armă de jucătură sau imitație. Forțele de ordine au demarat o anchetă amănunțită pentru a clarifica circumstanțele exacte în care s-au petrecut evenimentele. Clubul londonez și reprezentanții ligii urmăresc îndeaproape evoluția acestei investigații pentru a asigura protecția și siguranța sportivilor implicați.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-17T20:23:22.237836+00:00",
+      "data_afisaj": "17 decembrie 2026, 22:23"
+    },
     {
       "id": "cb9457d6fa61",
       "titlu": "Neil de la Rangers, indisponibil două luni după o operație",
