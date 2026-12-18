@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:53:02.060229+00:00",
-  "updated_at_afisaj": "17 decembrie 2026, 22:53",
+  "updated_at": "2026-12-18T13:41:45.462102+00:00",
+  "updated_at_afisaj": "18 decembrie 2026, 15:41",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 72,
+  "numar_stiri": 66,
   "stiri": [
+    {
+      "id": "628de532d03f",
+      "titlu": "Atacantul brazilian Endrick își dorește să plece de la Real Madrid",
+      "rezumat": "Tânărul atacant brazilian Endrick, care a bifat doar două apariții ca titular în tricoul lui Real Madrid în actualul sezon, și-a exprimat dorința de a părăsi clubul spaniol. Acesta speră să găsească o nouă echipă la finalul lunii decembrie sau cel târziu în perioada de transferuri din ianuarie, pentru a putea prinde din nou minute constante pe teren și a-și continua dezvoltarea sportivă la un nivel înalt, conform declarațiilor sale recente preluate de presa internațională.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-18T13:41:45.461397+00:00",
+      "data_afisaj": "18 decembrie 2026, 15:41"
+    },
+    {
+      "id": "84cc1eadfa31",
+      "titlu": "Enzo Maresca susține că jucătorii vor fi dornici să vină la Manchester City",
+      "rezumat": "Antrenorul echipei Manchester City, Enzo Maresca, a declarat că jucătorii de top vor fi în continuare foarte fericiți să se alăture clubului, în ciuda posibilelor sancțiuni care planează asupra grupării din cauza presupuselor încălcări ale regulilor financiare din Premier League. Deși conducerea nu are planuri imediate pentru transferuri majore în fereastra de mercato din ianuarie, tehnicianul consideră că atractivitatea clubului rămâne una extrem de ridicată pentru fotbalștii importanți din fotbalul mondial.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-18T13:41:45.462085+00:00",
+      "data_afisaj": "18 decembrie 2026, 15:41"
+    },
     {
       "id": "b2d4c2cc273a",
       "titlu": "Doi bărbați puși sub acuzare după amenințarea cu o armă falsă asupra fundașului Destiny Udogie",
@@ -754,100 +778,6 @@
       ],
       "data_publicare": "2026-12-12T00:15:30.787625+00:00",
       "data_afisaj": "12 decembrie 2026, 02:15"
-    },
-    {
-      "id": "6ea74c77e7ce",
-      "titlu": "Jose Mourinho a condus Real Madrid spre o victorie tactică importantă împotriva celor de la Arsenal",
-      "rezumat": "Tehnicianul Jose Mourinho a demonstrat din nou că poate pregăti impecabil meciurile mari, reușind să anihileze stilul de joc al celor de la Arsenal în partida disputată în Liga Campionilor. Real Madrid s-a impus printr-o organizare defensivă exemplară și o gestionare perfectă a momentelor cheie ale întâlnirii, confirmând renașterea tehnicianului portughez pe o scenă europeană de top. Această victorie subliniază capacitatea experimentatului antrenor de a descifra slăbiciunile adversarilor puternici.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-11T08:17:09.139282+00:00",
-      "data_afisaj": "11 decembrie 2026, 10:17"
-    },
-    {
-      "id": "c4f70cd5ba46",
-      "titlu": "Sunderland a cedat pe terenul celor de la AC Milan într-un duel dificil din Europa League",
-      "rezumat": "Echipa engleză Sunderland a pierdut confruntarea disputată pe legendarul stadion San Siro în cadrul cupelor europene, în fața unei formații experimentate de la AC Milan. Chiar dacă mii de suporteri au făcut deplasarea în Italia pentru a susține echipa, startul slab de partidă le-a complicat misiunea elevilor conduși de tehnician. Conducerea clubului a subliniat totuși că această experiență europeană este extrem de valoroasă pentru dezvoltarea lotului în viitor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-11T08:17:09.140010+00:00",
-      "data_afisaj": "11 decembrie 2026, 10:17"
-    },
-    {
-      "id": "ca4cb3cb5d81",
-      "titlu": "Bournemouth a suferit primul eșec în Europa League în fața celor de la Viktoria Plzen",
-      "rezumat": "Formația Bournemouth a pierdut meciul disputat împotriva celor de la Viktoria Plzen cu scorul de 3-2 în runda actuală din Europa League. În ciuda reușitelor semnate de Eli Junior Kroupi și Amine Adli, care au adus echipa în avantaj pe parcursul partidere, englezii au cedat pe final și au înregistrat prima înfrângere din aceasta competiție europeană, pierzând șansa de a bifa șase victorii consecutive în grupe.",
-      "categorie": "Fotbal",
-      "surse": [
-        "GSP.ro",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-11T07:57:32.845383+00:00",
-      "data_afisaj": "11 decembrie 2026, 09:57"
-    },
-    {
-      "id": "b6bcfa0c91a9",
-      "titlu": "Eșec dur pentru Bournemouth și Crystal Palace în meciurile din Europa League",
-      "rezumat": "Echipele engleze au înregistrat rezultate negative în meciurile recente din Europa League. Bournemouth a pierdut pe teren propriu cu scorul de 3-2 în fața celor de la Viktoria Plzen, după ce a condus în mai multe rânduri pe tabela de marcaj. De asemenea, Crystal Palace a remizat în deplasare, scor 2-2, cu formația poloneză Jagiellonia Bialystok, după ce a ratat din nou avantajul obținut pe parcursul partidei. Ambele formații din Premier League speră la o revenire de formă în următoarele etape europene.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-11T01:06:53.009695+00:00",
-      "data_afisaj": "11 decembrie 2026, 03:06"
-    },
-    {
-      "id": "fcbe8137aaab",
-      "titlu": "Brighton a remizat cu AS Monaco după ce a condus în meciul din Conference League",
-      "rezumat": "Formația Brighton a ratat o oportunitate importantă de a se califica matematic în fazele eliminatorii ale competiției Conference League. Englezii au condus pe tabela de marcaj împotriva celor de la AS Monaco, însă o dublă reușită a adus egalarea pentru oaspeți. Antrenorul echipei a declarat la final că formația sa a irosit victoria prin erori defensive în repriza secundă, ratând șansa de a-și asigura liniștea înaintea ultimei etape din faza grupelor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-11T01:06:53.010327+00:00",
-      "data_afisaj": "11 decembrie 2026, 03:06"
-    },
-    {
-      "id": "e9a25a4d0e38",
-      "titlu": "Thomas Frank exclude plecarea lui Jean-Philippe Mateta de la Crystal Palace în ianuarie",
-      "rezumat": "Managerul echipei Crystal Palace, Thomas Frank, a oferit o garanție fermă că atacantul francez Jean-Philippe Mateta nu va părăsi clubul în perioada de transferuri din luna ianuarie. Oficialul a subliniat că jucătorul este o componentă esențială a lotului și că echipa se concentrează pe menținerea principalilor oameni de bază pentru a continua parcursul pozitiv din actualul sezon competițional, spulberând astfel speculațiile apărute în presa internațională privind un eventual transfer în această iarnă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-10T23:48:55.023574+00:00",
-      "data_afisaj": "11 decembrie 2026, 01:48"
-    },
-    {
-      "id": "7e6f936bbed3",
-      "titlu": "Sistemul VAR cu provocări din partea antrenorilor va fi testat în EFL Trophy",
-      "rezumat": "O variantă inovatoare a sistemului VAR, care le va permite tehnicienilor să conteste anumite decizii luate de arbitri pe teren, urmează să fie pilotată în meciurile din ediția actuală a competiției EFL Trophy. Această măsură experimentală are drept scop creșterea transparenței și reducerea erorilor majore de arbitraj, oferind echipelor o implicare directă prin intermediul unui număr limitat de solicitări oficiale de revizuire a fazelor controversate pe parcursul celor 90 de minute.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-10T23:48:55.024365+00:00",
-      "data_afisaj": "11 decembrie 2026, 01:48"
-    },
-    {
-      "id": "9e7e4ef462e1",
-      "titlu": "Premiul FIFA pentru Pace nu va fi acordat în acest an",
-      "rezumat": "Forul fotbalistic mondial a decis ca trofeul FIFA pentru Pace să nu fie atribuit în acest an, lăsând incertă viitoarea direcție a acestei distincții controversate până în anul 2027. O reuniune a comitetului de responsabilitate socială din cadrul organizației, desfășurată la Zurich, s-a finalizat cu recomandarea adresată comitetului executiv de a analiza propuneri alternative pentru promovarea armoniei sociale, în urma discuțiilor și reacțiilor generate anterior.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-10T23:48:55.025032+00:00",
-      "data_afisaj": "11 decembrie 2026, 01:48"
     }
   ]
 }
