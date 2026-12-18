@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T20:23:41.345508+00:00",
-  "updated_at_afisaj": "18 decembrie 2026, 22:23",
+  "updated_at": "2026-12-18T20:54:15.436097+00:00",
+  "updated_at_afisaj": "18 decembrie 2026, 22:54",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,52 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 73,
+  "numar_stiri": 77,
   "stiri": [
+    {
+      "id": "237272b6477b",
+      "titlu": "Thomas Frank, extrem de nemulțumit de programul încărcat al lui Crystal Palace",
+      "rezumat": "Managerul echipei Crystal Palace, Thomas Frank, Și-a exprimat public iritarea și furia cu privire la programul aglomerat al echipei sale, care urmează să dispute 14 meciuri în doar 45 de zile. Tehnicianul a adus la conferința de presă notițe detaliate pe coli de hârtie pentru a atrage atenția asupra problemelor legate de sănătatea și protecția jucătorilor, în contextul în care formația sa a ajuns în semifinalele Cupei EFL, generând o presiune imensă asupra lotului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-18T20:54:15.433771+00:00",
+      "data_afisaj": "18 decembrie 2026, 22:54"
+    },
+    {
+      "id": "c81e0dbc70f5",
+      "titlu": "Roberto Martínez este aproape preluarea naționalei Statelor Unite",
+      "rezumat": "Tehnicianul spaniol Roberto Martínez se află în etapele finale ale negocierilor pentru a deveni noul selecționer al echipei naționale de fotbal a Statelor Unite. Fostul selecționer al Portugaliei și Belgiei așteaptă doar aprobarea finală din partea Consiliului Federației Americane de Fotbal pentru a prelua banca tehnică, post rămas vacant după plecarea lui Mauricio Pochettino în luna noiembrie a acestui an.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-18T20:54:15.434554+00:00",
+      "data_afisaj": "18 decembrie 2026, 22:54"
+    },
+    {
+      "id": "d51591cddb32",
+      "titlu": "Mikel Arteta consideră că Manchester United este prea puternică pentru a retrograda",
+      "rezumat": "Antrenorul lui Arsenal, Mikel Arteta, a declarat înaintea derby-ului direct că rivalii de la Manchester United au o echipă mult prea valoroasă pentru a avea emoții cu retrogradarea în Premier League. Arteta i-a luat apărarea vechiului său prieten și coleg, Mauricio Pochettino, exprimându-convingerea că tehnicianul argentinian va reuși să redreseze situația dificilă prin care trec „diavolii roșii” în campionat înainte de confruntarea de pe Emirates Stadium.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-18T20:54:15.435328+00:00",
+      "data_afisaj": "18 decembrie 2026, 22:54"
+    },
+    {
+      "id": "b3c6a07f9f8c",
+      "titlu": "Marius Șumudică Și-a dat demisia de la CFR Cluj",
+      "rezumat": "Tehnicianul Marius Șumudică și-a anunțat în mod oficial demisia din funcția de antrenor principal al echipei CFR Cluj în timpul unei intervenții televizate în direct. Acesta a declarat că misiunea sa la conducerea formației din Gruia s-a încheiat, lăsând conducerea clubului în căutarea unei noi soluții pentru banca tehnică în perspectiva următoarelor etape din campionatul intern.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-18T20:54:15.436081+00:00",
+      "data_afisaj": "18 decembrie 2026, 22:54"
+    },
     {
       "id": "b281758ecabd",
       "titlu": "Autoritatea de reglementare în fotbal deschide o anchetă împotriva clubului Hull City",
