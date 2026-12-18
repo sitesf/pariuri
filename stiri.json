@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T13:41:45.462102+00:00",
-  "updated_at_afisaj": "18 decembrie 2026, 15:41",
+  "updated_at": "2026-12-18T14:41:06.660832+00:00",
+  "updated_at_afisaj": "18 decembrie 2026, 16:41",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 66,
+  "numar_stiri": 68,
   "stiri": [
+    {
+      "id": "42f8b1ded3bf",
+      "titlu": "Mauricio Pochettino a purtat o discuție pozitivă cu Marcus Rashford la Manchester United",
+      "rezumat": "Antrenorul principal al echipei Manchester United, Mauricio Pochettino, a declarat că a avut o conversație bună cu atacantul Marcus Rashford. Tehnicianul argentinian a subliniat importanța respectării regulilor și a disciplinei în cadrul clubului, încercând să gestioneze eficient situația actuală a echipei. În ciuda parcursului dificil și a poziției modeste din clasament, Pochettino rămâne încrezător că gruparea de pe Old Trafford își menține o atractivitate uriașă pe piața transferurilor în fața majorității cluburilor din fotbalul mondial, mizând pe un proiect solid de reconstrucție pentru viitor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-18T14:41:06.659076+00:00",
+      "data_afisaj": "18 decembrie 2026, 16:41"
+    },
+    {
+      "id": "866a556b4da5",
+      "titlu": "Arsenal și Paris Saint-Germain se vor înfrunta în play-off-ul Ligii Campionilor feminine",
+      "rezumat": "Echipa feminină a clubului Arsenal va juca împotriva celor de la Paris Saint-Germain în runda de play-off pentru fazele eliminatorii ale Ligii Campionilor. Tragerea la sorți a adus confruntări interesante pentru formațiile engleze angrenate în competiție, stabilind un meci dificil pentru tunare. Conducerea tehnică și jucătoarele se pregătesc intens pentru această dublă manșă europeană, având obiectivul clar de a avansa în sferturile de finală și de a continua parcursul european cu șanse reale la trofeu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-18T14:41:06.660271+00:00",
+      "data_afisaj": "18 decembrie 2026, 16:41"
+    },
     {
       "id": "628de532d03f",
       "titlu": "Atacantul brazilian Endrick își dorește să plece de la Real Madrid",
