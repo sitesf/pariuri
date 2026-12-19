@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:59:03.032299+00:00",
-  "updated_at_afisaj": "19 decembrie 2026, 14:59",
+  "updated_at": "2026-12-19T13:51:36.778814+00:00",
+  "updated_at_afisaj": "19 decembrie 2026, 15:51",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 72,
+  "numar_stiri": 74,
   "stiri": [
+    {
+      "id": "fdde738a5ef3",
+      "titlu": "Jose Mourinho exclude o plecare a lui Endrick de la Real Madrid",
+      "rezumat": "Antrenorul echipei Real Madrid, Jose Mourinho, a declarat că șansele ca atacantul Endrick să plece de la club s-au înrăutățit considerabil după solicitarea publică a jucătorului de a fi transferat. Tehnicianul portughez a lăsat de înțeles că o despărțire este tot mai puțin probabilă în perioada următoare, în ciuda dorinței exprimate anterior de internaționalul brazilian de a prinde mai multe minute de joc în altă parte.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-19T13:51:36.777721+00:00",
+      "data_afisaj": "19 decembrie 2026, 15:51"
+    },
+    {
+      "id": "119a7bcec706",
+      "titlu": "Xaver Schlager subliniază importanța pregătirii mintale la Nottingham Forest",
+      "rezumat": "Mijlocașul austriac al celor de la Nottingham Forest, Xaver Schlager, a vorbit despre rutina sa de zi cu zi și despre necesitatea de a acorda o atenție deosebită sănătății psihice în fotbalul modern. Primul transfer realizat de antrenorul Oliver Glasner la club a explicat că antrenamentul mental este la fel de important precum cel fizic pentru a atinge performanțe ridicate la nivel de Premier League.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T13:51:36.778791+00:00",
+      "data_afisaj": "19 decembrie 2026, 15:51"
+    },
     {
       "id": "8c0f50027c70",
       "titlu": "Thomas Muller a cucerit primul său titlu MLS cu Vancouver Whitecaps",
