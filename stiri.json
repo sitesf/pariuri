@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T20:54:15.436097+00:00",
-  "updated_at_afisaj": "18 decembrie 2026, 22:54",
+  "updated_at": "2026-12-19T12:59:03.032299+00:00",
+  "updated_at_afisaj": "19 decembrie 2026, 14:59",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 77,
+  "numar_stiri": 72,
   "stiri": [
+    {
+      "id": "8c0f50027c70",
+      "titlu": "Thomas Muller a cucerit primul său titlu MLS cu Vancouver Whitecaps",
+      "rezumat": "Atacantul german Thomas Muller și-a adăugat un nou trofeu în palmares, contribuind decisiv la succesul obținut de Vancouver Whitecaps. Formația canadiană și-a adjudecat în premieră Cupa MLS după o victorie cu scorul de 1-0 în fața celor de la New England Revolution. Meciul a fost unul extrem de disputat, dar reușita decisivă a adus bucurie în fața a zeci de mii de spectatori prezenți în tribune, marcând un moment istoric pentru clubul din MLS și pentru cariera experimentatului jucător german.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T12:59:03.031396+00:00",
+      "data_afisaj": "19 decembrie 2026, 14:59"
+    },
+    {
+      "id": "7955e5ec3bd8",
+      "titlu": "Vancouver Whitecaps scrie istorie în MLS după o finală dramatică",
+      "rezumat": "Echipa canadiană Vancouver Whitecaps a scris o pagină importantă în istoria sa, reușind să câștige prima Cupă MLS din istoria clubului. Într-o partidă tensionată și echilibrată disputată împotriva formației New England Revolution, diferența a fost făcută de un singur gol. Deși viitorul administrativ al echipei a fost pus sub semnul întrebării în anumite momente, suporterii au petrecut un succes imens, în timp ce adversarii au egalat un record negativ prin a șasea finală pierdută în această competiție majoră din fotbalul nord-american.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T12:59:03.032279+00:00",
+      "data_afisaj": "19 decembrie 2026, 14:59"
+    },
     {
       "id": "237272b6477b",
       "titlu": "Thomas Frank, extrem de nemulțumit de programul încărcat al lui Crystal Palace",
@@ -823,86 +847,6 @@
       ],
       "data_publicare": "2026-12-12T22:57:15.534083+00:00",
       "data_afisaj": "13 decembrie 2026, 00:57"
-    },
-    {
-      "id": "f2c88ef54ee2",
-      "titlu": "Enzo Maresca prefațează duelul cu Chelsea și promite o abordare fermă",
-      "rezumat": "Managerul celor de la Manchester City, Enzo Maresca, a declarat că este mulțumit de perioada petrecută anterior la Chelsea, însă a subliniat că nu va ezita să se bucure dacă va obține o victorie împotriva fostei sale echipe în partida programată sâmbătă. Tehnicianul italian se pregătește pentru o confruntare intensă pe teren propriu, subliniind importanța menținerii concentrării în campionat, în pofida trecutului său recent alături de gruparea londoneză, un meci care atrage atenția specialiștilor din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T08:03:56.832022+00:00",
-      "data_afisaj": "12 decembrie 2026, 10:03"
-    },
-    {
-      "id": "91abfde7fca2",
-      "titlu": "FIFA renunță la planurile privind modificarea regulamentului cartonașelor roșii",
-      "rezumat": "Forul fotbalistic mondial a decis să abandoneze propunerea de modificare a regulamentului referitoare la eliminări, cunoscută sub denumirea de amendamentul Folarin Balogun. Comitetul legal al instituției nu a reușit să ajungă la un consens în cadrul reuniunilor recente de la Zurich, în urma solicitărilor venite din partea Federației Belgiene de Fotbal pentru eliminarea anumitor portițe legislative. Astfel, opțiunea de a suspenda suspendările automate de un meci pentru cartonașe roșii directe rămâne neschimbată pentru moment.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T08:03:56.832735+00:00",
-      "data_afisaj": "12 decembrie 2026, 10:03"
-    },
-    {
-      "id": "fd4549129b9c",
-      "titlu": "Phil Parkinson critică dur arbitrajul după înfrângerea suferită de Wrexham în fața celor de la Bolton",
-      "rezumat": "Tehnicianul formației Wrexham, Phil Parkinson, și-a exprimat nemulțumirea față de maniera de arbitraj a centralului Gavin Ward, în urma eșecului suferit pe teren propriu, scor 1-0, în partida de campionat disputată împotriva celor de la Bolton Wanderers. Antrenorul a contestat vehement neacordarea unei lovituri de pedeapsă în favoarea echipei sale, o decizie pe care a considerat-o hotărâtoare pentru deznodământul jocului. Această înfrângere întrerupe o serie de rezultate favorabile pentru oaspeți, în timp ce Wrexham rămâne să își regrupeze rândurile pentru următoarele etape din liga secundă a Angliei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-12T00:15:30.784535+00:00",
-      "data_afisaj": "12 decembrie 2026, 02:15"
-    },
-    {
-      "id": "85fba0468390",
-      "titlu": "Selecția pentru Cupa Mondială Feminină 2027: Anglia și-a aflat adversarii din faza grupelor",
-      "rezumat": "Reprezentativa feminine a Angliei a fost repartizată în Grupa B pentru turneul final al Cupei Mondiale din 2027, care se va desfășura în Brazilia. „Leoaicele” vor concura pentru o poziție în fazele eliminatorii alături de selecționatelor Danemarcei, Columbiei și Marocului. Tragerea la sorți a adus confruntări interesante pentru toate echipele calificate, naționala țării gazdă urmând să deschidă competiția pe emblematicul stadion Maracana împotriva Noii Zeelande. Evenimentul a generat un interes uriaș în rândul suporterilor și al analiștilor sportivi internaționali.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-12T00:15:30.785325+00:00",
-      "data_afisaj": "12 decembrie 2026, 02:15"
-    },
-    {
-      "id": "de2a2fdc9ab4",
-      "titlu": "Fostul portar al naționalei Franței și al lui Tottenham, Hugo Lloris, și-a anunțat retragerea din activitate",
-      "rezumat": "Portarul francez Hugo Lloris a pus capăt unei cariere impresionante de fotbalist profesionist la vârsta de 39 de ani. Cunoscut pentru evoluțiile sale de la Tottenham Hotspur, unde a purtat banderola de căpitan pentru o lungă perioadă, și pentru rolul esențial avut în cucerirea titlului mondial cu naționala Franței în 2018, Lloris a decis să agțe mănușile în cui. Decizia marchează retragerea unuia dintre cei mai apreciați și longevivi portari din fotbalul european din ultimele două decenii.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-12T00:15:30.786125+00:00",
-      "data_afisaj": "12 decembrie 2026, 02:15"
-    },
-    {
-      "id": "fc5d5357ea3e",
-      "titlu": "Netflix obține drepturile exclusive de televizare în SUA pentru Cupele Mondiale din 2030 și 2034",
-      "rezumat": "Platforma de streaming Netflix a marcat o lovitură importantă pe piața drepturilor de televizare, reușind să achiziționeze exclusivitatea pentru transmisiile următoarelor două Cupe Mondiale masculine în Statele Unite. Tranzacția, estimată la o sumă record de aproximativ patru miliarde de dolari, reprezintă o schimbare majoră față de partenerii tradiționali de broadcast, precum Fox Sports. Această mutare subliniază expansiunea agresivă a companiilor de streaming în domeniul transmisiilor sportive live la scară globală.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T00:15:30.786871+00:00",
-      "data_afisaj": "12 decembrie 2026, 02:15"
-    },
-    {
-      "id": "be7b4d2358f8",
-      "titlu": "Enzo Maresca prefațează confruntarea cu Chelsea și analizează situația actuală de la Manchester City",
-      "rezumat": "Tehnicianul italian Enzo Maresca se pregătește pentru un meci încărcat de emoție împotriva fostei sale echipe, Chelsea, marcând prima revedere de la despărțirea oficială din sezonul precedent. Înaintea acestei partide, antrenorul a vorbit deschis despre perioada petrecută pe banca londonezilor și despre provocările actuale prin care trece la conducerea campioanei Angliei. Maresca a subliniat că rămâne concentrat pe obiectivele stabilite cu noua sa grupare, în ciuda tensiunilor și a contextului dificil creat în jurul clubului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T00:15:30.787625+00:00",
-      "data_afisaj": "12 decembrie 2026, 02:15"
     }
   ]
 }
