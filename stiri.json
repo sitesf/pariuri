@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T13:51:36.778814+00:00",
-  "updated_at_afisaj": "19 decembrie 2026, 15:51",
+  "updated_at": "2026-12-19T19:36:42.178410+00:00",
+  "updated_at_afisaj": "19 decembrie 2026, 21:36",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,67 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 74,
+  "numar_stiri": 79,
   "stiri": [
+    {
+      "id": "faec6db189ed",
+      "titlu": "Egal crucial obținut de Coventry City pe terenul celor de la Bournemouth",
+      "rezumat": "Formația Coventry City a reușit un rezultat de egalitate, scor 1-1, în deplasarea din Premier League împotriva celor de la Bournemouth. Golul decisiv a fost marcat în finalul partidului printr-o lovitură de cap a japonezului Tatsuhiro Sakamoto. În urma acestui rezultat, seria fără victorie a gazdelor în toate competițiile a ajuns la cinci meciuri consecutive. Punctul obținut este de mare importanță pentru oaspeți în lupta din clasament, în timp ce Bournemouth continuă să piardă teren în zona superioară a ierarhiei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T19:36:42.172714+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:36"
+    },
+    {
+      "id": "8038c14e4940",
+      "titlu": "Bayer Leverkusen preia conducerea în Bundesliga după succesul categoric cu Eintracht Frankfurt",
+      "rezumat": "Bayer Leverkusen a urcat pe prima poziție în clasamentul din Bundesliga în urma unei victorii clare, scor 4-1, obținute pe teren propriu în fața celor de la Eintracht Frankfurt. Jucătorul Afonso Moreira a avut o evoluție remarcabilă, reușind să înscrie două goluri pentru echipa gazdă. Acest succes o plasează pe Leverkusen în fruntea campionatului Germaniei la finalul rundei, punând o presiune considerabilă pe rivalii din competiție înainte de pauza competițională de iarnă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T19:36:42.174684+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:36"
+    },
+    {
+      "id": "678fef527ce1",
+      "titlu": "Manchester City s-a impus cu emoții în fața celor de la Hull City",
+      "rezumat": "Manchester City a obținut o victorie la limită, scor 2-1, pe stadionul Etihad împotriva formației Hull City, grație unei duble reușite de atacantul Erling Haaland. Deși campionii au controlat mare parte din partidă, o eroare gravă comisă de portarul Gianluigi Donnarumma pe finalul meciului le-a permis oaspeților să spere la egal, creând momente de panică în defensiva gazdelor. Antrenorul Enzo Maresca a recunoscut la final că a trăit momente de intensitate maximă din cauza acelor clipe de final.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T19:36:42.176179+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:36"
+    },
+    {
+      "id": "2dc415216faf",
+      "titlu": "FCSB a remizat cu FC Botoșani și a încheiat anul pe locul 6 în Superligă",
+      "rezumat": "Partida disputată între FC Botoșani și FCSB în cadrul etapei a 20-a din Superliga României s-a încheiat la egalitate, scor 0-0. În urma acestui rezultat alb, formația patronată de Gigi Becali a încheiat calendarul competițional pe a șasea poziție în clasament. Meciul a fost marcat și de decizii ferme luate de finanțatorul clubului la pauza confruntării, acesta operând modificări în formula de echipă ca urmare a evoluțiilor din primele 45 de minute.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-19T19:36:42.177275+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:36"
+    },
+    {
+      "id": "9e8cdc7629f9",
+      "titlu": "Mary Earps a fost decisivă pentru London City Lionesses în partida cu Aston Villa",
+      "rezumat": "Portarul Mary Earps a avut o intervenție salvatoare la un penalty în prima repriză a meciului din Women's Super League, ajutându-și echipa, London City Lionesses, să obțină o victorie minimă, scor 1-0, în deplasare la Aston Villa. Această paradă vine la doar câteva zile după alte momente similare de excelență la loviturile de departajare. Unicul gol al întâlnirii a fost marcat de Jana Fernández în repriză secundă, aducând trei puncte importante în clasament.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T19:36:42.178388+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:36"
+    },
     {
       "id": "fdde738a5ef3",
       "titlu": "Jose Mourinho exclude o plecare a lui Endrick de la Real Madrid",
