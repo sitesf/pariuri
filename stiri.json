@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T19:36:42.178410+00:00",
-  "updated_at_afisaj": "19 decembrie 2026, 21:36",
+  "updated_at": "2026-12-19T19:59:52.348486+00:00",
+  "updated_at_afisaj": "19 decembrie 2026, 21:59",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 79,
+  "numar_stiri": 81,
   "stiri": [
+    {
+      "id": "21cbcbb0cfd5",
+      "titlu": "Dominic Calvert-Lewin aduce victoria pentru Leeds United în fața lui Fulham",
+      "rezumat": "Atacantul Dominic Calvert-Lewin a marcat de două ori și a contribuit decisiv la succesul obținut de Leeds United pe teren propriu împotriva celor de la Fulham, formație care a evoluat în inferioritate numerică. Această victorie consolidează parcursul excelent al gazdelor în Premier League, în timp ce oaspeții au criticat vehement deciziile de arbitraj luate pe parcursul partidei, transformând confruntarea într-un adevărat spectacol tensionat urmărit de fanii fotbalului englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-19T19:59:52.347396+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:59"
+    },
+    {
+      "id": "e3971865fedd",
+      "titlu": "Cody Gakpo o aduce pe Liverpool pe podium în Premier League",
+      "rezumat": "Atacantul olandez Cody Gakpo a fost din nou eroul celor de la Liverpool, reușind o dublă de efect în partida disputată pe Anfield împotriva celor de la Tottenham Hotspur. Victoria cu 2-1 le permite cormoranilor să urce pe locul al treilea în clasamentul din Premier League, confirmând forma de moment excelentă a echipei în acest final de an competițional și adâncind problemele londonezilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-19T19:59:52.348425+00:00",
+      "data_afisaj": "19 decembrie 2026, 21:59"
+    },
     {
       "id": "faec6db189ed",
       "titlu": "Egal crucial obținut de Coventry City pe terenul celor de la Bournemouth",
