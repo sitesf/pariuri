@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T19:59:52.348486+00:00",
-  "updated_at_afisaj": "19 decembrie 2026, 21:59",
+  "updated_at": "2026-12-20T13:05:33.977114+00:00",
+  "updated_at_afisaj": "20 decembrie 2026, 15:05",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 81,
+  "numar_stiri": 73,
   "stiri": [
+    {
+      "id": "d0f0357f7572",
+      "titlu": "Harvey Barnes a semnat o dublă spectaculoasă în succesul obținut de Newcastle United pe terenul lui Brentford",
+      "rezumat": "Formația Newcastle United a reușit o revenire de proporții pe terenul celor de la Brentford, impunându-se cu scorul de 4-1 într-o partidă contând forțele din Premier League. Mijlocașul ofensiv Harvey Barnes a marcat de două ori, având un rol esențial în această victorie categorică obținută în deplasare. Gazdele au jucat o mare perioadă din meci în inferioritate numerică, după cartonașul roșu încasat de portarul Caoimhín Kelleher în prima repriză, moment care a facilitat dominarea netă a oaspeților și consolidarea poziției lor în clasament.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-20T13:05:33.977063+00:00",
+      "data_afisaj": "20 decembrie 2026, 15:05"
+    },
     {
       "id": "21cbcbb0cfd5",
       "titlu": "Dominic Calvert-Lewin aduce victoria pentru Leeds United în fața lui Fulham",
@@ -848,110 +860,6 @@
       ],
       "data_publicare": "2026-12-13T22:40:31.482374+00:00",
       "data_afisaj": "14 decembrie 2026, 00:40"
-    },
-    {
-      "id": "c5f1c2d8f3af",
-      "titlu": "Liverpool și Leeds United au remizat fără goluri pe Anfield",
-      "rezumat": "Formația Liverpool a înregistrat un nou rezultat modest în Premier League, fiind ținută în șah pe teren propriu de Leeds United, într-o partidă încheiată la egalitate, scor 0-0. Echipa gazdă a întâmpinat din nou mari dificultăți în compartimentul ofensiv, nereușind să se impună în fața unui adversar bine organizat defensiv. Acest rezultat menține semnele de întrebare legate de randamentul din ofensivă al echipei conduse de tehnicianul spaniol, în timp ce oaspeții obțin un punct important în lupta pentru menținerea în prima ligă engleză.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T06:40:58.441830+00:00",
-      "data_afisaj": "13 decembrie 2026, 08:40"
-    },
-    {
-      "id": "5b3c91398281",
-      "titlu": "Beau Greaves scrie istorie la Campionatul Mondial de Darts",
-      "rezumat": "Deși competiția de darts nu face parte direct din fotbal, performanțele sportivilor britanici atrag atenția presei internaționale de sport. Beau Greaves a devenit doar a doua femeie din istorie care reușește să câștige un meci pe tabloul principal la Campionatul Mondial de la Alexandra Palace, impunându-se fără drept de apel în fața lui James Wade. Această performanță remarcabilă marchează un moment de cotitură pentru participarea feminină în cadrul turneului majore organizat la Londra, atrăgând aprecieri unanime din partea comunității sportive.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-13T06:40:58.442505+00:00",
-      "data_afisaj": "13 decembrie 2026, 08:40"
-    },
-    {
-      "id": "12befd2d0122",
-      "titlu": "Gigi Becali a anunțat revenirea lui Florin Tănase la FCSB",
-      "rezumat": "Patronul clubului FCSB, Gigi Becali, a confirmat că mijlocașul ofensiv Florin Tănase este aproape de a reveni la campionatul României pentru a îmbrăca din nou tricoul roș-albastru. Finanțatorul campioanei a explicat că înțelegerea este ca și făcută, iar jucătorul este așteptat să se alăture lotului pentru a spori opțiunile tactice în perspectiva meciurilor din competițiile interne și europene. Această mutare este considerată una dintre cele mai importante lovituri pe piața transferurilor din Superliga în această perioadă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-13T06:40:58.443181+00:00",
-      "data_afisaj": "13 decembrie 2026, 08:40"
-    },
-    {
-      "id": "1b602d89554f",
-      "titlu": "Vancouver Whitecaps și New England Revolution se vor duela în finala MLS Cup",
-      "rezumat": "Echipele Vancouver Whitecaps și New England Revolution și-au asigurat prezența în finala MLS Cup după ce s-au impus cu scorul de 2-0 în meciurile din finalele de conferință disputate sâmbătă seara. Formația canadiană a obținut victoria pe teren propriu contra celor de la St Louis City, în timp ce New England a trecut de Charlotte FC. Ambele formații rămân în cursa pentru cucerirea primului titlu din istoria lor în această competiție.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T06:16:40.113181+00:00",
-      "data_afisaj": "13 decembrie 2026, 08:16"
-    },
-    {
-      "id": "288aa00c2308",
-      "titlu": "Middlesbrough a preluat conducerea în Championship după succesul din deplasare cu Preston",
-      "rezumat": "Formația Middlesbrough a urcat pe primul loc în clasamentul ligii secunde din Anglia, Championship, după o victorie categorică obținută în deplasare, scor 3-1, în fața celor de la Preston. Oaspeții au controlat mare parte a jocului prin reușitele semnate de jucătorii din lot, consolidându-și astfel poziția fruntașă în lupta pentru promovarea directă în Premier League, într-o etapă în care alte contracandidate au înregistrat rezultate mai puțin favorable.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T06:16:40.113907+00:00",
-      "data_afisaj": "13 decembrie 2026, 08:16"
-    },
-    {
-      "id": "c5884fadd791",
-      "titlu": "Manchester City și Chelsea au remizat într-un meci spectaculos în Premier League",
-      "rezumat": "Partida dintre Manchester City și Chelsea s-a încheiat la egalitate, scor 3-3, pe stadionul Etihad, într-un meci plin de răsturnări de situație și faze controversate analizate prin sistemul VAR. Formația pregătită de Enzo Maresca a reușit să revină pe tabelă de mai multe ori, însă un autogol marcat de Levi Colwill în minutul 84 a stabilit scorul final. Acest rezultat menține tensiunea în tabăra cetățenilor, care continuă să aibă o serie de evoluții oscilante în actuala stagiune din campionatul englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-12T22:57:15.531771+00:00",
-      "data_afisaj": "13 decembrie 2026, 00:57"
-    },
-    {
-      "id": "85c1139c474f",
-      "titlu": "Barcelona s-a impus categoric în deplasarea cu Malaga",
-      "rezumat": "Formația catalană a obținut o victorie categorică, scor 6-0, pe terenul celor de la Malaga, consolidându-și astfel poziția de lider în clasamentul din La Liga. Fermin Lopez și Gabriel Jesus au marcat câte două goluri fiecare, în timp ce restul reușitelor au contribuit la un succes autoritar al echipei conduse de Hansi Flick. Oaspeții au dictat ritmul jocului pe tot parcursul confruntării și și-au extins considerabil avansul în fruntea clasamentului intern.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T22:57:15.532766+00:00",
-      "data_afisaj": "13 decembrie 2026, 00:57"
-    },
-    {
-      "id": "3dc9a69337a8",
-      "titlu": "Newcastle United s-a impus categoric pe terenul celor de la Ipswich Town",
-      "rezumat": "Formația Newcastle United a obținut o victorie clară, scor 3-0, în partida disputată în deplasare împotriva celor de la Ipswich Town pe Portman Road. Matías Fernández-Pardo a marcat primele sale goluri în Premier League pentru oaspeți, având o contribuție decisivă la succesul categoric al echipei sale. În urma acestui rezultat negativ, Ipswich Town a coborât direct în zona locurilor retrogradabile, punând o presiune uriașă pe banca tehnică și pe antrenorul principal.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T22:57:15.533421+00:00",
-      "data_afisaj": "13 decembrie 2026, 00:57"
-    },
-    {
-      "id": "e70eac4ee78c",
-      "titlu": "Brentford a învins-o pe Fulham și a urcat în topul clasamentului",
-      "rezumat": "Echipa Brentford a obținut o victorie importantă în deplasare, scor 2-0, împotriva rivalei locale Fulham, grație unei evoluții foarte solide. Reușitele semnate de Jaidon Anthony și Keane Lewis-Potter în prima repriză au stabilit rapid avantajul oaspeților, care au gestionat cu succes restul partidei. Prin acest rezultat pozitiv obținut pe terenul adversarei din Londra, Brentford a urcat provizoriu în primele patru poziții ale clasamentului din Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-12T22:57:15.534083+00:00",
-      "data_afisaj": "13 decembrie 2026, 00:57"
     }
   ]
 }
