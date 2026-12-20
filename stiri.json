@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T13:05:33.977114+00:00",
-  "updated_at_afisaj": "20 decembrie 2026, 15:05",
+  "updated_at": "2026-12-20T14:04:25.579888+00:00",
+  "updated_at_afisaj": "20 decembrie 2026, 16:04",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 73,
+  "numar_stiri": 74,
   "stiri": [
+    {
+      "id": "7e438c165c0b",
+      "titlu": "Erling Haaland a marcat de două ori în victoria lui Manchester City cu Hull City",
+      "rezumat": "Atacantul norvegian Erling Haaland a înscris două goluri în partida în care Manchester City s-a impus cu scorul de 2-1 în fața celor de la Hull City, disputată pe stadionul Etihad. În urma acestui rezultat pozitiv obținut în Premier League, campionana en-titre menține presiunea la vârf și se apropie la doar trei puncte de liderul clasamentului, consolidându-și poziția în lupta strânsă pentru titlu din acest sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-20T14:04:25.579834+00:00",
+      "data_afisaj": "20 decembrie 2026, 16:04"
+    },
     {
       "id": "d0f0357f7572",
       "titlu": "Harvey Barnes a semnat o dublă spectaculoasă în succesul obținut de Newcastle United pe terenul lui Brentford",
