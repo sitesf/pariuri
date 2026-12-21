@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T17:35:08.819234+00:00",
-  "updated_at_afisaj": "21 decembrie 2026, 19:35",
+  "updated_at": "2026-12-21T22:52:33.188495+00:00",
+  "updated_at_afisaj": "22 decembrie 2026, 00:52",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,43 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 77,
+  "numar_stiri": 80,
   "stiri": [
+    {
+      "id": "5fc6e579f93e",
+      "titlu": "Audierile în cazul procesului Manchester City s-au încheiat, decizia fiind așteptată în ianuarie",
+      "rezumat": "Audierea pentru apelul formulat de Manchester City împotriva deciziei comisiei independente privind încălcarea regulilor financiare din Premier League s-a încheiat oficial. Cazul a intrat în faza finală de analiză, iar verdictul și concluziile finale ale acestei spețe complexe sunt așteptate să fie făcute publice până la sfârșitul lunii ianuarie, reprezentând un moment extrem de important pentru sezonul actual al fotbalului englez și pentru stabilitatea administrativă a clubului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-21T22:52:33.186837+00:00",
+      "data_afisaj": "22 decembrie 2026, 00:52"
+    },
+    {
+      "id": "3c08561a6c0c",
+      "titlu": "Burnley a fost sancționată cu interdicție la transferuri din cauza depunerii târzii a bilanțului",
+      "rezumat": "Gruparea engleză Burnley se confruntă cu probleme administrative majore după ce a fost plasată oficial sub interdicție la transferuri. Măsura a fost luată de autoritățile competente ca urmare a nerespectării termenului limită pentru depunerea conturilor anuale financiare ale clubului. Această sancțiune vine într-un moment delicat pentru echipă, care va fi nevoită să își gestioneze lotul actual fără a putea efectua noi achiziții până la remedierea situației administrative.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-21T22:52:33.187672+00:00",
+      "data_afisaj": "22 decembrie 2026, 00:52"
+    },
+    {
+      "id": "d8fe71cb32c0",
+      "titlu": "Ollie Watkins respinge speculațiile privind o mutare la Manchester United și confirmă că este fericit la Al-Hilal",
+      "rezumat": "Atacantul englez Ollie Watkins a infirmat zvonurile care îl dădeau ca țintă principală a celor de la Manchester United pentru perioada de mercato din iarnă. Jucătorul a declarat public că se simte excelent și extrem de fericit la actuala sa echipă, Al-Hilal, din Saudi Pro League, punând capăt speculațiilor privind o revenire rapidă în Premier League. Această decizie reprezintă o lovitură importantă pentru planurile de întărire ale conducerii tehnice de pe Old Trafford.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-21T22:52:33.188482+00:00",
+      "data_afisaj": "22 decembrie 2026, 00:52"
+    },
     {
       "id": "3a90dd16b827",
       "titlu": "Chelsea analizează posibilitatea readucerii a Australei Sam Kerr în luna ianuarie",
