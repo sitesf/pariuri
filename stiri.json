@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T20:22:33.351131+00:00",
-  "updated_at_afisaj": "20 decembrie 2026, 22:22",
+  "updated_at": "2026-12-21T16:42:11.728001+00:00",
+  "updated_at_afisaj": "21 decembrie 2026, 18:42",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,43 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 77,
+  "numar_stiri": 74,
   "stiri": [
+    {
+      "id": "8fe810cbe590",
+      "titlu": "Roberto Martínez a fost numit oficial selecționerul echipei naționale a Statelor Unite",
+      "rezumat": "Tehnicianul spaniol Roberto Martínez a preluat oficial conducerea tehnică a primei reprezentative a Statelor Unite, devenind noul selecționer al naționalei nord-americane. Fostul selecționer al Portugaliei și al Belgiei preia această responsabilitate după plecarea lui Mauricio Pochettino și își propune să aducă o mentalitate ofensivă, bazată pe curaj și asumarea riscurilor, pregătind echipa pentru provocările majore din perioada următoare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-21T16:42:11.725932+00:00",
+      "data_afisaj": "21 decembrie 2026, 18:42"
+    },
+    {
+      "id": "1e6890ff659b",
+      "titlu": "Tottenham Hotspur a ajuns la un acord pentru cedarea lui Richarlison la Trabzonspor",
+      "rezumat": "Clubul Tottenham Hotspur a acceptat oferta venită din partea formației turce Trabzonspor pentru transferul atacantului brazilian Richarlison. Valoarea tranzacției se ridică la aproximativ 10 milioane de lire sterline, mutarea urmând să se concretizeze în perioada de mercato din iarnă, în condițiile în care jucătorul caută mai multe minute de joc și o nouă provocare în carieră.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-21T16:42:11.726922+00:00",
+      "data_afisaj": "21 decembrie 2026, 18:42"
+    },
+    {
+      "id": "797e70da66ed",
+      "titlu": "Manchester United analizează variante importante de transfer pentru perioada de mercato din iarnă",
+      "rezumat": "Aflată într-o situație dificilă în clasamentul din Premier League, conducerea clubului Manchester United pregătește o campanie intensă de achiziții pentru luna ianuarie. Oficialii grupării de pe Old Trafford vizează transferul unui atacant central, al unui fundaș central și al unui fundaș stânga, dorind să întregească lotul pus la dispoziția antrenorului Mauricio Pochettino pentru a evita riscul retrogradării.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-21T16:42:11.727980+00:00",
+      "data_afisaj": "21 decembrie 2026, 18:42"
+    },
     {
       "id": "dcdbedfd4bcc",
       "titlu": "Arsenal s-a impus în fața lui Manchester United și a lăsat echipa lui Mauricio Pochettino pe ultimul loc în Premier League de Crăciun",
@@ -834,79 +869,6 @@
       ],
       "data_publicare": "2026-12-15T03:18:14.632280+00:00",
       "data_afisaj": "15 decembrie 2026, 05:18"
-    },
-    {
-      "id": "6b692175d1ae",
-      "titlu": "Rangers a cucerit Cupa Ligii Scoției după o finală disputată cu Hibernian",
-      "rezumat": "Formația Rangers a pus capăt unei perioade de trei ani fără trofee, impunându-se în finala Cupei Ligii Scoției în fața celor de la Hibernian. Partida a adus momente de tensiune, dar echipa câștigătoare a gestionat mai bine momentele cheie ale jocului, profitând și de inferioritatea numerică a adversarilor. Succesul aduce primul trofeu intern al sezonului pe Ibrox Park și readuce moralul ridicat în tabăra alb-albaștrilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-14T06:10:26.831539+00:00",
-      "data_afisaj": "14 decembrie 2026, 08:10"
-    },
-    {
-      "id": "933d698f8c9b",
-      "titlu": "Nicolas Jackson a marcat un hat-trick în victoria clară obținută de Aston Villa împotriva celor de la Coventry City",
-      "rezumat": "Atacantul Nicolas Jackson a fost protagonistul absolut al partidei disputate pe terenul celor de la Coventry City, reușind să înscrie un hat-trick impresionant. Această performanță remarcabilă a contribuit decisiv la succesul categoric obținut de Aston Villa în prima confruntare directă din Premier League dintre cele două formații din ultimele două decenii și jumătate. Victoria consolidează parcursul pozitiv al echipei vizitatoare în actualul sezon intern, demonstrând o formă ofensivă deosebită.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T22:40:31.479388+00:00",
-      "data_afisaj": "14 decembrie 2026, 00:40"
-    },
-    {
-      "id": "ae34e099c36b",
-      "titlu": "Harry Kane a fost desemnat cel mai bun fotbalist masculin al anului 2026 în cadrul galei BBC",
-      "rezumat": "Căpitanul echipei naționale a Angliei, Harry Kane, a primit o nouă distincție importantă în cadrul galei anuale a personalităților sportive din Regatul Unit. După un sezon considerat excelent atât la nivelul primei reprezentative, cât și la echipă de klu, acesta a fost premiat pentru performanțele sale deosebite. Recunoașterea vine ca o confirmare a constanței și a rolului esențial pe care atacantul le-a avut în competițiile majore la care a luat parte de-a lungul întregului an.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T22:40:31.480144+00:00",
-      "data_afisaj": "14 decembrie 2026, 00:40"
-    },
-    {
-      "id": "5b79e41e5922",
-      "titlu": "Temwa Chawinga a fost votată cea mai bună fotbalistă a anului 2026 de către serviciul mondial BBC",
-      "rezumat": "Atacanta Temwa Chawinga, legitimată la formația Kansas City Current și componentă a echipei naționale a Malawi, a primit prestigiosul premiu acordat de postul britanic pentru fotbalul feminin internațional. Această recunoaștere subliniază evoluțiile remarcabile și consistența de care jucătoare a dat dovadă pe parcursul întregului an competițional, atât în competițiile interne, cât și în cele internaționale, impunându-se în fața unor nume grele din circuitul feminin global.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "FourFourTwo"
-      ],
-      "data_publicare": "2026-12-13T22:40:31.480884+00:00",
-      "data_afisaj": "14 decembrie 2026, 00:40"
-    },
-    {
-      "id": "0525fe71e90c",
-      "titlu": "Manchester United rămâne în zona retrogradării după eșecul suferit în fața celor de la Crystal Palace",
-      "rezumat": "Formația Manchester United continuă parcursul modest din Premier League și rămâne în subsolul clasamentului după o nouă înfrângere. De această dată, „diavolii roșii” au cedat pe terenul celor de la Crystal Palace, unde o dublă reușită de Jean-Philippe Mateta a stabilit scorul final în favoarea echipei gazdă. Acest rezultat adâncește criza prin care trece clubul din Old Trafford și sporește presiunea asupra conducerii tehnice pentru a găsi soluții rapide de redresare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-13T22:40:31.481627+00:00",
-      "data_afisaj": "14 decembrie 2026, 00:40"
-    },
-    {
-      "id": "51f31f2ae93a",
-      "titlu": "Sunderland a obținut o remiză importantă în deplasarea de la Nottingham Forest grație reușitei lui Luke O’Nien",
-      "rezumat": "Partida disputată între Sunderland și Nottingham Forest s-a încheiat la egalitate, un rezultat care reflectă lupta acerbă pe care ambele formații o duc în partea inferioară a clasamentului din Premier League. Gazdele au condus pe tabela de marcaj, însă căpitanul oaspeților, fundașul central Luke O’Nien, a urcat inspirat în careu și a marcat golul egalizator spre finalul meciului, asigurând un punct prețios pentru echipa sa în cursa pentru menținerea în prima ligă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "FourFourTwo",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-13T22:40:31.482374+00:00",
-      "data_afisaj": "14 decembrie 2026, 00:40"
     }
   ]
 }
