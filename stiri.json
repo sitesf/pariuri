@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T16:42:11.728001+00:00",
-  "updated_at_afisaj": "21 decembrie 2026, 18:42",
+  "updated_at": "2026-12-21T17:35:08.819234+00:00",
+  "updated_at_afisaj": "21 decembrie 2026, 19:35",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,41 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 74,
+  "numar_stiri": 77,
   "stiri": [
+    {
+      "id": "3a90dd16b827",
+      "titlu": "Chelsea analizează posibilitatea readucerii a Australei Sam Kerr în luna ianuarie",
+      "rezumat": "Gruparea londoneză are în vedere un posibil transfer al atacantei Sam Kerr de la Gotham FC în perioada de mercato din iarnă. Jucătoarea australiană a petrecut șase sezoane și jumătate pline de trofee pe Stamford Bridge, devenind golghetera all-time a clubului alături de Fran Kirby, cu 156 de reușite. O eventuală revenire a sa ar reprezenta un impuls major pentru linia ofensivă a echipei în continuarea campionatului, deși negocierile cu actuala sa formație din Statele Unite ar putea implica o sumă considerabilă de transfer.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-21T17:35:08.816706+00:00",
+      "data_afisaj": "21 decembrie 2026, 19:35"
+    },
+    {
+      "id": "8ad3e17ac9c5",
+      "titlu": "Anthony Barry, pe lista scurtă a celor de la Ipswich Town pentru postul de manager",
+      "rezumat": "Secundul naționalei Angliei, Anthony Barry, se află printre tehnicienii vizați de Ipswich Town pentru preluarea conducerii tehnice. Clubul caută un înlocuitor după despărțirea de Gary O'Neil, care a fost demis din cauza rezultatelor slabe și a parcursului modest din Premier League. Conducerea clubului analizează mai multe variante pentru banca tehnică, dorind un antrenor capabil să redreseze echipa și să o scoată din zona locurilor retrogradabile până la finalul actualului sezon competițional intern.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-21T17:35:08.817951+00:00",
+      "data_afisaj": "21 decembrie 2026, 19:35"
+    },
+    {
+      "id": "78b7dfea71e1",
+      "titlu": "Președintele federației din India susține interesul jucătorilor britanici pentru națională",
+      "rezumat": "Praful Patel, președintele Federației Indiene de Fotbal, și-a exprimat susținerea totală față de intenția a cinci jucători britanici de origine indiană care evoluează în Anglia și care au trimis o solicitare oficială pentru a putea reprezenta echipa națională. Oficialul consideră că o astfel de adăugire de valoare ar putea ajuta semnificativ la dezvoltarea primei reprezentative. Această deschidere din partea conducerii fotbalistice deschide noi perspective pentru convocarea unor fotbaliști care activează în sistemul fotbalistic din Regatul Unit.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-21T17:35:08.819213+00:00",
+      "data_afisaj": "21 decembrie 2026, 19:35"
+    },
     {
       "id": "8fe810cbe590",
       "titlu": "Roberto Martínez a fost numit oficial selecționerul echipei naționale a Statelor Unite",
