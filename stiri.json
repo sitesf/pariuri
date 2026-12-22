@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T23:22:39.893292+00:00",
-  "updated_at_afisaj": "22 decembrie 2026, 01:22",
+  "updated_at": "2026-12-22T14:50:30.627267+00:00",
+  "updated_at_afisaj": "22 decembrie 2026, 16:50",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,41 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 80,
+  "numar_stiri": 72,
   "stiri": [
+    {
+      "id": "63d7cfa7a71b",
+      "titlu": "Southampton a fost sancționată de Federația Engleză de Fotbal",
+      "rezumat": "Clubul Southampton a primit o amendă în valoare de 80.000 de lire sterline din partea Federației Engleze de Fotbal, în urma comportamentului considerat inflamator manifestat în cadrul partidei disputate luna trecută împotriva celor de la Middlesbrough. Forul conducător a analizat incidentele de la respectivul meci și a decis aplicarea acestei sancțiuni financiare, subliniind necesitatea menținerii unui climat sportiv corespunzător pe teren și în afara acestuia. Decizia vine ca un avertisment pentru toate echipele din competițiile engleze.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-22T14:50:30.625767+00:00",
+      "data_afisaj": "22 decembrie 2026, 16:50"
+    },
+    {
+      "id": "a81a6e2e1ddf",
+      "titlu": "Neymar și-a prelungit contractul cu gruparea braziliană Santos",
+      "rezumat": "Atacantul brazilian Neymar a pus capăt speculațiilor referitoare la viitorul său profesional prin semnarea unei prelungiri a contractului cu Santos. Noua înțelegere va menține jucătorul la clubul din Brazilia până în luna decembrie a anului 2027. Această decizie vine după o perioadă marcată de numeroase zvonuri privind o posibilă plecare a fotbalistului, dar noul angajament confirmă angajamentul său față de formația la care și-a început cariera, oferind stabilitate atât clubului, cât și suporterilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-22T14:50:30.626523+00:00",
+      "data_afisaj": "22 decembrie 2026, 16:50"
+    },
+    {
+      "id": "5baa2679e4a8",
+      "titlu": "Lauren Davidson se va transfera la Tottenham Hotspur în luna ianuarie",
+      "rezumat": "Atacantul reprezentativei Scoției, Lauren Davidson, urmează să facă pasul către Premier League, fiind stabilit un acord pentru transferul său la Tottenham Hotspur în fereastra de transferuri din iarnă. Jucătoarea se va alătura echipei londoneze după ce a evoluat anterior pentru campioana Norvegiei, SK Brann. Această mutare reprezintă o întărire importantă a lotului pentru formația din capitala Angliei, care speră ca experiența și calitățile ofensive ale sportivei să aducă un plus de valoare în sezonul actual.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-22T14:50:30.627249+00:00",
+      "data_afisaj": "22 decembrie 2026, 16:50"
+    },
     {
       "id": "5fc6e579f93e",
       "titlu": "Audierile în cazul procesului Manchester City s-au încheiat, decizia fiind așteptată în ianuarie",
@@ -810,133 +843,6 @@
       ],
       "data_publicare": "2026-12-16T02:50:35.461698+00:00",
       "data_afisaj": "16 decembrie 2026, 04:50"
-    },
-    {
-      "id": "66e775c54157",
-      "titlu": "„Răspundere” Fernandes printre cei care nu ar trebui să fie la Man Utd - Rooney",
-      "rezumat": "Fostul atacant de la Manchester United Wayne Rooney spune că căpitanul Bruno Fernandes, Marcus Rashford, Luke Shaw și Harry Maguire nu ar trebui să fie încă la club.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T13:06:20.852114+00:00",
-      "data_afisaj": "15 decembrie 2026, 15:06"
-    },
-    {
-      "id": "f5c6ae18c8b2",
-      "titlu": "Seria de victorii a lui Hull este cea mai lungă din Premier League - și rezumă imprevizibilitatea acesteia",
-      "rezumat": "Luând-o pe liderii Premier League Arsenal, clasamentul de top al Angliei a fost rareori mai imprevizibil. Dar de ce?",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T13:06:20.852951+00:00",
-      "data_afisaj": "15 decembrie 2026, 15:06"
-    },
-    {
-      "id": "f78d0b2f602c",
-      "titlu": "Fenomenul ciudat și minunat al jucătorilor „fără poziție”.",
-      "rezumat": "BBC Sport își propune să evidențieze fenomenul ciudat și minunat al jucătorilor „fără poziție” și gândirea din spatele acestei abordări.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T13:06:20.853698+00:00",
-      "data_afisaj": "15 decembrie 2026, 15:06"
-    },
-    {
-      "id": "daeb08d2b0eb",
-      "titlu": "Fostul fundaș al Scoției Pressley a demisionat din funcția de șef al Dundee",
-      "rezumat": "Steven Pressley demisionează din funcția de antrenor principal al Dundee cu efect imediat, spunând că „este nevoie de o voce diferită, energie proaspătă și o nouă perspectivă”.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T13:06:20.854292+00:00",
-      "data_afisaj": "15 decembrie 2026, 15:06"
-    },
-    {
-      "id": "718b089cc4a3",
-      "titlu": "Bradford se așteaptă la o opoziție „de clasă mondială” de la Man City",
-      "rezumat": "Șeful lui Bradford City, Michael Duff, spune că, indiferent de cine numește Manchester City în echipa lor pentru sferturile de finală de la Carabao Cup de marți, echipa sa se va confrunta cu o opoziție de „clasă mondială”.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T13:06:20.854863+00:00",
-      "data_afisaj": "15 decembrie 2026, 15:06"
-    },
-    {
-      "id": "de918a9ce441",
-      "titlu": "Steven Pressley a demisionat din funcția de antrenor principal al echipei Dundee",
-      "rezumat": "Steven Pressley a luat decizia de a demisiona din funcția de antrenor principal la clubul Dundee cu efect imediat. Tehnicianul a explicat că formația din Scottish Premiership are nevoie urgentă de o altă voce, de energie proaspătă și de o perspectivă complet nouă pentru a depăși perioada dificilă și a redresa rezultatele din campionat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-15T12:29:48.545230+00:00",
-      "data_afisaj": "15 decembrie 2026, 14:29"
-    },
-    {
-      "id": "1cf027ebc74a",
-      "titlu": "Fotbalul european a ajuns la un acord pentru protejarea bunăstării jucătorilor",
-      "rezumat": "Forurile conducătoare din fotbalul european au stabilit un nou acord important care are drept scop îmbunătățirea bunăstării jucătorilor. Conform noilor reglementări, fotbaliștii ar trebui să beneficieze de cel puțin trei săptămâni consecutive de odihnă protejată în perioada de pauză dintre sezoane, măsură menită să reducă riscul de accidentare și suprasolicitare fizică.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-15T12:29:48.545939+00:00",
-      "data_afisaj": "15 decembrie 2026, 14:29"
-    },
-    {
-      "id": "ae7cff8333de",
-      "titlu": "Jonathan Trott este noul selecționer al naționalei de cricket a Bangladeshului",
-      "rezumat": "Federația de la Dhaka a confirmat oficial numirea fostului internațional englez Jonathan Trott în funcția de nou selecționer principal al primei reprezentative. Această mutare determină conducerea federației din Anglia să înceapă căutările pentru un înlocuitor la nivelul echipelor secunde și al programelor de pregătire pentru tineret.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-15T12:29:48.546598+00:00",
-      "data_afisaj": "15 decembrie 2026, 14:29"
-    },
-    {
-      "id": "55919a11fa86",
-      "titlu": "PSG intră în luptă cu Arsenal pentru transferul lui Antonio Nusa",
-      "rezumat": "Paris Saint-Germain este gata să concureze cu Arsenal pentru obținerea semnăturii mijlocașului Antonio Nusa de la RB Leipzig. Internaționalul norvegian a impresionat prin evoluțiile sale constante, atrăgând interesul mai multor cluburi de top din Europa. În același timp, pe piața transferurilor se vehiculează că atacantul Victor Osimhen își dorește foarte mult un transfer la Manchester United în perioada următoare de mercato.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-15T04:30:23.323084+00:00",
-      "data_afisaj": "15 decembrie 2026, 06:30"
-    },
-    {
-      "id": "f3151693cfa1",
-      "titlu": "Apelul clubului Manchester City privind regulile financiare din Premier League a început la Londra",
-      "rezumat": "Manchester City a inițiat oficial în Londra apelul împotriva verdictului emis de o comisie independentă, care a decis anterior că gruparea din Premier League a încălcat reglementările financiare. Echipa de avocați a clubului s-a arătat încrezătoare în șansele de reușită ale demersului juridic. Cazul atrage o atenție deosebită în fotbalul englez, având mize majore pentru stabilitatea administrativă și sportivă a campioanei din Premier League, în timp ce reprezentanții legali analizează toate aspectele tehnice ale acuzațiilor formulate de comisia independentă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-15T03:18:14.631566+00:00",
-      "data_afisaj": "15 decembrie 2026, 05:18"
-    },
-    {
-      "id": "d7d68578a1e9",
-      "titlu": "Hull City a învins-o pe Tottenham și a urcat pe locul al șaselea în Premier League",
-      "rezumat": "Formația Hull City a obținut o victorie importantă pe teren propriu, scor 2-0, în fața celor de la Tottenham Hotspur, prelungind seria meciurilor fără eșec. Succesul a fost conturat după două erori majore comise în defensiva oaspeților în prima repriză, concretizate prin autogolul portarului Antonin Kinsky și un penalty transformat de Oli McBurnie. În urma acestui rezultat, Hull City continuă parcursul excelent de la revenirea în elită și urcă până pe poziția a șasea în clasamentul din Premier League, spre surprinderea specialiștilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-15T03:18:14.632280+00:00",
-      "data_afisaj": "15 decembrie 2026, 05:18"
     }
   ]
 }
