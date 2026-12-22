@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T15:33:56.753798+00:00",
-  "updated_at_afisaj": "22 decembrie 2026, 17:33",
+  "updated_at": "2026-12-22T21:16:31.385655+00:00",
+  "updated_at_afisaj": "22 decembrie 2026, 23:16",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 73,
+  "numar_stiri": 75,
   "stiri": [
+    {
+      "id": "d8ab8c498100",
+      "titlu": "Manchester United analizează posibilitatea transferului atacantului Ivan Toney",
+      "rezumat": "Gruparea Manchester United ia serios în considerare un transfer pentru atacantul englez Ivan Toney în perioada de mercato din ianuarie. Oficialii clubului analizează mai multe opțiuni pentru a întări compartimentul ofensiv în a doua parte a sezonului, iar Toney se află pe lista scurtă a echipei de pe Old Trafford, conform informațiilor venite din presa britanică.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-22T21:16:31.384853+00:00",
+      "data_afisaj": "22 decembrie 2026, 23:16"
+    },
+    {
+      "id": "2effe2e10d08",
+      "titlu": "Șase membri ai echipei medicale a lui Diego Maradona au fost găsiți vinovați",
+      "rezumat": "Un tribunal a stabilit că șase membri ai staff-ului medical care l-au îngrijit pe Diego Maradona sunt vinovați de contribuție la decesul legendarului fotbalist argentinian. Decizia vine în urma investigațiilor ample desfășurate după moartea fostului decar al naționalei Argentinei, survenită în timp ce acesta se recupera acasă în urma unei intervenții chirurgicale pe creier pentru îndepărtarea unui cheag de sânge.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-22T21:16:31.385637+00:00",
+      "data_afisaj": "22 decembrie 2026, 23:16"
+    },
     {
       "id": "d1229a55bf7a",
       "titlu": "Aston Villa s-a impus pe terenul celor de la Chelsea",
