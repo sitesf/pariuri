@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T14:50:30.627267+00:00",
-  "updated_at_afisaj": "22 decembrie 2026, 16:50",
+  "updated_at": "2026-12-22T15:33:56.753798+00:00",
+  "updated_at_afisaj": "22 decembrie 2026, 17:33",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 72,
+  "numar_stiri": 73,
   "stiri": [
+    {
+      "id": "d1229a55bf7a",
+      "titlu": "Aston Villa s-a impus pe terenul celor de la Chelsea",
+      "rezumat": "Formația Aston Villa a obținut o victorie importantă în deplasare, scor 2-0, în partida disputată împotriva celor de la Chelsea pe Stamford Bridge. În ciuda faptului că au evoluat în inferioritate numerică, oaspeții s-au impus grație unei evoluții excelente și a reușitelor semnate de tânărul brazilian Alysson. În urma acestui rezultat pozitiv, trupa lui Unai Emery își continuă seria parcursului foarte bun din Premier League, în timp ce Chelsea rămâne la mijlocul clasamentului, tehnicianul Xabi Alonso exprimându-și nemulțumirea față de erorile defensive comise de propriii jucători pe parcursul primei reprize a confruntării.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-22T15:33:56.753746+00:00",
+      "data_afisaj": "22 decembrie 2026, 17:33"
+    },
     {
       "id": "63d7cfa7a71b",
       "titlu": "Southampton a fost sancționată de Federația Engleză de Fotbal",
