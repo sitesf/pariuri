@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:41:35.871662+00:00",
-  "updated_at_afisaj": "23 decembrie 2026, 16:41",
+  "updated_at": "2026-12-23T15:30:50.473451+00:00",
+  "updated_at_afisaj": "23 decembrie 2026, 17:30",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,43 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 73,
+  "numar_stiri": 76,
   "stiri": [
+    {
+      "id": "a22a74cf5f54",
+      "titlu": "Sam Kerr revine la Chelsea după doar șase luni petrecute în SUA",
+      "rezumat": "Atacantul australian Sam Kerr se va întoarce la Chelsea din luna ianuarie, semnând un contract valabil pe trei ani și jumătate cu formația londoneză. Decizia vine la doar o jumătate de an după despărțirea inițială și transferul la echipa americana Gotham FC. Această mutare reprezintă o întărire semnificativă pentru compartimentul ofensiv al clubului din Superliga feminină, gruparea engleză reușind să readucă în lot una dintre cele mai importante și eficiente jucătoare din istoria recentă a echipei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-23T15:30:50.471532+00:00",
+      "data_afisaj": "23 decembrie 2026, 17:30"
+    },
+    {
+      "id": "4e0e947d6b8a",
+      "titlu": "Lazio a cucerit Supercupa Italiei după un parcurs impresionant sub comanda lui Gennaro Gattuso",
+      "rezumat": "Formația italiană Lazio a reușit o performanță notabilă câștigând Supercupa Italiei, la câteva luni după un start modest de sezon care ridicase semne de întrebare privind viitorul băncii tehnice. Victoria obținută în fața celor de la Inter Milan demonstrează transformarea radicală a echipei de la preluarea conducerii de către Gennaro Gattuso. Succesul aduce un plus uriaș de moral clubului din Serie A și confirmă redresarea completă a grupării biancoceleste în competițiile interne.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-23T15:30:50.472566+00:00",
+      "data_afisaj": "23 decembrie 2026, 17:30"
+    },
+    {
+      "id": "260432bcee75",
+      "titlu": "Fostul internațional olandez Quincy Promes a fost condamnat la opt ani de închisoare",
+      "rezumat": "Un tribunal olandez de apel l-a condamnat definitiv pe fostul mijlocaș Quincy Promes la opt ani de detenție pentru implicare directă într-o rețea de trafic internațional de cocaină și pentru agresiune fizică asupra unui membru al familiei. Fostul jucător al echipei naționale și al celor de la Ajax Amsterdam fusese anterior investigat și găsit vinovat în lipsă pentru transportul unor cantități importante de substanțe interzise venite din America de Sud. Decizia instanței închide un capitol controversat legat de problemele extraspoturtive ale sportivului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-23T15:30:50.473432+00:00",
+      "data_afisaj": "23 decembrie 2026, 17:30"
+    },
     {
       "id": "e76c5fcc7a82",
       "titlu": "Enzo Maresca îi acordă în continuare susținere portarului Gianluigi Donnarumma",
