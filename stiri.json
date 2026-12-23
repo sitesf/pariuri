@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T21:07:54.649169+00:00",
-  "updated_at_afisaj": "23 decembrie 2026, 23:07",
+  "updated_at": "2026-12-23T21:44:51.787364+00:00",
+  "updated_at_afisaj": "23 decembrie 2026, 23:44",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,31 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 71,
+  "numar_stiri": 73,
   "stiri": [
+    {
+      "id": "c563d7c5a205",
+      "titlu": "Enzo Maresca își menține susținerea pentru portarul Gianluigi Donnarumma la Manchester City",
+      "rezumat": "Managerul echipei Manchester City, Enzo Maresca, a ținut să reafirme public sprijinul său total pentru portarul Gianluigi Donnarumma, în ciuda unor greșeli recente comise de acesta în meciuri. Tehnicianul italian a subliniat că are în continuare mare încredere în goalkeeperul titular și a precizat că soluția de rezervă, Geronimo Rulli, dispune de calitățile necesare pentru a juca la un nivel ridicat ori de câte ori echipa va avea nevoie de serviciile sale.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-23T21:44:51.786499+00:00",
+      "data_afisaj": "23 decembrie 2026, 23:44"
+    },
+    {
+      "id": "1c2135373a47",
+      "titlu": "Cristiano Ronaldo a marcat un nou gol pentru Al-Nassr în Supercupa Arabiei Saudite",
+      "rezumat": "Atacantul portughez Cristiano Ronaldo a continuat parcursul său impresionant spre borna istorică de o mie de goluri în carieră. Acesta a marcat reușita sa numărul 992 în partida în care formația Al-Nassr s-a impus cu scorul de 3-1 în fața celor de la Al-Ahli, adjudecându-și trofeul Supercupei Arabiei Saudite. Veteranul lusitan rămâne o piesă de bază și decisivă pentru echipa sa în meciurile cu miza majoră din Orientul Mijlociu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-23T21:44:51.787193+00:00",
+      "data_afisaj": "23 decembrie 2026, 23:44"
+    },
     {
       "id": "a22a74cf5f54",
       "titlu": "Sam Kerr revine la Chelsea după doar șase luni petrecute în SUA",
