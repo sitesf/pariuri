@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:45:46.089486+00:00",
-  "updated_at_afisaj": "22 decembrie 2026, 23:45",
+  "updated_at": "2026-12-23T14:41:35.871662+00:00",
+  "updated_at_afisaj": "23 decembrie 2026, 16:41",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,31 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 77,
+  "numar_stiri": 73,
   "stiri": [
+    {
+      "id": "e76c5fcc7a82",
+      "titlu": "Enzo Maresca îi acordă în continuare susținere portarului Gianluigi Donnarumma",
+      "rezumat": "Antrenorul formației Manchester City, Enzo Maresca, a reiterat sprijinul său pentru portarul Gianluigi Donnarumma în urma unor ezitări recente din meciuri. Tehnicianul italian a subliniat că are încredere deplină în titularul postului și a precizat că rezerva sa, Geronimo Rulli, dispune de calitățile necesare pentru a evolua la un nivel ridicat ori de câte ori este nevoie pe teren.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-23T14:41:35.870844+00:00",
+      "data_afisaj": "23 decembrie 2026, 16:41"
+    },
+    {
+      "id": "fdb4544382af",
+      "titlu": "Nico O'Reilly și-a prelungit înțelegerea contractuală cu Manchester City",
+      "rezumat": "Nico O'Reilly a devenit primul jucător din lotul lui Manchester City care semnează o prelungire a contractului de la momentul în care clubul a fost găsit vinovat de încălcarea regulilor financiare din Premier League. Această mișcare vine într-un moment delicat pentru gruparea engleză, în timp ce clubul așteaptă verdictul oficial referitor la apelul depus împotriva sancțiunilor primite din partea ligii.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-23T14:41:35.871645+00:00",
+      "data_afisaj": "23 decembrie 2026, 16:41"
+    },
     {
       "id": "f84b3cea83a4",
       "titlu": "Luis Rubiales a pierdut apelul în cazul condamnării pentru agresiune sexuală",
@@ -835,74 +858,6 @@
       ],
       "data_publicare": "2026-12-16T17:49:46.167519+00:00",
       "data_afisaj": "16 decembrie 2026, 19:49"
-    },
-    {
-      "id": "d69a0787beb1",
-      "titlu": "Prințul William critică reglementările financiare din Premier League",
-      "rezumat": "Prințul de Wales și-a exprimat public nemulțumirea față de actualele reglementări financiare din fotbalul englez, catalogându-le drept necorespunzătoare pentru susținerea corectă a tuturor cluburilor. Afirmațiile vin pe fondul frustrărilor exprimate legat de impactul restrictiv pe care aceste reguli l-au avut asupra unor echipe precum Aston Villa în perioada de transferuri, generând o amplă dezbatere în mediul sportiv internațional privind sustenabilitatea și echitatea economică la nivelul primei ligi.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T07:50:05.841876+00:00",
-      "data_afisaj": "16 decembrie 2026, 09:50"
-    },
-    {
-      "id": "cdaa91509e21",
-      "titlu": "Incidente la meciul din Copa del Rey: autocarul Barcelonei, atacat de suporteri",
-      "rezumat": "Autocarul echipei FC Barcelona a fost ținta unui atac violent din partea fanilor adversi înaintea partidului din șaisprezecimile Cupei Spaniei disputat în deplasare împotriva formației Real Zaragoza. Suporterii rivali au aruncat cu pietre și sticle, spărgând geamurile vehiculului în timp ce acesta se îndrepta spre stadion sub escorta poliției. În ciuda momentelor de tensiune extremă și a incidentelor neplăcute înregistrate pe traseu, jucătorii catalani au lăsat la o parte evenimentele extra sportive și s-au impus fără drept de apel, scor 3-0, obținând calificarea în runda următoare a competiției.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T07:38:34.520982+00:00",
-      "data_afisaj": "16 decembrie 2026, 09:38"
-    },
-    {
-      "id": "43086eaaa6cc",
-      "titlu": "Candidatul la președinția FIFA Philippe Diallo solicită schimbarea șefului comisiei electorale",
-      "rezumat": "Philippe Diallo, unul dintre candidații la conducerea fotbalului mondial, a cerut demisia lui Bruno Chiomento din funcția de președinte al comisiei electorale a FIFA, invocând motive legate de lipsa de imparțialitate. Solicitarea oficială vine în plină campanie pentru alegerile programate în luna martie, unde actualul președinte caută un nou mandat. Această contestație aduce în discuție transparența procesului electoral și necesitatea garantării unei competiții corecte între toți candidații înscriși în cursa pentru fotoliul de la Zurich.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T07:38:34.521519+00:00",
-      "data_afisaj": "16 decembrie 2026, 09:38"
-    },
-    {
-      "id": "570b811d6035",
-      "titlu": "Whistleblower-ul Rui Pinto va pierde statutul de martor protejat și locuința secretă",
-      "rezumat": "Autoritățile portugheze au confirmat că Rui Pinto, cel care a expus numeroase nereguli financiare în fotbalul european, inclusiv investigații legate de clubul Manchester City, va rămâne fără protecția oficială începând de la sfârșitul lunii ianuarie. Decizia, luată în urma unei evaluări a programului special de securitate, înseamnă că acesta va pierde accesul la o locuință sigură și la paza asigurată de poliție, măsură care a atras atenția presei internaționale având în vedere rolul important pe care l-a avut în dezvăluirile din lumea sportului rege.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T07:38:34.522019+00:00",
-      "data_afisaj": "16 decembrie 2026, 09:38"
-    },
-    {
-      "id": "5547b81945e7",
-      "titlu": "Thomas Frank critică formatul tur-retur din semifinalele Cupei Ligii Angliei",
-      "rezumat": "Tehnicianul a catalogat drept anevoios și nerealist programul semifinalelor din Carabao Cup care se dispută în manșă dublă, subliniind presiunea imensă la care sunt supuse loturile în perioada aglomerată din sezonul competițional. Într-un calendar extrem de încărcat, cu meciuri programate la intervale scurte de timp, antrenorul consideră că menținerea sistemului tur-retur reprezintă un impediment major pentru refacerea fizică a jucătorilor, solicitând o reevaluare a formatului din partea organizatorilor pentru a proteja sănătatea fotbaliștilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T07:38:34.522518+00:00",
-      "data_afisaj": "16 decembrie 2026, 09:38"
-    },
-    {
-      "id": "b7f1e6f7af55",
-      "titlu": "Manchester City s-a calificat în semifinalele Cupei Ligii Angliei după o victorie categorică împotriva celor de la Bradford City",
-      "rezumat": "Manchester City și-a asigurat prezența în semifinalele Cupei Ligii Angliei după ce s-a impus fără drept de apel cu scorul de 5-0 în fața formației Bradford City. Partida a consemnat o evoluție excelentă a echipei de pe teren propriu, care a controlat autoritar jocul încă din primele minute. În urma acestui succes clar, deținătorii trofeului fac un nou pas important spre apărarea titlului în această competiție internă, demonstrând încă o dată diferența de valoare față de adversarul din League One.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T02:50:35.461698+00:00",
-      "data_afisaj": "16 decembrie 2026, 04:50"
     }
   ]
 }
