@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T15:30:50.473451+00:00",
-  "updated_at_afisaj": "23 decembrie 2026, 17:30",
+  "updated_at": "2026-12-23T21:07:54.649169+00:00",
+  "updated_at_afisaj": "23 decembrie 2026, 23:07",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,7 +16,7 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 76,
+  "numar_stiri": 71,
   "stiri": [
     {
       "id": "a22a74cf5f54",
@@ -833,66 +833,6 @@
       ],
       "data_publicare": "2026-12-16T22:56:45.945731+00:00",
       "data_afisaj": "17 decembrie 2026, 00:56"
-    },
-    {
-      "id": "fe5632f2b82b",
-      "titlu": "Acuzații de abuz și comportament neadecvat îndreptate împotriva co-patronului de la West Ham, David Sullivan",
-      "rezumat": "Omul de afaceri și co-patronul clubului West Ham United, David Sullivan, se confruntă cu acuzații publice de comportament prădător și abuz formulate de mai multe femei. Reprezentanții milionarului britanic au respins ferm aceste afirmații, catalogându-le drept nefondate. Cazul a intrat în atenția presei internaționale și a generat dezbateri ample referitoare la conduita etică și responsabilitatea conducerilor din fotbalul englez, anchetele preliminare fiind în curs de desfășurare pe marginea acestui subiect delicat.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T18:39:25.143981+00:00",
-      "data_afisaj": "16 decembrie 2026, 20:39"
-    },
-    {
-      "id": "57482ee51294",
-      "titlu": "Paris Saint-Germain a cucerit trofeul Cupei Intercontinentale",
-      "rezumat": "Formația franceză Paris Saint-Germain și-a adăugat un nou trofeu în palmares după ce s-a impus în finala Cupei Intercontinentale. Echipa pregătită de tehnicianul Luis Enrique a reușit o evoluție solidă care i-a adus succesul mult dorit pe plan internațional. Jucătorii parizieni au confirmat forma bună din acest sezon competițional, aducând bucurie suporterilor printr-o victorie categorică ce le certifică supremația în această competiție globală organizată sub egida FIFA.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-16T18:39:25.144841+00:00",
-      "data_afisaj": "16 decembrie 2026, 20:39"
-    },
-    {
-      "id": "d822e1e6b254",
-      "titlu": "Newcastle United a anunțat planul de a construi un stadion nou",
-      "rezumat": "Conducerea clubului Newcastle United a confirmat că ridicarea unei noi aresne reprezintă direcția preferată a clubului pentru viitor. Proiectul vizează dezvoltarea pe termen lung a infrastructurii grupării din Premier League, oferind suporterilor o perspectivă clară asupra modernizării facilităților. Anunțul a fost preluat de mai multe publicații internaționale de prestigiu, subliniind importanța strategică a acestei decizii pentru ambițiile clubului din nordul Angliei în fotbalul modern.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "FourFourTwo",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T17:49:46.166010+00:00",
-      "data_afisaj": "16 decembrie 2026, 19:49"
-    },
-    {
-      "id": "c1879ebbb61d",
-      "titlu": "Arsenal a ajuns la un acord pentru numirea lui Nick Cushing în funcția de antrenor",
-      "rezumat": "Clubul Arsenal a finalizat negocierile pentru a-l aduce pe banca tehnică pe Nick Cushing, fostul antrenor al echipei Denver Summit. Această mutare importantă vine să completeze strategia clubului londonez privind conducerea echipei, conducerea considerând că experiența noului tehnician va aduce un plus de valoare și coerență pe termen lung. Detaliile contractuale au fost stabilite de cele două părți, iar numirea a fost confirmată de principalele surse media sportive internaționale.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-16T17:49:46.166806+00:00",
-      "data_afisaj": "16 decembrie 2026, 19:49"
-    },
-    {
-      "id": "6beb072358dd",
-      "titlu": "Jurrien Timber și-a prelungit contractul cu Arsenal până în 2031",
-      "rezumat": "Fundașul Jurrien Timber și-a arătat angajamentul pe termen lung față de Arsenal, semnând un nou contract valabil până în vara anului 2031. Olandezul a devenit o piesă importantă în angrenajul echipei londoneze, iar această prelungire vine ca o recunoaștere a evoluțiilor sale constante. Jucătorul a declarat că echipa încă nu a atins potențialul maxim, exprimându-și optimismul cu privire la trofeele ce pot fi câștigate în următoarele sezoane alături de „tunari”.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-16T17:49:46.167519+00:00",
-      "data_afisaj": "16 decembrie 2026, 19:49"
     }
   ]
 }
