@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T15:28:36.249901+00:00",
-  "updated_at_afisaj": "25 decembrie 2026, 17:28",
+  "updated_at": "2026-12-25T21:10:07.834680+00:00",
+  "updated_at_afisaj": "25 decembrie 2026, 23:10",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 58,
+  "numar_stiri": 50,
   "stiri": [
+    {
+      "id": "a777d6885f0a",
+      "titlu": "Richarlison părăsește formația Tottenham Hotspur pentru o sumă de zece milioane de lire sterline",
+      "rezumat": "Atacantul brazilian Richarlison se va despărți de Tottenham Hotspur la data de 1 ianuarie, urmând să se transfere la clubul turc Trabzonspor. Tranzacția a fost evaluată la aproximativ 10 milioane de lire sterline, punând capăt unei perioade de patru ani petrecute de jucător în Premier League. Mutarea reprezintă o oportunitate importantă pentru ambele părți, fotbalistul căutând o nouă provocare în cariera sa, în timp ce gruparea engleză își reconfigurează lotul pentru a doua parte a sezonului competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-25T21:10:07.834633+00:00",
+      "data_afisaj": "25 decembrie 2026, 23:10"
+    },
     {
       "id": "4b8b19a8e5cf",
       "titlu": "Liverpool vizează numirea lui Manu Fajardo în funcția de director tehnic",
@@ -588,107 +599,6 @@
       ],
       "data_publicare": "2026-12-19T12:59:03.032279+00:00",
       "data_afisaj": "19 decembrie 2026, 14:59"
-    },
-    {
-      "id": "237272b6477b",
-      "titlu": "Thomas Frank, extrem de nemulțumit de programul încărcat al lui Crystal Palace",
-      "rezumat": "Managerul echipei Crystal Palace, Thomas Frank, Și-a exprimat public iritarea și furia cu privire la programul aglomerat al echipei sale, care urmează să dispute 14 meciuri în doar 45 de zile. Tehnicianul a adus la conferința de presă notițe detaliate pe coli de hârtie pentru a atrage atenția asupra problemelor legate de sănătatea și protecția jucătorilor, în contextul în care formația sa a ajuns în semifinalele Cupei EFL, generând o presiune imensă asupra lotului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-18T20:54:15.433771+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:54"
-    },
-    {
-      "id": "c81e0dbc70f5",
-      "titlu": "Roberto Martínez este aproape preluarea naționalei Statelor Unite",
-      "rezumat": "Tehnicianul spaniol Roberto Martínez se află în etapele finale ale negocierilor pentru a deveni noul selecționer al echipei naționale de fotbal a Statelor Unite. Fostul selecționer al Portugaliei și Belgiei așteaptă doar aprobarea finală din partea Consiliului Federației Americane de Fotbal pentru a prelua banca tehnică, post rămas vacant după plecarea lui Mauricio Pochettino în luna noiembrie a acestui an.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-18T20:54:15.434554+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:54"
-    },
-    {
-      "id": "d51591cddb32",
-      "titlu": "Mikel Arteta consideră că Manchester United este prea puternică pentru a retrograda",
-      "rezumat": "Antrenorul lui Arsenal, Mikel Arteta, a declarat înaintea derby-ului direct că rivalii de la Manchester United au o echipă mult prea valoroasă pentru a avea emoții cu retrogradarea în Premier League. Arteta i-a luat apărarea vechiului său prieten și coleg, Mauricio Pochettino, exprimându-convingerea că tehnicianul argentinian va reuși să redreseze situația dificilă prin care trec „diavolii roșii” în campionat înainte de confruntarea de pe Emirates Stadium.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-18T20:54:15.435328+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:54"
-    },
-    {
-      "id": "b3c6a07f9f8c",
-      "titlu": "Marius Șumudică Și-a dat demisia de la CFR Cluj",
-      "rezumat": "Tehnicianul Marius Șumudică și-a anunțat în mod oficial demisia din funcția de antrenor principal al echipei CFR Cluj în timpul unei intervenții televizate în direct. Acesta a declarat că misiunea sa la conducerea formației din Gruia s-a încheiat, lăsând conducerea clubului în căutarea unei noi soluții pentru banca tehnică în perspectiva următoarelor etape din campionatul intern.",
-      "categorie": "Fotbal",
-      "surse": [
-        "ProSport.ro"
-      ],
-      "data_publicare": "2026-12-18T20:54:15.436081+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:54"
-    },
-    {
-      "id": "b281758ecabd",
-      "titlu": "Autoritatea de reglementare în fotbal deschide o anchetă împotriva clubului Hull City",
-      "rezumat": "Autoritatea independentă de reglementare în fotbal începe o anchetă privind o potențială încălcare a Legii privind guvernanța în fotbal la clubul Hull City.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-18T20:23:38.298076+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:23"
-    },
-    {
-      "id": "2e7caee7fb72",
-      "titlu": "Arsenal Feminin îl numește pe Cushing",
-      "rezumat": "Echipa feminină Arsenal l-a numit pe Nick Cushing în funcția de noul lor antrenor principal, semnând un contract valabil până în 2029.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-18T20:23:38.298732+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:23"
-    },
-    {
-      "id": "7d26af252e4e",
-      "titlu": "De ce a cheltuit Arsenal 850.000 de lire sterline pentru a-l face pe Cushing antrenor principal",
-      "rezumat": "Echipa feminină Arsenal îl numește pe Nick Cushing în funcția de nou antrenor principal după ce i-a răscumpărat contractul de la Denver Summit pentru suma de 850.000 de lire sterline.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-18T20:23:38.299412+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:23"
-    },
-    {
-      "id": "a7aba6dc47d4",
-      "titlu": "Nyoni - mijlocașul adolescent care i-a economisit lui Liverpool o sumă imensă",
-      "rezumat": "Mijlocașul adolescent al lui Liverpool, Trey Nyoni, discută despre cum și-a depășit propriile așteptări în acest sezon, marcând \"golul perfect\" și lucrând sub comanda lui Andoni Iraola.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-18T20:23:38.300054+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:23"
-    },
-    {
-      "id": "d7ec4e73cbdc",
-      "titlu": "Viitorul este acum? Analiza achiziției de 3,1 miliarde de lire sterline a Netflix pentru Cupa Mondială",
-      "rezumat": "BBC Sport analizează acordul de 3,1 miliarde de lire sterline încheiat de Netflix pentru a transmite cupele mondiale masculine din 2030 și 2034 în Statele Unite.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-18T20:23:38.300780+00:00",
-      "data_afisaj": "18 decembrie 2026, 22:23"
     }
   ]
 }
