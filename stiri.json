@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T21:45:21.437021+00:00",
-  "updated_at_afisaj": "24 decembrie 2026, 23:45",
+  "updated_at": "2026-12-25T14:34:28.041804+00:00",
+  "updated_at_afisaj": "25 decembrie 2026, 16:34",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,53 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 57,
+  "numar_stiri": 59,
   "stiri": [
+    {
+      "id": "e08d45963f6f",
+      "titlu": "Harry Kane a fost desemnat cel mai bun fotbalist din lume în 2026 de către The Guardian",
+      "rezumat": "Atacantul englez Harry Kane a ocupat primul loc în clasamentul celor mai buni o sută de fotbalști ai lumii în ediția din 2026, realizată de publicația The Guardian. Jucătorul legitimat la Bayern Munchen a devenit primul fotbalist britanic care reușește această performanță, devansându-i pe Lamine Yamal și Kylian Mbappé. Această recunoaștere vine după un an plin de realizări statistice remarcabile și evoluții constante la cel mai înalt nivel, atât în competițiile interne, cât și pe scena internațională.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-25T14:34:28.040024+00:00",
+      "data_afisaj": "25 decembrie 2026, 16:34"
+    },
+    {
+      "id": "52032def38cd",
+      "titlu": "Aaron Ramsey este principalul favorit preia conducerea tehnică a celor de la Bristol City",
+      "rezumat": "Fostul mijlocaș și căpitan al echipei naționale a Țării Galilor, Aaron Ramsey, a devenit principala țintă pentru banca tehnică a clubului Bristol City. În prezent antrenor la Oxford United, pe care a reușit să o ducă pe locul secund în League One în prima sa experiență ca tehnician principal cu normă întreagă, Ramsey se află în discuții avansate cu oficialii clubului din Championship, fiind considerat soluția ideală pentru a redresa formația aflată în dificultate în această stagiune.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-25T14:34:28.040665+00:00",
+      "data_afisaj": "25 decembrie 2026, 16:34"
+    },
+    {
+      "id": "aa170d47032b",
+      "titlu": "Andoni Iraola subliniază importanța polivalenței lui Dominik Szoboszlai la Liverpool",
+      "rezumat": "Tehnicianul a clarificat că utilizarea căpitanului Ungariei, Dominik Szoboszlai, pe poziția de fundaș dreapta în partida împotriva celor de la Tottenham nu reprezintă o retrogradare sau o nemulțumire legată de randamentul său din linia mijlocie. Antrenorul a precizat că apreciază enorm versatilitatea și spiritul de sacrificiu al fotbalistului în vârstă de 26 de ani, care a prelungit evoluțiile bune și a purtat banderola de căpitan în absența titularilor obișnuiți din lotul „cormoranilor”.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-25T14:34:28.041237+00:00",
+      "data_afisaj": "25 decembrie 2026, 16:34"
+    },
+    {
+      "id": "18a2b07e06f9",
+      "titlu": "Andrea Compagno poartă negocieri intense pentru un transfer în China",
+      "rezumat": "Atacantul italian Andrea Compagno, fost jucător la FCU Craiova 1948 și FCSB, este foarte aproape de a face un nou pas în carieră și se află în tratative avansate cu o formație din campionatul Chinei. Vârful de atac este liber să semneze cu un nou angajament și analizează cu atenție oferta venită din Asia, dorind să își continue parcursul fotbalistic într-o ligă competitivă, unde speră să devină rapid un jucător determinant prin calitățile sale de finalizator.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-25T14:34:28.041789+00:00",
+      "data_afisaj": "25 decembrie 2026, 16:34"
+    },
     {
       "id": "5348141af9b7",
       "titlu": "Anthony Barry va rămâne la naționala Angliei după ce discuțiile cu Ipswich Town au eșuat",
@@ -657,30 +702,6 @@
       ],
       "data_publicare": "2026-12-18T14:41:06.660271+00:00",
       "data_afisaj": "18 decembrie 2026, 16:41"
-    },
-    {
-      "id": "628de532d03f",
-      "titlu": "Atacantul brazilian Endrick își dorește să plece de la Real Madrid",
-      "rezumat": "Tânărul atacant brazilian Endrick, care a bifat doar două apariții ca titular în tricoul lui Real Madrid în actualul sezon, și-a exprimat dorința de a părăsi clubul spaniol. Acesta speră să găsească o nouă echipă la finalul lunii decembrie sau cel târziu în perioada de transferuri din ianuarie, pentru a putea prinde din nou minute constante pe teren și a-și continua dezvoltarea sportivă la un nivel înalt, conform declarațiilor sale recente preluate de presa internațională.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-18T13:41:45.461397+00:00",
-      "data_afisaj": "18 decembrie 2026, 15:41"
-    },
-    {
-      "id": "84cc1eadfa31",
-      "titlu": "Enzo Maresca susține că jucătorii vor fi dornici să vină la Manchester City",
-      "rezumat": "Antrenorul echipei Manchester City, Enzo Maresca, a declarat că jucătorii de top vor fi în continuare foarte fericiți să se alăture clubului, în ciuda posibilelor sancțiuni care planează asupra grupării din cauza presupuselor încălcări ale regulilor financiare din Premier League. Deși conducerea nu are planuri imediate pentru transferuri majore în fereastra de mercato din ianuarie, tehnicianul consideră că atractivitatea clubului rămâne una extrem de ridicată pentru fotbalștii importanți din fotbalul mondial.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-18T13:41:45.462085+00:00",
-      "data_afisaj": "18 decembrie 2026, 15:41"
     }
   ]
 }
