@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:34:28.041804+00:00",
-  "updated_at_afisaj": "25 decembrie 2026, 16:34",
+  "updated_at": "2026-12-25T15:28:36.249901+00:00",
+  "updated_at_afisaj": "25 decembrie 2026, 17:28",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 59,
+  "numar_stiri": 58,
   "stiri": [
+    {
+      "id": "4b8b19a8e5cf",
+      "titlu": "Liverpool vizează numirea lui Manu Fajardo în funcția de director tehnic",
+      "rezumat": "Gruparea engleză Liverpool este favorită să obțină serviciile lui Manu Fajardo pentru postul de director tehnic. Actualul oficial al celor de la Real Betis este așteptat să preia noua funcție pe Old Trafford imediat după încheierea perioadei de transferuri din luna ianuarie. Mutarea face parte dintr-un amplu proces de restructurare administrativă pe care clubul din Premier League dorește să îl implementeze pentru a optimiza strategia de scouting și achiziții pe termen mediu și lung.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-25T15:28:36.249856+00:00",
+      "data_afisaj": "25 decembrie 2026, 17:28"
+    },
     {
       "id": "e08d45963f6f",
       "titlu": "Harry Kane a fost desemnat cel mai bun fotbalist din lume în 2026 de către The Guardian",
@@ -678,30 +689,6 @@
       ],
       "data_publicare": "2026-12-18T20:23:38.300780+00:00",
       "data_afisaj": "18 decembrie 2026, 22:23"
-    },
-    {
-      "id": "42f8b1ded3bf",
-      "titlu": "Mauricio Pochettino a purtat o discuție pozitivă cu Marcus Rashford la Manchester United",
-      "rezumat": "Antrenorul principal al echipei Manchester United, Mauricio Pochettino, a declarat că a avut o conversație bună cu atacantul Marcus Rashford. Tehnicianul argentinian a subliniat importanța respectării regulilor și a disciplinei în cadrul clubului, încercând să gestioneze eficient situația actuală a echipei. În ciuda parcursului dificil și a poziției modeste din clasament, Pochettino rămâne încrezător că gruparea de pe Old Trafford își menține o atractivitate uriașă pe piața transferurilor în fața majorității cluburilor din fotbalul mondial, mizând pe un proiect solid de reconstrucție pentru viitor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-18T14:41:06.659076+00:00",
-      "data_afisaj": "18 decembrie 2026, 16:41"
-    },
-    {
-      "id": "866a556b4da5",
-      "titlu": "Arsenal și Paris Saint-Germain se vor înfrunta în play-off-ul Ligii Campionilor feminine",
-      "rezumat": "Echipa feminină a clubului Arsenal va juca împotriva celor de la Paris Saint-Germain în runda de play-off pentru fazele eliminatorii ale Ligii Campionilor. Tragerea la sorți a adus confruntări interesante pentru formațiile engleze angrenate în competiție, stabilind un meci dificil pentru tunare. Conducerea tehnică și jucătoarele se pregătesc intens pentru această dublă manșă europeană, având obiectivul clar de a avansa în sferturile de finală și de a continua parcursul european cu șanse reale la trofeu.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-18T14:41:06.660271+00:00",
-      "data_afisaj": "18 decembrie 2026, 16:41"
     }
   ]
 }
