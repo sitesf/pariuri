@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T19:58:17.376481+00:00",
-  "updated_at_afisaj": "26 decembrie 2026, 21:58",
+  "updated_at": "2026-12-26T20:35:30.017810+00:00",
+  "updated_at_afisaj": "26 decembrie 2026, 22:35",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,56 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 43,
+  "numar_stiri": 45,
   "stiri": [
+    {
+      "id": "4cea9b4bc81d",
+      "titlu": "Mauricio Pochettino consideră crucial meciul lui Manchester United împotriva celor de la Nottingham Forest",
+      "rezumat": "Antrenorul principal al formației Manchester United, Mauricio Pochettino, a descris viitoarea partidă împotriva celor de la Nottingham Forest drept un meci capital pentru ieșirea din zona inferioară a clasamentului din Premier League. Tehnicianul argentinian încearcă să mențină moralul ridicat al echipei și să construiască o dinamică pozitivă în rândul jucătorilor, în pofida dificultăților întâmpinate în acest sezon competițional dificil, subliniind că sprijinul său pentru vestiar rămâne absolut și necondiționat pe parcursul acestei perioade aglomerate de meciuri.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-26T20:35:30.015851+00:00",
+      "data_afisaj": "26 decembrie 2026, 22:35"
+    },
+    {
+      "id": "6109400be58e",
+      "titlu": "Tensiuni la Fulham după înfrângerea severă suferită în fața celor de la Brighton",
+      "rezumat": "Formația Fulham a înregistrat un nou rezultat negativ în Premier League, fiind învinsă pe teren propriu cu scorul de 4-0 de către Brighton. Această partidă slabă a stârnit nemulțumirea suporterilor prezenți pe stadion, care și-au exprimat deschis frustrarea la adresa tehnicianului Alvaro Arbeloa. Antrenorul spaniol a recunoscut evoluția extrem de slabă a echipei sale și a punctat că situația actuală necesită o analiză profundă pentru a opri seria negativă care a dus formația într-o criză profundă de formă în campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-26T20:35:30.016529+00:00",
+      "data_afisaj": "26 decembrie 2026, 22:35"
+    },
+    {
+      "id": "1918cfff28f2",
+      "titlu": "Rangers își consolidează poziția de lider în prima ligă din Scoția",
+      "rezumat": "Formația Rangers și-a extins la patru puncte avansul în fruntea clasamentului din Premiership-ul scoțian, după o victorie categorică obținută în deplasare împotriva celor de la Kilmarnock. Alb-albaștrii au controlat autoritar partida încă din start, impunându-se cu scorul de 4-1 pe terenul adversarilor. Acest succes vine într-un moment oportun al sezonului, oferind echipei un moral excelent înaintea duelurilor directe decisive din lupta pentru titlul de campioană a Scoției din această stagiune.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-26T20:35:30.017179+00:00",
+      "data_afisaj": "26 decembrie 2026, 22:35"
+    },
+    {
+      "id": "42b769eebd07",
+      "titlu": "Ipswich Town obține un rezultat pozitiv sub comanda interimară a lui Sone Aluko",
+      "rezumat": "Gruparea Ipswich Town a reușit o remiză albă, scor 0-0, pe teren propriu împotriva celor de la Brentford, într-un meci disputat în Premier League. Tehnicianul interimar Sone Aluko s-a declarat extrem de mândru de determinarea și atitudinea jucătorilor săi pe parcursul celor 90 de minute. Acest rezultat reprezintă un prim pas important pentru stabilizarea echipei după despărțirea de fostul tehnician, defensiva reușind să mențină poarta inviolată într-un moment extrem de delicat pentru clubul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-26T20:35:30.017792+00:00",
+      "data_afisaj": "26 decembrie 2026, 22:35"
+    },
     {
       "id": "cd5917d39995",
       "titlu": "Hull City și Liverpool au remizat într-o partidă din Premier League",
@@ -494,30 +542,6 @@
       ],
       "data_publicare": "2026-12-20T13:05:33.977063+00:00",
       "data_afisaj": "20 decembrie 2026, 15:05"
-    },
-    {
-      "id": "21cbcbb0cfd5",
-      "titlu": "Dominic Calvert-Lewin aduce victoria pentru Leeds United în fața lui Fulham",
-      "rezumat": "Atacantul Dominic Calvert-Lewin a marcat de două ori și a contribuit decisiv la succesul obținut de Leeds United pe teren propriu împotriva celor de la Fulham, formație care a evoluat în inferioritate numerică. Această victorie consolidează parcursul excelent al gazdelor în Premier League, în timp ce oaspeții au criticat vehement deciziile de arbitraj luate pe parcursul partidei, transformând confruntarea într-un adevărat spectacol tensionat urmărit de fanii fotbalului englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-19T19:59:52.347396+00:00",
-      "data_afisaj": "19 decembrie 2026, 21:59"
-    },
-    {
-      "id": "e3971865fedd",
-      "titlu": "Cody Gakpo o aduce pe Liverpool pe podium în Premier League",
-      "rezumat": "Atacantul olandez Cody Gakpo a fost din nou eroul celor de la Liverpool, reușind o dublă de efect în partida disputată pe Anfield împotriva celor de la Tottenham Hotspur. Victoria cu 2-1 le permite cormoranilor să urce pe locul al treilea în clasamentul din Premier League, confirmând forma de moment excelentă a echipei în acest final de an competițional și adâncind problemele londonezilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-19T19:59:52.348425+00:00",
-      "data_afisaj": "19 decembrie 2026, 21:59"
     }
   ]
 }
