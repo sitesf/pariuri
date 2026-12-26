@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:46:54.929472+00:00",
-  "updated_at_afisaj": "25 decembrie 2026, 23:46",
+  "updated_at": "2026-12-26T13:59:25.582778+00:00",
+  "updated_at_afisaj": "26 decembrie 2026, 15:59",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 50,
+  "numar_stiri": 47,
   "stiri": [
+    {
+      "id": "428e1bb7118e",
+      "titlu": "Guvernul britanic pregătește o interdicție privind sponsorizările din betting pentru cluburile din Premier League",
+      "rezumat": "Autoritățile din Marea Britanie pregătesc o serie de măsuri drastice care vor viza direct cluburile din Premier League. Conform noilor reglementări guvernamentale, companiile de jocuri de noroc care nu dețin o licență valabilă pe teritoriul regatului nu vor mai avea dreptul de a sponsoriza echipele sportive sau formațiile din prima ligă de fotbal. Această decizie face parte dintr-o campanie amplă de combatere a influenței necontrolate a caselor de pariuri în sportul britanic și va obliga numeroase cluburi să caute noi parteneri financiari.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-26T13:59:25.582722+00:00",
+      "data_afisaj": "26 decembrie 2026, 15:59"
+    },
     {
       "id": "a777d6885f0a",
       "titlu": "Richarlison părăsește formația Tottenham Hotspur pentru o sumă de zece milioane de lire sterline",
@@ -553,52 +565,6 @@
       ],
       "data_publicare": "2026-12-19T19:36:42.178388+00:00",
       "data_afisaj": "19 decembrie 2026, 21:36"
-    },
-    {
-      "id": "fdde738a5ef3",
-      "titlu": "Jose Mourinho exclude o plecare a lui Endrick de la Real Madrid",
-      "rezumat": "Antrenorul echipei Real Madrid, Jose Mourinho, a declarat că șansele ca atacantul Endrick să plece de la club s-au înrăutățit considerabil după solicitarea publică a jucătorului de a fi transferat. Tehnicianul portughez a lăsat de înțeles că o despărțire este tot mai puțin probabilă în perioada următoare, în ciuda dorinței exprimate anterior de internaționalul brazilian de a prinde mai multe minute de joc în altă parte.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-19T13:51:36.777721+00:00",
-      "data_afisaj": "19 decembrie 2026, 15:51"
-    },
-    {
-      "id": "119a7bcec706",
-      "titlu": "Xaver Schlager subliniază importanța pregătirii mintale la Nottingham Forest",
-      "rezumat": "Mijlocașul austriac al celor de la Nottingham Forest, Xaver Schlager, a vorbit despre rutina sa de zi cu zi și despre necesitatea de a acorda o atenție deosebită sănătății psihice în fotbalul modern. Primul transfer realizat de antrenorul Oliver Glasner la club a explicat că antrenamentul mental este la fel de important precum cel fizic pentru a atinge performanțe ridicate la nivel de Premier League.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-19T13:51:36.778791+00:00",
-      "data_afisaj": "19 decembrie 2026, 15:51"
-    },
-    {
-      "id": "8c0f50027c70",
-      "titlu": "Thomas Muller a cucerit primul său titlu MLS cu Vancouver Whitecaps",
-      "rezumat": "Atacantul german Thomas Muller și-a adăugat un nou trofeu în palmares, contribuind decisiv la succesul obținut de Vancouver Whitecaps. Formația canadiană și-a adjudecat în premieră Cupa MLS după o victorie cu scorul de 1-0 în fața celor de la New England Revolution. Meciul a fost unul extrem de disputat, dar reușita decisivă a adus bucurie în fața a zeci de mii de spectatori prezenți în tribune, marcând un moment istoric pentru clubul din MLS și pentru cariera experimentatului jucător german.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-19T12:59:03.031396+00:00",
-      "data_afisaj": "19 decembrie 2026, 14:59"
-    },
-    {
-      "id": "7955e5ec3bd8",
-      "titlu": "Vancouver Whitecaps scrie istorie în MLS după o finală dramatică",
-      "rezumat": "Echipa canadiană Vancouver Whitecaps a scris o pagină importantă în istoria sa, reușind să câștige prima Cupă MLS din istoria clubului. Într-o partidă tensionată și echilibrată disputată împotriva formației New England Revolution, diferența a fost făcută de un singur gol. Deși viitorul administrativ al echipei a fost pus sub semnul întrebării în anumite momente, suporterii au petrecut un succes imens, în timp ce adversarii au egalat un record negativ prin a șasea finală pierdută în această competiție majoră din fotbalul nord-american.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-19T12:59:03.032279+00:00",
-      "data_afisaj": "19 decembrie 2026, 14:59"
     }
   ]
 }
