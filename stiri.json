@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T14:16:40.927583+00:00",
-  "updated_at_afisaj": "27 decembrie 2026, 16:16",
+  "updated_at": "2026-12-27T15:04:10.883657+00:00",
+  "updated_at_afisaj": "27 decembrie 2026, 17:04",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 46,
+  "numar_stiri": 47,
   "stiri": [
+    {
+      "id": "7ef89db20a48",
+      "titlu": "Victorie la limită obținută de Hearts în derby-ul cu Hibernian",
+      "rezumat": "Formația Hearts s-a impus cu scorul de 1-0 în fața rivalei Hibernian, într-o partidă din campionatul Scoției disputată pe stadionul Tynecastle. Unicul gol al întâlnirii a fost marcat în repriza secundă prin mijlocul unei execuții spectaculoase din lovitură liberă semnate de Jordi Altena. Acest succes consolidat prin multă determinare îi ajută pe gazde să obțină cele trei puncte mult dorite într-un derby local extrem de disputat și echilibrat până la ultimul fluier al arbitrului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-27T15:04:10.883601+00:00",
+      "data_afisaj": "27 decembrie 2026, 17:04"
+    },
     {
       "id": "a6e9cf8ad698",
       "titlu": "Hull City a remizat cu Liverpool după un gol marcat în condiții controversate",
