@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T20:27:38.403320+00:00",
-  "updated_at_afisaj": "27 decembrie 2026, 22:27",
+  "updated_at": "2026-12-27T21:12:31.739263+00:00",
+  "updated_at_afisaj": "27 decembrie 2026, 23:12",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 45,
+  "numar_stiri": 46,
   "stiri": [
+    {
+      "id": "219d5641ab36",
+      "titlu": "Crystal Palace a remizat pe teren propriu cu liderul Arsenal în Premier League",
+      "rezumat": "Formația Crystal Palace a reușit să obțină un rezultat de egalitate, scor 1-1, în partida disputată împotriva liderului din Premier League, Arsenal, pe stadionul Selhurst Park. Oaspeții au deschis scorul, însă gazdele au revenit în repriza secundă și au pus capăt seriei negative prin intermediul unei evoluții disciplinate. Acest rezultat complică situația din fruntea clasamentului pentru tunari, în timp ce Crystal Palace acumulează un punct important în lupta din campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-27T21:12:31.739207+00:00",
+      "data_afisaj": "27 decembrie 2026, 23:12"
+    },
     {
       "id": "5c2f493c5a71",
       "titlu": "Chelsea s-a impus în deplasarea de la Coventry City prin reușitele lui Joao Pedro",
