@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T17:33:16.353098+00:00",
-  "updated_at_afisaj": "28 decembrie 2026, 19:33",
+  "updated_at": "2026-12-28T18:33:43.010644+00:00",
+  "updated_at_afisaj": "28 decembrie 2026, 20:33",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 46,
+  "numar_stiri": 48,
   "stiri": [
+    {
+      "id": "4129695fed97",
+      "titlu": "Cristiano Ronaldo consideră că atingerea pragului de 1.000 de goluri ar depăși câștigarea Baloanei de Aur",
+      "rezumat": "Atacantul portughez Cristiano Ronaldo a declarat că marcarea a 1.000 de goluri în meciuri oficiale reprezintă o performanță mult mai importantă și mai dificilă decât cucerirea unei Ligi a Campionilor sau a trofeului Balonul de Aur. Veteranul lusitan continuă să evolueze la un nivel înalt în Arabia Saudită și își propune stabilirea unui record absolut în istoria fotbalului mondial, vizând această cotă istorică înainte de retragerea din activitatea competițională.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-28T18:33:43.007859+00:00",
+      "data_afisaj": "28 decembrie 2026, 20:33"
+    },
+    {
+      "id": "cdf70fe4a9f1",
+      "titlu": "David Raya avertizează că Premier League a devenit mult mai dificilă în lupta pentru titlu",
+      "rezumat": "Portarul spaniol David Raya a subliniat că triumful de în sezonul trecut obținut de Arsenal în Premier League nu mai oferă niciun avantaj în actuala stagiune, competiția devenind mult mai echilibrată și dificilă. Declarația vine după ce „tunarii” au înregistrat un nou rezultat de egalitate în deplasarea de la Crystal Palace, remiză care reduce considerabil ecartul avut în fruntea clasamentului și sporește presiunea pusă de rivalii direcți la titlu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-28T18:33:43.008596+00:00",
+      "data_afisaj": "28 decembrie 2026, 20:33"
+    },
+    {
+      "id": "7fc039acd233",
+      "titlu": "Președintele FIFA, Gianni Infantino, va prezenta costurile detaliate pentru planurile FIFA Forward Enterprise",
+      "rezumat": "Președintele FIFA, Gianni Infantino, s-a angajat să ofere un raport financiar complet și detaliat referitor la cheltuielile generate de controversatele planuri FIFA Forward Enterprise, precum și la costurile legale asociate proceselor din S.U.A. Anunțul vine în urma criticilor venite din partea membrilor consiliului european în cadrul unei reuniuni recente, aceștia exprimându-și nemulțumirea cu privire la fondurile considerabile alocate pentru consultanță și onorarii juridice în cadrul proiectului anulat anterior.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-28T18:33:43.009272+00:00",
+      "data_afisaj": "28 decembrie 2026, 20:33"
+    },
+    {
+      "id": "a4c3fa672245",
+      "titlu": "Fostul căpitan al lui Sunderland, Bobby Kerr, s-a stins din viață la vârsta de 79 de ani",
+      "rezumat": "Comunitatea fotbalistică din Anglia este în doliu după trecerea în neființă a lui Bobby Kerr, legendarul fost căpitan al echipei Sunderland, la vârsta de 79 de ani. El a rămas o figură emblematică în istoria clubului pe care l-a condus spre momente memorabile, fiind respectat atât pentru calitățile de lider de pe teren, cât și pentru devotamentul arătat culorilor echipei de-a lungul carierei sale sportive.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-28T18:33:43.009959+00:00",
+      "data_afisaj": "28 decembrie 2026, 20:33"
+    },
+    {
+      "id": "2d402ea33815",
+      "titlu": "Clubul Hibernian a fost sancționat cu închiderea parțială a tribunelor din cauza comportamentului suporterilor",
+      "rezumat": "Gruparea scoțiană Hibernian a primit o sancțiune severă din partea autorităților fotbalistice, fiind obligată să închidă o secțiune a Tribunei Nordului pentru următoarele meciuri din campionat împotriva celor de la St Mirren și Motherwell. Decizia a fost luată ca urmare a utilizării repetate și neautorizate a materialelor pirotehnice de către suporteri în timpul partidelor disputate în prima ligă din Scoția.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-28T18:33:43.010626+00:00",
+      "data_afisaj": "28 decembrie 2026, 20:33"
+    },
     {
       "id": "b9b416dcc1a1",
       "titlu": "Bristol City a primit permisiunea să poarte discuții oficiale cu Aaron Ramsey",
@@ -522,39 +577,6 @@
       ],
       "data_publicare": "2026-12-21T22:52:33.188482+00:00",
       "data_afisaj": "22 decembrie 2026, 00:52"
-    },
-    {
-      "id": "3a90dd16b827",
-      "titlu": "Chelsea analizează posibilitatea readucerii a Australei Sam Kerr în luna ianuarie",
-      "rezumat": "Gruparea londoneză are în vedere un posibil transfer al atacantei Sam Kerr de la Gotham FC în perioada de mercato din iarnă. Jucătoarea australiană a petrecut șase sezoane și jumătate pline de trofee pe Stamford Bridge, devenind golghetera all-time a clubului alături de Fran Kirby, cu 156 de reușite. O eventuală revenire a sa ar reprezenta un impuls major pentru linia ofensivă a echipei în continuarea campionatului, deși negocierile cu actuala sa formație din Statele Unite ar putea implica o sumă considerabilă de transfer.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-21T17:35:08.816706+00:00",
-      "data_afisaj": "21 decembrie 2026, 19:35"
-    },
-    {
-      "id": "8ad3e17ac9c5",
-      "titlu": "Anthony Barry, pe lista scurtă a celor de la Ipswich Town pentru postul de manager",
-      "rezumat": "Secundul naționalei Angliei, Anthony Barry, se află printre tehnicienii vizați de Ipswich Town pentru preluarea conducerii tehnice. Clubul caută un înlocuitor după despărțirea de Gary O'Neil, care a fost demis din cauza rezultatelor slabe și a parcursului modest din Premier League. Conducerea clubului analizează mai multe variante pentru banca tehnică, dorind un antrenor capabil să redreseze echipa și să o scoată din zona locurilor retrogradabile până la finalul actualului sezon competițional intern.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-21T17:35:08.817951+00:00",
-      "data_afisaj": "21 decembrie 2026, 19:35"
-    },
-    {
-      "id": "78b7dfea71e1",
-      "titlu": "Președintele federației din India susține interesul jucătorilor britanici pentru națională",
-      "rezumat": "Praful Patel, președintele Federației Indiene de Fotbal, și-a exprimat susținerea totală față de intenția a cinci jucători britanici de origine indiană care evoluează în Anglia și care au trimis o solicitare oficială pentru a putea reprezenta echipa națională. Oficialul consideră că o astfel de adăugire de valoare ar putea ajuta semnificativ la dezvoltarea primei reprezentative. Această deschidere din partea conducerii fotbalistice deschide noi perspective pentru convocarea unor fotbaliști care activează în sistemul fotbalistic din Regatul Unit.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-21T17:35:08.819213+00:00",
-      "data_afisaj": "21 decembrie 2026, 19:35"
     }
   ]
 }
