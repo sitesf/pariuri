@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T21:12:31.739263+00:00",
-  "updated_at_afisaj": "27 decembrie 2026, 23:12",
+  "updated_at": "2026-12-28T17:33:16.353098+00:00",
+  "updated_at_afisaj": "28 decembrie 2026, 19:33",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -18,6 +18,39 @@
   },
   "numar_stiri": 46,
   "stiri": [
+    {
+      "id": "b9b416dcc1a1",
+      "titlu": "Bristol City a primit permisiunea să poarte discuții oficiale cu Aaron Ramsey",
+      "rezumat": "Conducerea clubului Bristol City a primit undă verde pentru a începe negocierile oficiale cu actualul tehnician de la Oxford United, Aaron Ramsey. Oficialii caută soluții pentru banca tehnică, iar Ramsey a devenit principalul favorit preia conducerea echipei în perioada următoare, clubul sperând să ajungă rapid la un acord final pentru a stabiliza situația sportivă și a îmbunătăți parcursul din campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-28T17:33:16.351887+00:00",
+      "data_afisaj": "28 decembrie 2026, 19:33"
+    },
+    {
+      "id": "856d9b3ee5b4",
+      "titlu": "Ipswich Town se află în discuții avansate cu Carlos Corberán pentru postul de antrenor principal",
+      "rezumat": "Gruparea Ipswich Town a intensificat căutările pentru un nou tehnician care să asigure salvarea de la retrogradare în Premier League și se află în negocieri avansate cu spaniolul Carlos Corberán. Fostul antrenor de la Valencia și West Bromwich Albion a devenit principala opțiune a conducerii, după ce discuțiile purtate anterior cu alți tehnicieni au eșuat. Oficialii speră să finalizeze numirea cât mai curând posibil pentru a redresa formația în a doua parte a sezonului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-28T17:33:16.352461+00:00",
+      "data_afisaj": "28 decembrie 2026, 19:33"
+    },
+    {
+      "id": "871ab42f7aa3",
+      "titlu": "Manchester United analizează posibilitatea de a-l vinde pe Amad Diallo în fereastra de transferuri",
+      "rezumat": "Oficialii clubului Manchester United sunt deschiși la ideea de a-l lăsa să plece pe Amad Diallo în perioada de mercato din ianuarie, dacă oferta va genera fondurile necesare pentru întărirea lotului. Antrenorul Mauricio Pochettino își dorește noi achiziții pentru a spori competitivitatea echipei, iar cedarea mijlocașului ar putea reprezenta o sursă importantă de finanțare pentru a corecta carențele sesizate în prima parte a actualului sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-28T17:33:16.353077+00:00",
+      "data_afisaj": "28 decembrie 2026, 19:33"
+    },
     {
       "id": "219d5641ab36",
       "titlu": "Crystal Palace a remizat pe teren propriu cu liderul Arsenal în Premier League",
@@ -522,41 +555,6 @@
       ],
       "data_publicare": "2026-12-21T17:35:08.819213+00:00",
       "data_afisaj": "21 decembrie 2026, 19:35"
-    },
-    {
-      "id": "8fe810cbe590",
-      "titlu": "Roberto Martínez a fost numit oficial selecționerul echipei naționale a Statelor Unite",
-      "rezumat": "Tehnicianul spaniol Roberto Martínez a preluat oficial conducerea tehnică a primei reprezentative a Statelor Unite, devenind noul selecționer al naționalei nord-americane. Fostul selecționer al Portugaliei și al Belgiei preia această responsabilitate după plecarea lui Mauricio Pochettino și își propune să aducă o mentalitate ofensivă, bazată pe curaj și asumarea riscurilor, pregătind echipa pentru provocările majore din perioada următoare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-21T16:42:11.725932+00:00",
-      "data_afisaj": "21 decembrie 2026, 18:42"
-    },
-    {
-      "id": "1e6890ff659b",
-      "titlu": "Tottenham Hotspur a ajuns la un acord pentru cedarea lui Richarlison la Trabzonspor",
-      "rezumat": "Clubul Tottenham Hotspur a acceptat oferta venită din partea formației turce Trabzonspor pentru transferul atacantului brazilian Richarlison. Valoarea tranzacției se ridică la aproximativ 10 milioane de lire sterline, mutarea urmând să se concretizeze în perioada de mercato din iarnă, în condițiile în care jucătorul caută mai multe minute de joc și o nouă provocare în carieră.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-21T16:42:11.726922+00:00",
-      "data_afisaj": "21 decembrie 2026, 18:42"
-    },
-    {
-      "id": "797e70da66ed",
-      "titlu": "Manchester United analizează variante importante de transfer pentru perioada de mercato din iarnă",
-      "rezumat": "Aflată într-o situație dificilă în clasamentul din Premier League, conducerea clubului Manchester United pregătește o campanie intensă de achiziții pentru luna ianuarie. Oficialii grupării de pe Old Trafford vizează transferul unui atacant central, al unui fundaș central și al unui fundaș stânga, dorind să întregească lotul pus la dispoziția antrenorului Mauricio Pochettino pentru a evita riscul retrogradării.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-21T16:42:11.727980+00:00",
-      "data_afisaj": "21 decembrie 2026, 18:42"
     }
   ]
 }
