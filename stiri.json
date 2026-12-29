@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T18:33:43.010644+00:00",
-  "updated_at_afisaj": "28 decembrie 2026, 20:33",
+  "updated_at": "2026-12-29T00:31:24.561035+00:00",
+  "updated_at_afisaj": "29 decembrie 2026, 02:31",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,19 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 48,
+  "numar_stiri": 46,
   "stiri": [
+    {
+      "id": "8605de5a5095",
+      "titlu": "Fulham analizează posibilitatea numirii lui Vítor Pereira pe banca tehnică",
+      "rezumat": "Conducerea clubului Fulham ia în calcul demiterea antrenorului Álvaro Arbeloa, aflat sub o presiune uriașă după o serie de nouă meciuri consecutive fără victorie în campionat. Tehnicianul spaniol riscă să își piardă funcția din cauza parcursului modest care a adus echipa în zona locurilor retrogradabile. În acest context, oficialii clubului londonez au identificat deja o soluție pentru banca tehnică, Vítor Pereira fiind considerat principalul favorit pentru preluarea echipei, datorită experienței sale anterioare în Premier League la conducerea altor formații engleze.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-29T00:31:24.560980+00:00",
+      "data_afisaj": "29 decembrie 2026, 02:31"
+    },
     {
       "id": "4129695fed97",
       "titlu": "Cristiano Ronaldo consideră că atingerea pragului de 1.000 de goluri ar depăși câștigarea Baloanei de Aur",
@@ -542,41 +553,6 @@
       ],
       "data_publicare": "2026-12-22T14:50:30.627249+00:00",
       "data_afisaj": "22 decembrie 2026, 16:50"
-    },
-    {
-      "id": "5fc6e579f93e",
-      "titlu": "Audierile în cazul procesului Manchester City s-au încheiat, decizia fiind așteptată în ianuarie",
-      "rezumat": "Audierea pentru apelul formulat de Manchester City împotriva deciziei comisiei independente privind încălcarea regulilor financiare din Premier League s-a încheiat oficial. Cazul a intrat în faza finală de analiză, iar verdictul și concluziile finale ale acestei spețe complexe sunt așteptate să fie făcute publice până la sfârșitul lunii ianuarie, reprezentând un moment extrem de important pentru sezonul actual al fotbalului englez și pentru stabilitatea administrativă a clubului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-21T22:52:33.186837+00:00",
-      "data_afisaj": "22 decembrie 2026, 00:52"
-    },
-    {
-      "id": "3c08561a6c0c",
-      "titlu": "Burnley a fost sancționată cu interdicție la transferuri din cauza depunerii târzii a bilanțului",
-      "rezumat": "Gruparea engleză Burnley se confruntă cu probleme administrative majore după ce a fost plasată oficial sub interdicție la transferuri. Măsura a fost luată de autoritățile competente ca urmare a nerespectării termenului limită pentru depunerea conturilor anuale financiare ale clubului. Această sancțiune vine într-un moment delicat pentru echipă, care va fi nevoită să își gestioneze lotul actual fără a putea efectua noi achiziții până la remedierea situației administrative.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-21T22:52:33.187672+00:00",
-      "data_afisaj": "22 decembrie 2026, 00:52"
-    },
-    {
-      "id": "d8fe71cb32c0",
-      "titlu": "Ollie Watkins respinge speculațiile privind o mutare la Manchester United și confirmă că este fericit la Al-Hilal",
-      "rezumat": "Atacantul englez Ollie Watkins a infirmat zvonurile care îl dădeau ca țintă principală a celor de la Manchester United pentru perioada de mercato din iarnă. Jucătorul a declarat public că se simte excelent și extrem de fericit la actuala sa echipă, Al-Hilal, din Saudi Pro League, punând capăt speculațiilor privind o revenire rapidă în Premier League. Această decizie reprezintă o lovitură importantă pentru planurile de întărire ale conducerii tehnice de pe Old Trafford.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-21T22:52:33.188482+00:00",
-      "data_afisaj": "22 decembrie 2026, 00:52"
     }
   ]
 }
