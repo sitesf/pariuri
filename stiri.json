@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T22:03:01.699935+00:00",
-  "updated_at_afisaj": "30 decembrie 2026, 00:03",
+  "updated_at": "2026-12-29T22:32:14.522572+00:00",
+  "updated_at_afisaj": "30 decembrie 2026, 00:32",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 48,
+  "numar_stiri": 50,
   "stiri": [
+    {
+      "id": "77853ab018e7",
+      "titlu": "Omar Marmoush a marcat pentru Tottenham, dar echipa a remizat cu Brighton",
+      "rezumat": "Atacantul Omar Marmoush a răspuns criticilor primite din partea managerului său, Roberto De Zerbi, reușind să înscrie pentru Tottenham în partida disputată pe teren propriu împotriva celor de la Brighton. Deși gazdele au început bine meciul din Premier League, nu au reușit să își mențină avantajul, consemnând în cele din urmă un rezultat de egalitate, 1-1. Oaspeții au egalat prin tânărul Charalampos Kostoulas, care a bifat astfel a zecea sa reușită din acest sezon în toate competițiile, menținându-și forma excelentă sub comanda tehnicianului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-29T22:32:14.521773+00:00",
+      "data_afisaj": "30 decembrie 2026, 00:32"
+    },
+    {
+      "id": "f3148c3cfd9f",
+      "titlu": "Manchester City nu reușește să se impună pe terenul celor de la Everton",
+      "rezumat": "Formația Manchester City a obținut doar o remiză albă în deplasarea din Premier League împotriva celor de la Everton, într-un moment dificil pentru trupa lui David Moyes. Gazdele au etalat o disciplină defensivă exemplară și o determinare mult îmbunătățită, reușind să stopeze ofensiva condusă de tehnicianul Enzo Maresca. Acest rezultat de egalitate nu ajută pe deplin niciuna dintre echipe în raport cu obiectivele lor imediate din campionat, însă le oferă celor de la Everton o gură de oxigen nesperată după o perioadă extrem de tensionată și rezultate nefavorabile.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-29T22:32:14.522549+00:00",
+      "data_afisaj": "30 decembrie 2026, 00:32"
+    },
     {
       "id": "bdb807f17a72",
       "titlu": "Leeds United a surclasat-o pe Hull City și a urcat pe loc de top patru în Premier League",
