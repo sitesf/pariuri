@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T16:13:48.332392+00:00",
-  "updated_at_afisaj": "29 decembrie 2026, 18:13",
+  "updated_at": "2026-12-29T22:03:01.699935+00:00",
+  "updated_at_afisaj": "30 decembrie 2026, 00:03",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 51,
+  "numar_stiri": 48,
   "stiri": [
+    {
+      "id": "bdb807f17a72",
+      "titlu": "Leeds United a surclasat-o pe Hull City și a urcat pe loc de top patru în Premier League",
+      "rezumat": "Formația Leeds United a reușit o victorie categorică, scor 5-0, în deplasarea din derby-ul de pe terenul celor de la Hull City. Prin acest succes răsunător obținut în runda din campionatul englez, oaspeții au pus capăt parcursului fără eșec al adversarilor pe teren propriu și au reușit să urce pe poziția a patra în clasamentul provizoriu, confirmând forma excelentă din ultima perioadă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-29T22:03:01.699493+00:00",
+      "data_afisaj": "30 decembrie 2026, 00:03"
+    },
     {
       "id": "8ff5bbb1def7",
       "titlu": "'Greșeală să tăcem' - Fofana își cere scuze suporterilor lui Chelsea",
@@ -566,54 +578,6 @@
       ],
       "data_publicare": "2026-12-23T14:41:35.871645+00:00",
       "data_afisaj": "23 decembrie 2026, 16:41"
-    },
-    {
-      "id": "f84b3cea83a4",
-      "titlu": "Luis Rubiales a pierdut apelul în cazul condamnării pentru agresiune sexuală",
-      "rezumat": "Curtea Supremă din Spania a menținut decizia de condamnare a fostului președinte al federației de fotbal, Luis Rubiales, pentru agresiune sexuală. Hotărârea vine în urma incidentului petrecut după finala Cupei Mondiale feminine din august 2023, când acesta a sărutat-o pe jucătoarea Jennifer Hermoso fără consimțământul acesteia. Instanța supremă a respins apelul formulat de acesta împotriva deciziei inițiale pronunțate anterior, confirmând caracterul penal al faptei și stabilind că libertatea de decizie a sportivei a fost compromisă în acel moment.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-22T21:45:46.088376+00:00",
-      "data_afisaj": "22 decembrie 2026, 23:45"
-    },
-    {
-      "id": "b9e951438ed2",
-      "titlu": "Jude Bellingham a primit titlul de cetățean de onoare al orașului Dudley",
-      "rezumat": "Mijlocașul englez Jude Bellingham a fost onorat în cadrul unei ceremonii emoționante organizate la Muzeul Living din Black Country, fiindu-i acordată cetățenia de onoare a districtului Dudley. Jucătorul în vârstă de 23 de ani, originar din apropiere de Stourbridge, a participat la eveniment alături de familia sa, părinții și bunica sa. Reprezentanții locali au subliniat contribuția și importanța sportivului pentru comunitate, marcând astfel un moment deosebit în cariera internaționalului englez.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-22T21:45:46.089453+00:00",
-      "data_afisaj": "22 decembrie 2026, 23:45"
-    },
-    {
-      "id": "d8ab8c498100",
-      "titlu": "Manchester United analizează posibilitatea transferului atacantului Ivan Toney",
-      "rezumat": "Gruparea Manchester United ia serios în considerare un transfer pentru atacantul englez Ivan Toney în perioada de mercato din ianuarie. Oficialii clubului analizează mai multe opțiuni pentru a întări compartimentul ofensiv în a doua parte a sezonului, iar Toney se află pe lista scurtă a echipei de pe Old Trafford, conform informațiilor venite din presa britanică.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-22T21:16:31.384853+00:00",
-      "data_afisaj": "22 decembrie 2026, 23:16"
-    },
-    {
-      "id": "2effe2e10d08",
-      "titlu": "Șase membri ai echipei medicale a lui Diego Maradona au fost găsiți vinovați",
-      "rezumat": "Un tribunal a stabilit că șase membri ai staff-ului medical care l-au îngrijit pe Diego Maradona sunt vinovați de contribuție la decesul legendarului fotbalist argentinian. Decizia vine în urma investigațiilor ample desfășurate după moartea fostului decar al naționalei Argentinei, survenită în timp ce acesta se recupera acasă în urma unei intervenții chirurgicale pe creier pentru îndepărtarea unui cheag de sânge.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-22T21:16:31.385637+00:00",
-      "data_afisaj": "22 decembrie 2026, 23:16"
     }
   ]
 }
