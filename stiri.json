@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T00:49:54.518429+00:00",
-  "updated_at_afisaj": "29 decembrie 2026, 02:49",
+  "updated_at": "2026-12-29T15:39:24.309805+00:00",
+  "updated_at_afisaj": "29 decembrie 2026, 17:39",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,33 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 48,
+  "numar_stiri": 46,
   "stiri": [
+    {
+      "id": "cdb799f05d55",
+      "titlu": "Wesley Fofana își cere scuze suporterilor lui Chelsea după un interviu controversat",
+      "rezumat": "Fundașul central al echipei Chelsea, Wesley Fofana, și-a exprimat public regretul față de suporterii clubului londonez. Acesta a recunoscut că a comis o eroare majoră alegând să păstreze tăcerea în perioada de după un interviu controversat acordat unui creator de conținut online luna trecută. Fotbalistul francez a dorit astfel să detensioneze situația și să remedieze relația cu fanii grupării de pe Stamford Bridge, subliniind importanța comunicării transparente în cadrul echipei.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-29T15:39:24.308895+00:00",
+      "data_afisaj": "29 decembrie 2026, 17:39"
+    },
+    {
+      "id": "7c2cc6245fe6",
+      "titlu": "Mauricio Pochettino critică scandalul legat de interdicția lui Folarin Balogun la Cupa Mondială",
+      "rezumat": "Fostul selecționer al naționalei Statelor Unite, Mauricio Pochettino, consideră că scandalul generat de anularea suspendării lui Folarin Balogun pentru Cupa Mondială a afectat negativ parcursul echipei sale. Potrivit tehnicianului argentinian, această polemică prelungită a creat un mediu nefavorabil și a avut un impact direct și major asupra eliminării premature a reprezentativei americane de la turneul final, distragând atenția de la obiectivele sportive stabilite inițial.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-29T15:39:24.309779+00:00",
+      "data_afisaj": "29 decembrie 2026, 17:39"
+    },
     {
       "id": "197cb6836185",
       "titlu": "Sezonul din Premier League analizat de specialiști",
@@ -531,51 +556,6 @@
       ],
       "data_publicare": "2026-12-22T21:16:31.385637+00:00",
       "data_afisaj": "22 decembrie 2026, 23:16"
-    },
-    {
-      "id": "d1229a55bf7a",
-      "titlu": "Aston Villa s-a impus pe terenul celor de la Chelsea",
-      "rezumat": "Formația Aston Villa a obținut o victorie importantă în deplasare, scor 2-0, în partida disputată împotriva celor de la Chelsea pe Stamford Bridge. În ciuda faptului că au evoluat în inferioritate numerică, oaspeții s-au impus grație unei evoluții excelente și a reușitelor semnate de tânărul brazilian Alysson. În urma acestui rezultat pozitiv, trupa lui Unai Emery își continuă seria parcursului foarte bun din Premier League, în timp ce Chelsea rămâne la mijlocul clasamentului, tehnicianul Xabi Alonso exprimându-și nemulțumirea față de erorile defensive comise de propriii jucători pe parcursul primei reprize a confruntării.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-22T15:33:56.753746+00:00",
-      "data_afisaj": "22 decembrie 2026, 17:33"
-    },
-    {
-      "id": "63d7cfa7a71b",
-      "titlu": "Southampton a fost sancționată de Federația Engleză de Fotbal",
-      "rezumat": "Clubul Southampton a primit o amendă în valoare de 80.000 de lire sterline din partea Federației Engleze de Fotbal, în urma comportamentului considerat inflamator manifestat în cadrul partidei disputate luna trecută împotriva celor de la Middlesbrough. Forul conducător a analizat incidentele de la respectivul meci și a decis aplicarea acestei sancțiuni financiare, subliniind necesitatea menținerii unui climat sportiv corespunzător pe teren și în afara acestuia. Decizia vine ca un avertisment pentru toate echipele din competițiile engleze.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-22T14:50:30.625767+00:00",
-      "data_afisaj": "22 decembrie 2026, 16:50"
-    },
-    {
-      "id": "a81a6e2e1ddf",
-      "titlu": "Neymar și-a prelungit contractul cu gruparea braziliană Santos",
-      "rezumat": "Atacantul brazilian Neymar a pus capăt speculațiilor referitoare la viitorul său profesional prin semnarea unei prelungiri a contractului cu Santos. Noua înțelegere va menține jucătorul la clubul din Brazilia până în luna decembrie a anului 2027. Această decizie vine după o perioadă marcată de numeroase zvonuri privind o posibilă plecare a fotbalistului, dar noul angajament confirmă angajamentul său față de formația la care și-a început cariera, oferind stabilitate atât clubului, cât și suporterilor.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-22T14:50:30.626523+00:00",
-      "data_afisaj": "22 decembrie 2026, 16:50"
-    },
-    {
-      "id": "5baa2679e4a8",
-      "titlu": "Lauren Davidson se va transfera la Tottenham Hotspur în luna ianuarie",
-      "rezumat": "Atacantul reprezentativei Scoției, Lauren Davidson, urmează să facă pasul către Premier League, fiind stabilit un acord pentru transferul său la Tottenham Hotspur în fereastra de transferuri din iarnă. Jucătoarea se va alătura echipei londoneze după ce a evoluat anterior pentru campioana Norvegiei, SK Brann. Această mutare reprezintă o întărire importantă a lotului pentru formația din capitala Angliei, care speră ca experiența și calitățile ofensive ale sportivei să aducă un plus de valoare în sezonul actual.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-22T14:50:30.627249+00:00",
-      "data_afisaj": "22 decembrie 2026, 16:50"
     }
   ]
 }
