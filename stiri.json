@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T15:39:24.309805+00:00",
-  "updated_at_afisaj": "29 decembrie 2026, 17:39",
+  "updated_at": "2026-12-29T16:13:48.332392+00:00",
+  "updated_at_afisaj": "29 decembrie 2026, 18:13",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,66 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 46,
+  "numar_stiri": 51,
   "stiri": [
+    {
+      "id": "8ff5bbb1def7",
+      "titlu": "'Greșeală să tăcem' - Fofana își cere scuze suporterilor lui Chelsea",
+      "rezumat": "Fundașul lui Chelsea, Wesley Fofana, își cere scuze suporterilor, spunând că a fost o „greșeală să tacă” în urma unui interviu controversat acordat unui YouTuber luna trecută.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-29T16:13:46.910265+00:00",
+      "data_afisaj": "29 decembrie 2026, 18:13"
+    },
+    {
+      "id": "ef7000e8a495",
+      "titlu": "Scandalul legat de suspendarea lui Balogun la Cupa Mondială s-a întors împotriva SUA - Pochettino",
+      "rezumat": "Fostul selecționer al SUA, Mauricio Pochettino, spune că scandalul care a dus la anularea suspendării lui Folarin Balogun la Cupa Mondială a avut un impact major asupra eliminării echipei sale din competiție.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-29T16:13:46.910978+00:00",
+      "data_afisaj": "29 decembrie 2026, 18:13"
+    },
+    {
+      "id": "6f47cfbe5b76",
+      "titlu": "Potențialele transferuri de atacanți care ar putea salva sezonul unui club",
+      "rezumat": "BBC Sport analizează câțiva dintre atacanții care ar putea fi disponibili în această lună ianuarie.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-29T16:13:46.911572+00:00",
+      "data_afisaj": "29 decembrie 2026, 18:13"
+    },
+    {
+      "id": "34c897e29427",
+      "titlu": "Pogba le cere legendelor să înceteze să mai „ucidă” Manchester United în mass-media",
+      "rezumat": "Fostul mijlocaș al lui Manchester United, Paul Pogba, le cere foștilor jucători să înceteze să mai „ucidă” lotul actual în mass-media, pe fondul dificultăților clubului din acest sezon.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-29T16:13:46.912184+00:00",
+      "data_afisaj": "29 decembrie 2026, 18:13"
+    },
+    {
+      "id": "e4c74476394e",
+      "titlu": "Tineret, plecări și o problemă în partea stângă - dilemele lui Arsenal pe piața transferurilor",
+      "rezumat": "BBC Sport analizează circumstanțele care ar putea dicta activitatea de transfer a lui Arsenal luna viitoare și în ferestrele de transfer viitoare.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-29T16:13:46.912812+00:00",
+      "data_afisaj": "29 decembrie 2026, 18:13"
+    },
     {
       "id": "cdb799f05d55",
       "titlu": "Wesley Fofana își cere scuze suporterilor lui Chelsea după un interviu controversat",
