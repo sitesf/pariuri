@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:53:40.126418+00:00",
-  "updated_at_afisaj": "30 decembrie 2026, 23:53",
+  "updated_at": "2026-12-30T22:36:26.372515+00:00",
+  "updated_at_afisaj": "31 decembrie 2026, 00:36",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,56 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 50,
+  "numar_stiri": 54,
   "stiri": [
+    {
+      "id": "939b72720b69",
+      "titlu": "Liverpool a învins-o pe Aston Villa după o revenire spectaculoasă în Premier League",
+      "rezumat": "Liverpool a reușit o victorie categorică, scor 5-2, în deplasarea de la Aston Villa, după ce gazdele au condus inițial cu două goluri. Partida disputată pe Villa Park a pus capăt unei serii impresionante de 13 meciuri fără înfrângere pentru echipa gazdă. Formația oaspete a profitat și de faptul că adversarii au evoluat în inferioritate numerică, reușind o revenire de proporții care a entuziasmat suporterii și a demonstrat puterea ofensivă a lotului condus de tehnician.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-30T22:36:26.370432+00:00",
+      "data_afisaj": "31 decembrie 2026, 00:36"
+    },
+    {
+      "id": "3025683bd198",
+      "titlu": "Manchester United a trecut de Sunderland și a legat două victorii consecutive",
+      "rezumat": "Manchester United a încheiat anul cu un succes clar, scor 2-0, în fața celor de la Sunderland, urcând până pe locul 15 în clasamentul din Premier League. Echipa antrenată de Mauricio Pochettino a controlat jocul, golurile fiind semnate de Marcus Rashford și Bruno Fernandes, deși acesta din urmă a ratat și un penalty. Aceasta este prima serie de două victorii consecutive în campionat obținută de formația de pe Old Trafford în actualul sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-30T22:36:26.371140+00:00",
+      "data_afisaj": "31 decembrie 2026, 00:36"
+    },
+    {
+      "id": "8d785ca7448c",
+      "titlu": "Chelsea s-a impus categoric în deplasarea de la Ipswich Town",
+      "rezumat": "Chelsea a încheiat luna decembrie cu o evoluție foarte solidă, obținând o victorie clară cu scorul de 4-0 pe terenul celor de la Ipswich Town. Formația londoneză a controlat autoritar partida de pe Portman Road împotriva echipei aflate în subsolul clasamentului, confirmând forma bună din ultima perioadă. Prin acest rezultat obținut în runda din Premier League, grupare albastră își consolidează poziția în fruntea ierarhiei și continuă lupta pentru obiectivele stabilite în acest sezon.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-30T22:36:26.371784+00:00",
+      "data_afisaj": "31 decembrie 2026, 00:36"
+    },
+    {
+      "id": "b1c2e345d5b0",
+      "titlu": "Bournemouth a învins-o pe Crystal Palace și adâncește criza adversarei",
+      "rezumat": "Crystal Palace a înregistrat o nouă înfrângere dureroasă, de data aceasta pe teren propriu în fața celor de la Bournemouth, scor 0-2, rezultat care o adâncește în zona locurilor retrogradabile din Premier League. Golurile marcate de David Brooks și Justin Kluivert au asigurat prima victorie în ultimele opt meciuri pentru oaspeți. Eșecul sporește presiunea asupra conducerii tehnice a gazdelor, care nu reușesc să găsească soluțiile necesare pentru a ieși din pasa proastă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football",
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-30T22:36:26.372496+00:00",
+      "data_afisaj": "31 decembrie 2026, 00:36"
+    },
     {
       "id": "dd818e7f07dc",
       "titlu": "Mikel Arteta subliniază importanţa utilizării tânărului Max Dowman la Arsenal",
