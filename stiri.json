@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T22:32:14.522572+00:00",
-  "updated_at_afisaj": "30 decembrie 2026, 00:32",
+  "updated_at": "2026-12-30T14:55:32.098001+00:00",
+  "updated_at_afisaj": "30 decembrie 2026, 16:55",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,55 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 50,
+  "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "bcd7f33b2f97",
+      "titlu": "Tragedie în Brazilia: Portarul de la Santos, Diógenes, a murit într-un accident nautic alături de fiul său",
+      "rezumat": "Portarul formației braziliene Santos, Diógenes Vinicius da Silva, în vârstă de 25 de ani, și-a pierdut viața într-un grav accident nautic petrecut în largul coastelor statului Rio de Janeiro, în apropierea stațiunii Búzios. În urma tragicului eveniment și-au mai pierdut viața fiul său în vârstă de 11 luni, Miguel Vinicius, bunica maternă și bona copilului. Atât clubul Santos, cât și autoritățile locale au confirmat decesul fotbalistului, care reușise recent să devină titular între the posturile echipe sud-americane, trimițând clubul și lumea fotbalului în doliu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-30T14:55:32.096253+00:00",
+      "data_afisaj": "30 decembrie 2026, 16:55"
+    },
+    {
+      "id": "513697128f51",
+      "titlu": "David Moyes avertizează fanii lui Everton pe fondul nemulțumirilor legate de parcursul echipei",
+      "rezumat": "Managerul echipei Everton, David Moyes, le-a transmis un avertisment ferm suporterilor grupării din Premier League, cerându-le să fie atenți la ceea ce își doresc, după ce aceștia și-au manifestat deschis frustrarea față de rezultatele slabe obținute în ultima perioadă. Tehnicianul încearcă să stabilizeze situația sportivă a clubului și subliniază importanța unității în rândul fanilor și al conducerii, în timp ce echipa încearcă să scape de zona periculoasă a clasamentului și să revină la o formă constantă care să aducă rezultate pozitive.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-30T14:55:32.096856+00:00",
+      "data_afisaj": "30 decembrie 2026, 16:55"
+    },
+    {
+      "id": "4ce0cb9202df",
+      "titlu": "Malky Mackay a părăsit conducerea celor de la Hibernian pe fondul unei restructurări a clubului",
+      "rezumat": "Malky Mackay s-a despărțit oficial de funcția de director sportiv pe care o deținea la clubul scoțian Hibernian. Președintele grupării, Ian Gordon, a declarat că decizia vine ca urmare a necesității de a răspunde nemulțumirilor venite din partea suporterilor și a demarării unui proces amplu de restructurare la nivelul departamentului de scouting și recrutare. Clubul din Edinburgh speră ca această schimbare radicală să aducă un plus de eficiență în perioada de transferuri care urmează și să îmbunătățească performanțele echipei pe teren.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-30T14:55:32.097426+00:00",
+      "data_afisaj": "30 decembrie 2026, 16:55"
+    },
+    {
+      "id": "6e66f9621463",
+      "titlu": "Plângere oficială depusă la FIFA împotriva scandărilor rasiste de la meciul Beitar Jerusalem",
+      "rezumat": "Parlamentari arabi israelieni au înaintat o plângere oficială către federația internațională de fotbal, FIFA, cerând o anchetă riguroasă după ce partida dintre Beitar Jerusalem și Bnei Sakhnin a fost marcată de scandări rasiste și afișarea unor elemente provocatoare în tribune. Formația din Ierusalim are un istoric cunoscut legat de incidente similare, iar lipsa unor măsuri drastice luate anterior de federația națională a determinat sesizarea forului mondial pentru a sancționa derapajele comportamentale ale suporterilor.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-30T14:55:32.097986+00:00",
+      "data_afisaj": "30 decembrie 2026, 16:55"
+    },
     {
       "id": "77853ab018e7",
       "titlu": "Omar Marmoush a marcat pentru Tottenham, dar echipa a remizat cu Brighton",
@@ -579,29 +626,6 @@
       ],
       "data_publicare": "2026-12-23T15:30:50.473432+00:00",
       "data_afisaj": "23 decembrie 2026, 17:30"
-    },
-    {
-      "id": "e76c5fcc7a82",
-      "titlu": "Enzo Maresca îi acordă în continuare susținere portarului Gianluigi Donnarumma",
-      "rezumat": "Antrenorul formației Manchester City, Enzo Maresca, a reiterat sprijinul său pentru portarul Gianluigi Donnarumma în urma unor ezitări recente din meciuri. Tehnicianul italian a subliniat că are încredere deplină în titularul postului și a precizat că rezerva sa, Geronimo Rulli, dispune de calitățile necesare pentru a evolua la un nivel ridicat ori de câte ori este nevoie pe teren.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-23T14:41:35.870844+00:00",
-      "data_afisaj": "23 decembrie 2026, 16:41"
-    },
-    {
-      "id": "fdb4544382af",
-      "titlu": "Nico O'Reilly și-a prelungit înțelegerea contractuală cu Manchester City",
-      "rezumat": "Nico O'Reilly a devenit primul jucător din lotul lui Manchester City care semnează o prelungire a contractului de la momentul în care clubul a fost găsit vinovat de încălcarea regulilor financiare din Premier League. Această mișcare vine într-un moment delicat pentru gruparea engleză, în timp ce clubul așteaptă verdictul oficial referitor la apelul depus împotriva sancțiunilor primite din partea ligii.",
-      "categorie": "Fotbal",
-      "surse": [
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-23T14:41:35.871645+00:00",
-      "data_afisaj": "23 decembrie 2026, 16:41"
     }
   ]
 }
