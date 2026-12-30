@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:55:32.098001+00:00",
-  "updated_at_afisaj": "30 decembrie 2026, 16:55",
+  "updated_at": "2026-12-30T15:46:16.180122+00:00",
+  "updated_at_afisaj": "30 decembrie 2026, 17:46",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -18,6 +18,39 @@
   },
   "numar_stiri": 52,
   "stiri": [
+    {
+      "id": "dd818e7f07dc",
+      "titlu": "Mikel Arteta subliniază importanţa utilizării tânărului Max Dowman la Arsenal",
+      "rezumat": "Managerul formației Arsenal, Mikel Arteta, a declarat că mijlocașul teenager Max Dowman dispune de un talent deosebit de care echipa are mare nevoie în lupta continuă pentru menținerea trofeului și a poziției de frunte în Premier League. Tehnicianul spaniol consideră că integrarea treptată a tinerilor jucători de perspectivă este esențială pentru a face față ritmului solicitant din campionatul englez pe parcursul întregului sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-30T15:46:16.178987+00:00",
+      "data_afisaj": "30 decembrie 2026, 17:46"
+    },
+    {
+      "id": "02738589eb99",
+      "titlu": "Dougie Freedman a părăsit clubul Diriyah pe fondul zvonurilor legate de o revenire în Premier League",
+      "rezumat": "Dougie Freedman a decis să se despartă de formația sa din Arabia Saudită, Diriyah, alimentând speculațiile din mass-media internațională referitoare la o posibilă revenire a sa în fotbalul englez din Premier League. Plecarea oficială a fost confirmată recent, iar presa de specialitate analizează posibilele destinații pentru viitorul său profesional, în contextul schimbărilor frecvente de pe băncile tehnice din Regatul Unit.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-30T15:46:16.179596+00:00",
+      "data_afisaj": "30 decembrie 2026, 17:46"
+    },
+    {
+      "id": "378b56a5aae9",
+      "titlu": "Xavier Mbuyamba își reconstruiește cariera în Austria la LASK",
+      "rezumat": "Fundașul olandez Xavier Mbuyamba, catalogat în trecut drept viitorul Virgil van Dijk, încearcă să își revigoreze cariera fotbalistică la echipa LASK, după ce a trecut prin perioade dificile și momente de restriște la cluburi de renume precum Barcelona și Chelsea. Jucătorul speră ca noua etapă din campionatul austriac să îi ofere constanța necesară pentru a atinge potențialul maxim anticipat de specialiști în primii ani ai ascensiunii sale.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-30T15:46:16.180110+00:00",
+      "data_afisaj": "30 decembrie 2026, 17:46"
+    },
     {
       "id": "bcd7f33b2f97",
       "titlu": "Tragedie în Brazilia: Portarul de la Santos, Diógenes, a murit într-un accident nautic alături de fiul său",
@@ -591,41 +624,6 @@
       ],
       "data_publicare": "2026-12-23T21:44:51.787193+00:00",
       "data_afisaj": "23 decembrie 2026, 23:44"
-    },
-    {
-      "id": "a22a74cf5f54",
-      "titlu": "Sam Kerr revine la Chelsea după doar șase luni petrecute în SUA",
-      "rezumat": "Atacantul australian Sam Kerr se va întoarce la Chelsea din luna ianuarie, semnând un contract valabil pe trei ani și jumătate cu formația londoneză. Decizia vine la doar o jumătate de an după despărțirea inițială și transferul la echipa americana Gotham FC. Această mutare reprezintă o întărire semnificativă pentru compartimentul ofensiv al clubului din Superliga feminină, gruparea engleză reușind să readucă în lot una dintre cele mai importante și eficiente jucătoare din istoria recentă a echipei.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-23T15:30:50.471532+00:00",
-      "data_afisaj": "23 decembrie 2026, 17:30"
-    },
-    {
-      "id": "4e0e947d6b8a",
-      "titlu": "Lazio a cucerit Supercupa Italiei după un parcurs impresionant sub comanda lui Gennaro Gattuso",
-      "rezumat": "Formația italiană Lazio a reușit o performanță notabilă câștigând Supercupa Italiei, la câteva luni după un start modest de sezon care ridicase semne de întrebare privind viitorul băncii tehnice. Victoria obținută în fața celor de la Inter Milan demonstrează transformarea radicală a echipei de la preluarea conducerii de către Gennaro Gattuso. Succesul aduce un plus uriaș de moral clubului din Serie A și confirmă redresarea completă a grupării biancoceleste în competițiile interne.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-23T15:30:50.472566+00:00",
-      "data_afisaj": "23 decembrie 2026, 17:30"
-    },
-    {
-      "id": "260432bcee75",
-      "titlu": "Fostul internațional olandez Quincy Promes a fost condamnat la opt ani de închisoare",
-      "rezumat": "Un tribunal olandez de apel l-a condamnat definitiv pe fostul mijlocaș Quincy Promes la opt ani de detenție pentru implicare directă într-o rețea de trafic internațional de cocaină și pentru agresiune fizică asupra unui membru al familiei. Fostul jucător al echipei naționale și al celor de la Ajax Amsterdam fusese anterior investigat și găsit vinovat în lipsă pentru transportul unor cantități importante de substanțe interzise venite din America de Sud. Decizia instanței închide un capitol controversat legat de problemele extraspoturtive ale sportivului.",
-      "categorie": "Fotbal",
-      "surse": [
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-23T15:30:50.473432+00:00",
-      "data_afisaj": "23 decembrie 2026, 17:30"
     }
   ]
 }
