@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T22:36:26.372515+00:00",
-  "updated_at_afisaj": "31 decembrie 2026, 00:36",
+  "updated_at": "2026-12-31T15:07:16.000203+00:00",
+  "updated_at_afisaj": "31 decembrie 2026, 17:07",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,44 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 54,
+  "numar_stiri": 53,
   "stiri": [
+    {
+      "id": "09062c19860f",
+      "titlu": "Max Dowman a semnat primul său contract profesional cu Arsenal",
+      "rezumat": "Tânărul mijlocaș Max Dowman și-a asigurat viitorul pe termen lung la Arsenal prin semnarea primului său contract profesional cu clubul londonez. Înțelegerea recent parafată este valabilă până în vara anului 2029. Această mutare confirmă încrederea conducerii și a staffului tehnic în potențialul uriaș al jucătorului de perspectivă, considerat unul dintre cele mai importante produse recente ale Academiei tunarilor, urmând să fie integrat treptat în planurile primei echipe pe măsură ce se dezvoltă sportiv.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-31T15:07:15.998744+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:07"
+    },
+    {
+      "id": "04322f1f9286",
+      "titlu": "Daniel Farke a semnat prelungirea contractului cu Leeds United până în 2029",
+      "rezumat": "Tehnicianul german Daniel Farke și-a prelungit angajamentul cu Leeds United, stabilindu-și viitorul pe Elland Road tot până în anul 2029. Decizia vine ca o recunoaștere a parcursului solid avut de formație sub comanda sa și a stabilității aduse la nivelul băncii tehnice. Conducerea clubului a dorit să recompenseze munca depusă de antrenor și să asigure continuitate în proiectul sportiv pe termen mediu și lung, pe măsură ce echipa luptă pentru obiective importante în fotbalul englez.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-31T15:07:15.999493+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:07"
+    },
+    {
+      "id": "e45701976d22",
+      "titlu": "FCSB a anunțat oficial despărțirea de fundașul Risto Radunovic",
+      "rezumat": "Gruparea campionă a României, FCSB, a confirmat oficial încheierea colaborării cu fundașul stânga Risto Radunovic. Jucătorul muntenegrean a reprezentat o piesă de bază în angrenajul echipei în ultimele sezoane, având contribuții esențiale la succesele interne ale formației roș-albastre. Plecarea sa marchează un moment important pentru strategia clubului în perioada de mercato, obligând conducerea tehnică și administrativă să găsească rapid o soluție viabilă pentru acoperirea postului lăsat liber în defensivă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-31T15:07:16.000182+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:07"
+    },
     {
       "id": "939b72720b69",
       "titlu": "Liverpool a învins-o pe Aston Villa după o revenire spectaculoasă în Premier League",
@@ -599,56 +635,6 @@
       ],
       "data_publicare": "2026-12-25T14:34:28.041789+00:00",
       "data_afisaj": "25 decembrie 2026, 16:34"
-    },
-    {
-      "id": "5348141af9b7",
-      "titlu": "Anthony Barry va rămâne la naționala Angliei după ce discuțiile cu Ipswich Town au eșuat",
-      "rezumat": "Anthony Barry va continua să ocupe funcția de antrenor secund al echipei naționale a Angliei, după ce tratativele purtate pentru preluarea postului de tehnician principal la Ipswich Town s-au încheiat fără un acord. Oficialii clubului englez au decis să renunțe la această variantă și să se orienteze către alte opțiuni pentru banca tehnică, în contextul în care căutările continuă în perioada următoare pentru găsirea unui nou manager potrivit.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-24T14:41:48.900001+00:00",
-      "data_afisaj": "24 decembrie 2026, 16:41"
-    },
-    {
-      "id": "8b11a8b1799f",
-      "titlu": "Jon Dahl Tomasson a fost numit antrenor principal la Norwich City",
-      "rezumat": "Clubul Norwich City l-a numit oficial pe Jon Dahl Tomasson în funcția de antrenor principal. Această decizie a fost luată în absența lui Philippe Clement, care urmează în prezent un tratament medical de specialitate. Conducerea clubului speră ca experiența noului tehnician să aducă stabilitate și rezultate pozitive pentru echipă în continuarea sezonului competițional din Championship.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-24T14:41:48.900558+00:00",
-      "data_afisaj": "24 decembrie 2026, 16:41"
-    },
-    {
-      "id": "7bd5035e0aaa",
-      "titlu": "Atacantul Richarlison se va transfera la Trabzonspor într-o tranzacție de 10 milioane de lire sterline",
-      "rezumat": "Atacantul brazilian Richarlison este pregătit să plece de la Tottenham Hotspur pentru a se alătura formației turce Trabzonspor. Înțelegerea dintre cele două cluburi a fost stabilită la suma de zece milioane de lire sterline, iar mutarea urmează să fie oficializată la data de 1 ianuarie, odată cu deschiderea perioadei de transferuri din iarnă.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "Sky Sports Football"
-      ],
-      "data_publicare": "2026-12-24T14:41:48.901138+00:00",
-      "data_afisaj": "24 decembrie 2026, 16:41"
-    },
-    {
-      "id": "8cea7a2100a6",
-      "titlu": "Fostul portar Russell Hoult, erou al celor de la West Bromwich Albion, s-a stins din viață la 54 de ani",
-      "rezumat": "Comunitatea fotbalistică din Anglia este în doliu după ce clubul West Bromwich Albion a confirmat decesul fostului portar Russell Hoult la vârsta de 54 de ani. Acesta rămâne o figură emblematică în istoria clubului, fiind unul dintre jucătorii de bază care au contribuit decisiv la salvarea miraculoasă de la retrogradare în sezonul cunoscut sub denumirea de marea evadare.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-24T14:41:48.901796+00:00",
-      "data_afisaj": "24 decembrie 2026, 16:41"
     }
   ]
 }
