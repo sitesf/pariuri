@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:59:14.195227+00:00",
-  "updated_at_afisaj": "31 decembrie 2026, 17:59",
+  "updated_at": "2026-12-31T21:44:43.215917+00:00",
+  "updated_at_afisaj": "31 decembrie 2026, 23:44",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,32 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 58,
+  "numar_stiri": 60,
   "stiri": [
+    {
+      "id": "6e218fc2b5fd",
+      "titlu": "Real Madrid a ajuns la un acord pentru transferul lui JJ Gabriel de la Manchester United",
+      "rezumat": "Clubul Real Madrid a finalizat înțelegerea pentru transferul tânărului atacant JJ Gabriel de la Manchester United, jucătorul de 16 ani urmând să semneze un contract valabil pe trei ani și să se alăture academiei grupării spaniole. Manchester United va primi o sumă compensatorie stabilită peste reglementările FIFA, tranzacția incluzând și o clauză de procent dintr-un viitor transfer. Jucătorul pusese capăt legăturilor cu clubul englez încă din luna septembrie, forțând practic această plecare spre La Liga.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-31T21:44:43.215283+00:00",
+      "data_afisaj": "31 decembrie 2026, 23:44"
+    },
+    {
+      "id": "b6db03627e5d",
+      "titlu": "Everton a făcut o ofertă oficială pentru atragerea atacantului Roberto Fernández de la Espanyol",
+      "rezumat": "Gruparea Everton a demarat formalitățile pentru transferul atacantului Roberto Fernández de la Espanyol, după ce a activat clauza de reziliere a spaniolului în valoare de aproximativ 29 de milioane de lire sterline. Clubul din Premier League a primit permisiunea oficială de a discuta termenii contractuali cu jucătorul în vârstă de 24 de ani, care a avut evoluții apreciate în acest sezon. Mutarea este urgentată de conducerea clubului englez deoarece valoarea clauzei urmează să crească semnificativ la mijlocul lunii ianuarie.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-31T21:44:43.215889+00:00",
+      "data_afisaj": "31 decembrie 2026, 23:44"
+    },
     {
       "id": "6b3eaa7cf89a",
       "titlu": "Comisia Premier League a stabilit că penalty-ul acordat lui Manchester United împotriva lui Arsenal a fost o eroare",
