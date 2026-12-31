@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:07:16.000203+00:00",
-  "updated_at_afisaj": "31 decembrie 2026, 17:07",
+  "updated_at": "2026-12-31T15:59:14.195227+00:00",
+  "updated_at_afisaj": "31 decembrie 2026, 17:59",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,63 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 53,
+  "numar_stiri": 58,
   "stiri": [
+    {
+      "id": "6b3eaa7cf89a",
+      "titlu": "Comisia Premier League a stabilit că penalty-ul acordat lui Manchester United împotriva lui Arsenal a fost o eroare",
+      "rezumat": "Comisia pentru Incidente Majore din Premier League a stabilit prin analiză oficială că penalty-ul acordat celor de la Manchester United în meciul pierdut cu scorul de 3-2 în fața formației Arsenal, disputat la începutul lunii decembrie, a fost dictat în mod eronat. Decizia a stârnit dezbateri aprinse în mediul fotbalistic englez privind corectitudinea fazelor de la 11 metri.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2026-12-31T15:59:14.192019+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:59"
+    },
+    {
+      "id": "bb0b9b57b833",
+      "titlu": "Mikel Arteta exclude plecarea lui Myles Lewis-Skelly de la Arsenal în perioada de transferuri",
+      "rezumat": "Antrenorul formației Arsenal, Mikel Arteta, a infirmat categoric zvonurile privind o eventuală plecare a mijlocașului englez Myles Lewis-Skelly în această iarnă. Deși jucătorul a fost lăsat în afara lotului pentru a treia partidă consecutivă, tehnicianul spaniol a subliniat ferm că acesta rămâne un element important în planurile sale tactice pentru restul sezonului.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2026-12-31T15:59:14.192922+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:59"
+    },
+    {
+      "id": "71db8d296780",
+      "titlu": "Paul Pogba exclude retragerea și își evaluează opțiunile pentru următorul pas din carieră",
+      "rezumat": "Fostul mijlocaș al echipei Manchester United, Paul Pogba, a declarat în cadrul unei conferințe la Dubai că se află într-o formă fizică foarte bună și se pregătește intens pentru viitorul capitol din carieră. Rămas liber de contract după despărțirea de Monaco, fotbalistul francez nu exclude o revenire spectaculoasă la cel mai înalt nivel în fotbalul european.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-31T15:59:14.193715+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:59"
+    },
+    {
+      "id": "b770f3a829cf",
+      "titlu": "Harvey Barnes își păstrează încrederea în proiectul de la Newcastle United",
+      "rezumat": "Mijlocașul ofensiv Harvey Barnes a vorbit deschis despre situația echipei Newcastle United, exprimându-și încrederea totală în metodele antrenorului Matthias Jaissle după primele șase luni ale mandatului acestuia. Jucătorul englez a reușit să se impună ca titular incontestabil, în timp ce clubul caută soluții pentru a îmbunătăți parcursul oscilant din meciurile disputate pe teren propriu.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2026-12-31T15:59:14.194424+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:59"
+    },
+    {
+      "id": "1adc6fd700dc",
+      "titlu": "Atacantul Dominic Calvert-Lewin reflectă asupra revenirii sale de succes la Leeds United",
+      "rezumat": "Atacantul englez Dominic Calvert-Lewin a vorbit despre modul în care și-a revitalizat cariera sportivă după transferul la Leeds United, formație unde a reușit să își regăsească constanța și forma fizică optimă. Jucătorul a recunoscut că a trecut printr-o perioadă dificilă în care fusese trecut pe linie moartă de fanii lui Everton, dar acum se bucură din plin de noul său statut.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2026-12-31T15:59:14.195208+00:00",
+      "data_afisaj": "31 decembrie 2026, 17:59"
+    },
     {
       "id": "09062c19860f",
       "titlu": "Max Dowman a semnat primul său contract profesional cu Arsenal",
