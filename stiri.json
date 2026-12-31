@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T21:44:43.215917+00:00",
-  "updated_at_afisaj": "31 decembrie 2026, 23:44",
+  "updated_at": "2026-12-31T22:26:28.565740+00:00",
+  "updated_at_afisaj": "1 ianuarie 2027, 00:26",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,20 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 60,
+  "numar_stiri": 61,
   "stiri": [
+    {
+      "id": "c2517b08fb34",
+      "titlu": "Veste devastatoare pentru Endrick: s-a accidentat grav și va lipsi șase luni de pe teren",
+      "rezumat": "Atacantul brazilian a suferit o accidentare gravă care îl va ține departe de terenul de fotbal pentru o perioadă estimată la aproximativ șase luni. Această situație complică planurile de viitor ale jucătorului și ale echipei sale, în contextul în care în perioada precedentă au existat discuții și speculații intense privind un potențial interes din partea unor cluburi importante din Italia, precum AC Milan, pentru obținerea serviciilor sale în fereastra de transferuri.",
+      "categorie": "Fotbal",
+      "surse": [
+        "GSP.ro",
+        "ProSport.ro"
+      ],
+      "data_publicare": "2026-12-31T22:26:28.565688+00:00",
+      "data_afisaj": "1 ianuarie 2027, 00:26"
+    },
     {
       "id": "6e218fc2b5fd",
       "titlu": "Real Madrid a ajuns la un acord pentru transferul lui JJ Gabriel de la Manchester United",
