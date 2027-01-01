@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T15:39:44.225168+00:00",
-  "updated_at_afisaj": "1 ianuarie 2027, 17:39",
+  "updated_at": "2027-01-01T16:22:08.903666+00:00",
+  "updated_at_afisaj": "1 ianuarie 2027, 18:22",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,30 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 60,
+  "numar_stiri": 62,
   "stiri": [
+    {
+      "id": "d5b2b9fa41c8",
+      "titlu": "David Luiz dezvăluie culisele haotice ale transferului său la Chelsea",
+      "rezumat": "Fostul fundaș brazilian David Luiz a vorbit despre circumstanțele inedite și pline de tensiune din ultima zi de mercato care au precedat trecerea sa pe Stamford Bridge. Deși inițial nu își dorea să plece de la Benfica, insistențele conducătorului Rui Costa l-au făcut să reconsidere oferta. Într-un final marcat de un ritm extrem de alert și decizii luate contracronometru, mutarea s-a concretizat, rămânând totuși un episod memorabil și plin de neprevăzut din cariera sa petrecută în fotbalul European de înalt nivel.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2027-01-01T16:22:08.903031+00:00",
+      "data_afisaj": "1 ianuarie 2027, 18:22"
+    },
+    {
+      "id": "7858473dac31",
+      "titlu": "Guus J. Hiddink își amintește momentele tensionate din cariera sa de antrenor",
+      "rezumat": "Renumitul tehnician olandez Guus Hiddink a rememorat un episod neobișnuit și plin de fermitate petrecut în timpul unei sesiuni de pregătire, subliniind importanța menținerii unor standarde morale stricte în cadrul centrelor de juniori. Într-o perioadă marcată de provocări culturale de-a lungul carierei sale globale, antrenorul a subliniat că disciplina și respectul față de valorile fundamentale ale clubului trebuie să primeze întotdeauna, indiferent de presiunile exterioare sau de divergențele apărute în cadrul staff-ului tehnic.",
+      "categorie": "Fotbal",
+      "surse": [
+        "FourFourTwo"
+      ],
+      "data_publicare": "2027-01-01T16:22:08.903651+00:00",
+      "data_afisaj": "1 ianuarie 2027, 18:22"
+    },
     {
       "id": "f0998a094271",
       "titlu": "Mauricio Pochettino îi mulțumește lui Paul Pogba pentru sprijinul acordat echipei",
