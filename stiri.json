@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T16:22:08.903666+00:00",
-  "updated_at_afisaj": "1 ianuarie 2027, 18:22",
+  "updated_at": "2027-01-01T22:00:06.679671+00:00",
+  "updated_at_afisaj": "2 ianuarie 2027, 00:00",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,65 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 62,
+  "numar_stiri": 66,
   "stiri": [
+    {
+      "id": "f185e04e02d7",
+      "titlu": "Tragedie în Brazilia: Atacantul Arthur Sales a murit la 24 de ani",
+      "rezumat": "Atacantul brazilian Arthur Sales a încetat din viață la vârsta de 24 de ani, după ce a suferit o accidentare gravă la cap în timpul unei sesiuni de antrenament desfășurate luna trecută. Vestea tragică a căzut ca un trăsnet asupra lumii fotbalului, cluburile și suporterii transmițând mesaje de condoleanțe familiei îndurerate și apropiaților fotbalistului trecut prematur în neființă.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2027-01-01T22:00:06.675887+00:00",
+      "data_afisaj": "2 ianuarie 2027, 00:00"
+    },
+    {
+      "id": "d7f237242ac4",
+      "titlu": "Mauricio Pochettino consideră că discuțiile despre contracte nu sunt o prioritate pentru Shaw și Maguire",
+      "rezumat": "Managerul lui Manchester United, Mauricio Pochettino, a avut cuvinte de laudă la adresa fundașilor Harry Maguire și Luke Shaw pentru evoluțiile lor recente. Cu toate acestea, tehnicianul argentinian a precizat că negocierile pentru prelungirea contractelor celor doi jucători nu reprezintă o urgență în momentul de față, atenția fiind îndreptată exclusiv spre obiectivele sportive ale echipei în campionat.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2027-01-01T22:00:06.676896+00:00",
+      "data_afisaj": "2 ianuarie 2027, 00:00"
+    },
+    {
+      "id": "9216b56957de",
+      "titlu": "Enzo Maresca și David Moyes au discutat despre dificultatea de a succeda legendelor pe banca tehnică",
+      "rezumat": "Tehnicianul lui Manchester City, Enzo Maresca, a dezvăluit că a purtat o discuție cu omologul său de la Everton, David Moyes. Cei doi antrenori au vorbit despre provocarea uriașă de a prelua echipe după antrenori legendari, Maresca recunoscând că este extrem de dificil să obții rezultate mai bune decât a reușit predecesorul său Pep Guardiola.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2027-01-01T22:00:06.677828+00:00",
+      "data_afisaj": "2 ianuarie 2027, 00:00"
+    },
+    {
+      "id": "ac8cc090cc17",
+      "titlu": "Middlesbrough a învins-o categoric pe Preston și și-a consolidat poziția de lider în Championship",
+      "rezumat": "Formația Middlesbrough a obținut o victorie categorică, scor 7-1, împotriva celor de la Preston, consolidându-și primul loc în clasamentul ligii secunde din Anglia. Echipa gazdă a făcut o primă repriză perfectă, marcând patru goluri până la pauză, prin reușitele semnate de Aidan Morris, autor a unei duble, Tommy Conway și Amario Cozier-Duberry.",
+      "categorie": "Fotbal",
+      "surse": [
+        "The Guardian Football"
+      ],
+      "data_publicare": "2027-01-01T22:00:06.678748+00:00",
+      "data_afisaj": "2 ianuarie 2027, 00:00"
+    },
+    {
+      "id": "e3a93be3d757",
+      "titlu": "Burnley a revenit spectacular și s-a impus în fața celor de la Sheffield United",
+      "rezumat": "Echipa Burnley a început noul an cu o victorie dramatică pe teren propriu, impunându-se cu scorul de 4-2 în fața celor de la Sheffield United. Oaspeții au condus la diferență de două goluri, însă gazdele au demonstrat o determinare fantastică, reușind o revenire spectaculoasă care le-a adus toate cele trei puncte în runda din Championship.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football"
+      ],
+      "data_publicare": "2027-01-01T22:00:06.679652+00:00",
+      "data_afisaj": "2 ianuarie 2027, 00:00"
+    },
     {
       "id": "d5b2b9fa41c8",
       "titlu": "David Luiz dezvăluie culisele haotice ale transferului său la Chelsea",
@@ -726,17 +783,6 @@
       ],
       "data_publicare": "2026-12-26T13:59:25.582722+00:00",
       "data_afisaj": "26 decembrie 2026, 15:59"
-    },
-    {
-      "id": "a777d6885f0a",
-      "titlu": "Richarlison părăsește formația Tottenham Hotspur pentru o sumă de zece milioane de lire sterline",
-      "rezumat": "Atacantul brazilian Richarlison se va despărți de Tottenham Hotspur la data de 1 ianuarie, urmând să se transfere la clubul turc Trabzonspor. Tranzacția a fost evaluată la aproximativ 10 milioane de lire sterline, punând capăt unei perioade de patru ani petrecute de jucător în Premier League. Mutarea reprezintă o oportunitate importantă pentru ambele părți, fotbalistul căutând o nouă provocare în cariera sa, în timp ce gruparea engleză își reconfigurează lotul pentru a doua parte a sezonului competițional.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football"
-      ],
-      "data_publicare": "2026-12-25T21:10:07.834633+00:00",
-      "data_afisaj": "25 decembrie 2026, 23:10"
     }
   ]
 }
