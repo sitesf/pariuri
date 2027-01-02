@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T22:30:01.637096+00:00",
-  "updated_at_afisaj": "2 ianuarie 2027, 00:30",
+  "updated_at": "2027-01-02T14:17:29.025847+00:00",
+  "updated_at_afisaj": "2 ianuarie 2027, 16:17",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -18,6 +18,18 @@
   },
   "numar_stiri": 66,
   "stiri": [
+    {
+      "id": "666da9a351e9",
+      "titlu": "Rafael Benítez a fost numit noul antrenor principal al echipei Ipswich Town",
+      "rezumat": "Clubul Ipswich Town l-a numit oficial pe Rafael Benítez în funcția de antrenor principal. Tehnicianul spaniol a semnat un contract valabil până în vara anului 2029, preluând conducerea echipei după despărțirea de precedenta conducere tehnică. Numirea sa a generat reacții puternice în lumea fotbalului englez, fiind considerată o mutare surprinzătoare pentru parcursul formației din Premier League în acest sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "BBC Sport Football",
+        "Sky Sports Football"
+      ],
+      "data_publicare": "2027-01-02T14:17:29.025704+00:00",
+      "data_afisaj": "2 ianuarie 2027, 16:17"
+    },
     {
       "id": "f185e04e02d7",
       "titlu": "Tragedie în Brazilia: Atacantul Arthur Sales a murit la 24 de ani",
@@ -771,18 +783,6 @@
       ],
       "data_publicare": "2026-12-26T19:58:17.376428+00:00",
       "data_afisaj": "26 decembrie 2026, 21:58"
-    },
-    {
-      "id": "428e1bb7118e",
-      "titlu": "Guvernul britanic pregătește o interdicție privind sponsorizările din betting pentru cluburile din Premier League",
-      "rezumat": "Autoritățile din Marea Britanie pregătesc o serie de măsuri drastice care vor viza direct cluburile din Premier League. Conform noilor reglementări guvernamentale, companiile de jocuri de noroc care nu dețin o licență valabilă pe teritoriul regatului nu vor mai avea dreptul de a sponsoriza echipele sportive sau formațiile din prima ligă de fotbal. Această decizie face parte dintr-o campanie amplă de combatere a influenței necontrolate a caselor de pariuri în sportul britanic și va obliga numeroase cluburi să caute noi parteneri financiari.",
-      "categorie": "Fotbal",
-      "surse": [
-        "BBC Sport Football",
-        "The Guardian Football"
-      ],
-      "data_publicare": "2026-12-26T13:59:25.582722+00:00",
-      "data_afisaj": "26 decembrie 2026, 15:59"
     }
   ]
 }
