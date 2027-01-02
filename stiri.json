@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T14:17:29.025847+00:00",
-  "updated_at_afisaj": "2 ianuarie 2027, 16:17",
+  "updated_at": "2027-01-02T15:05:44.069072+00:00",
+  "updated_at_afisaj": "2 ianuarie 2027, 17:05",
   "configuratie": {
     "stiri_per_rulare_max": 5,
     "retentie_zile": 7,
@@ -16,8 +16,21 @@
       "GSP.ro"
     ]
   },
-  "numar_stiri": 66,
+  "numar_stiri": 67,
   "stiri": [
+    {
+      "id": "cb46c25cc910",
+      "titlu": "Brighton a învins-o pe Manchester United și a urcat pe locul secund în Premier League",
+      "rezumat": "Formația Brighton and Hove Albion s-a impus cu scorul de 4-2 într-o partidă spectaculoasă disputată împotriva celor de la Manchester United. Prin această victorie importantă, gazdele au urcat pe poziția a doua a clasamentului din Premier League, temperând în același timp elanul trupei conduse de Mauricio Pochettino, care continua să aibă probleme pe teren străin și rămâne fără succes în deplasare în acest sezon competițional.",
+      "categorie": "Fotbal",
+      "surse": [
+        "Sky Sports Football",
+        "The Guardian Football",
+        "BBC Sport Football"
+      ],
+      "data_publicare": "2027-01-02T15:05:44.069018+00:00",
+      "data_afisaj": "2 ianuarie 2027, 17:05"
+    },
     {
       "id": "666da9a351e9",
       "titlu": "Rafael Benítez a fost numit noul antrenor principal al echipei Ipswich Town",
